@@ -439,8 +439,10 @@
       "file": "videos/brief-2026-11-30.mp4",
       "title": "Bitcoin down 23% in 30 days as November ends, Fed hike 95% priced | Daily Brief",
       "caption": "november closes today and bitcoin is down 23% in 30 days 📉 btc flat near $59,445, eth ~$1,639, sol ~$70. ~$154m liquidated in 24h, slightly more shorts. btc etfs lost $389m friday, $5.78b in november through friday. traders price a ~95% chance of a fed hike dec 9. coming up: strategy leaves msci indexes after today's close, fed dec 9, pce dec 23. levels to watch: $61k, $58k. not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #dailybrief #trading",
-      "status": "draft",
-      "bufferUrl": ""
+      "status": "scheduled",
+      "bufferUrl": "",
+      "bufferPostId": "6b0cbc50fdca5b489415232b",
+      "dueAt": "2026-11-30T08:30:00+07:00"
     }
   ]
 }
