@@ -1,0 +1,150 @@
+{
+  "id": "brief-2026-11-30",
+  "series": "DAILY BRIEF",
+  "badge": "BREAKING",
+  "date": "NOV 30, 2026",
+  "src": "data as of Nov 29, ~23:00 UTC · sources: CoinGlass, TokenPost, KuCoin, Cointelegraph · not financial advice",
+  "tape": [
+    "BTC ~$59,445 ▲0.1%",
+    "ETH ~$1,639 ▼0.1%",
+    "SOL ~$70.03 ▼0.9%",
+    "24H LIQ ~$154M",
+    "BTC ETFS NOV −$5.78B",
+    "FED DEC 9"
+  ],
+  "tapeColor": "red",
+  "beats": [
+    {
+      "type": "hero",
+      "say": "Bitcoin is down twenty-three percent in thirty days, and November closes today.",
+      "cap": "Bitcoin is down 23% in 30 days, and November closes today.",
+      "k": "BITCOIN · 30-DAY CHANGE",
+      "from": 0,
+      "to": -23,
+      "dec": 0,
+      "suffix": "%",
+      "color": "red",
+      "sub": "~$59,445 · flat 24h · CoinGlass"
+    },
+    {
+      "type": "cards",
+      "say": "Bitcoin is flat on the day near fifty-nine thousand. Ether sits near sixteen thirty-nine, Solana near seventy.",
+      "cap": "BTC is flat on the day near $59K. ETH sits near $1,639, SOL near $70.",
+      "k": "MAJORS · 24H · NOV 29",
+      "items": [
+        {
+          "k": "ETHER",
+          "v": "$1,639",
+          "n": "▼0.05%",
+          "color": "red"
+        },
+        {
+          "k": "SOLANA",
+          "v": "$70.03",
+          "n": "▼0.89%",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "say": "About one hundred fifty-four million liquidated, slightly more shorts than longs.",
+      "cap": "~$154M liquidated, slightly more shorts than longs.",
+      "k": "LIQUIDATED · 24H · NOV 29",
+      "v": "~$154M",
+      "items": [
+        {
+          "label": "SHORTS · $84.7M",
+          "pct": 55,
+          "color": "#14532D"
+        },
+        {
+          "label": "LONGS · $69.3M",
+          "pct": 45,
+          "color": "#B91C1C"
+        }
+      ],
+      "note": "CoinGlass"
+    },
+    {
+      "type": "cards",
+      "say": "Bitcoin E T Fs lost three hundred eighty-nine million Friday, and five point seven eight billion in November.",
+      "cap": "BTC ETFs lost $389M Friday, and $5.78B in November.",
+      "k": "SPOT BTC ETF FLOWS",
+      "items": [
+        {
+          "k": "FRI · NOV 27",
+          "v": "−$389M",
+          "n": "8th day out",
+          "color": "red"
+        },
+        {
+          "k": "NOVEMBER",
+          "v": "−$5.78B",
+          "n": "through Friday",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "type": "headline",
+      "say": "The driver: traders price a ninety-five percent chance of a Fed hike on December ninth.",
+      "cap": "The driver: traders price a 95% chance of a Fed hike on Dec 9.",
+      "k": "THE DRIVER",
+      "text": "Markets price a December Fed hike",
+      "sub": "CME FedWatch via KuCoin",
+      "items": [
+        {
+          "k": "HIKE ODDS · DEC 9",
+          "v": "~95%",
+          "color": "amber"
+        },
+        {
+          "k": "OCT PCE",
+          "v": "3.8% y/y",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "say": "Coming up: Strategy leaves M S C I indexes after today's close, then the Fed, and P C E on the twenty-third.",
+      "cap": "Coming up: Strategy leaves MSCI indexes after today's close, then the Fed, and PCE on the 23rd.",
+      "k": "COMING UP",
+      "items": [
+        {
+          "k": "MON · NOV 30",
+          "v": "MSCI DROPS MSTR"
+        },
+        {
+          "k": "WED · DEC 9",
+          "v": "FED DECISION"
+        },
+        {
+          "k": "WED · DEC 23",
+          "v": "NOV PCE DATA"
+        }
+      ]
+    },
+    {
+      "type": "levels",
+      "say": "Levels to watch: the weekly open near sixty-one thousand above, fifty-eight thousand below.",
+      "cap": "Levels to watch: the weekly open near $61K above, $58K below.",
+      "k": "LEVELS TO WATCH",
+      "rows": [
+        {
+          "k": "WEEKLY OPEN",
+          "v": "$61,170",
+          "color": "green"
+        },
+        {
+          "k": "SUPPORT ZONE",
+          "v": "$58,000",
+          "color": "red"
+        }
+      ]
+    }
+  ],
+  "title": "Bitcoin down 23% in 30 days as November ends, Fed hike 95% priced | Daily Brief",
+  "caption": "november closes today and bitcoin is down 23% in 30 days 📉 btc flat near $59,445, eth ~$1,639, sol ~$70. ~$154m liquidated in 24h, slightly more shorts. btc etfs lost $389m friday, $5.78b in november through friday. traders price a ~95% chance of a fed hike dec 9. coming up: strategy leaves msci indexes after today's close, fed dec 9, pce dec 23. levels to watch: $61k, $58k. not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #dailybrief #trading"
+}
