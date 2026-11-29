@@ -429,8 +429,10 @@
       "file": "videos/recap-2026-11-29.mp4",
       "title": "Bitcoin flat on the week after a 20%+ November, ETFs bleed 8 days straight | Weekly Recap",
       "caption": "the week in crypto 🗓️ btc ended the week +0.6% near $59,170 after friday's bounce to ~$62,100 faded. eth +1.7% to ~$1,646, sol +3.0%. btc is still down 20%+ in november. btc etfs lost $389m friday, 8 straight days of outflows; eth etfs -$69m, 10 straight. strategy added 457 btc, now 851,305. next week: 1b xrp escrow release tue, us jobs report fri, hype unlock sun, then the fed dec 9 (~98% hike odds priced). not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #weeklyrecap",
-      "status": "draft",
-      "bufferUrl": ""
+      "status": "scheduled",
+      "bufferUrl": "",
+      "bufferPostId": "6b0b7a861a50ad405080bf48",
+      "dueAt": "2026-11-29T09:00:00+07:00"
     }
   ]
 }
