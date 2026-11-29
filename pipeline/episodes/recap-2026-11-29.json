@@ -1,0 +1,135 @@
+{
+  "id": "recap-2026-11-29",
+  "series": "WEEKLY RECAP",
+  "badge": "THIS WEEK",
+  "date": "NOV 29, 2026",
+  "src": "data as of Nov 28 · sources: Coinbase via The Company Chronicle, CoinDesk/CoinGecko via Eurasia Business News, TokenPost, Farside/SoSoValue via Blockonomi, Strategy SEC 8-K, Crypto.com · not financial advice",
+  "tape": [
+    "BTC ~$59,170 ▲0.6% 7D",
+    "ETH ~$1,646 ▲1.7% 7D",
+    "SOL ~$70.79 ▲3.0% 7D",
+    "BTC ETFS −$389M FRI",
+    "JOBS REPORT DEC 4",
+    "FED DEC 9"
+  ],
+  "tapeColor": "teal",
+  "follow": "FOLLOW FOR THE WEEKLY RECAP",
+  "followSay": "Follow for the weekly recap.",
+  "beats": [
+    {
+      "type": "hero",
+      "say": "After a brutal November, Bitcoin ended the week almost flat: up zero point six percent, near fifty-nine thousand.",
+      "cap": "After a brutal November, BTC ended the week almost flat: +0.6%, near $59,170.",
+      "k": "BITCOIN · 7-DAY CHANGE",
+      "to": 0.6,
+      "from": 0,
+      "prefix": "+",
+      "suffix": "%",
+      "dec": 1,
+      "color": "teal",
+      "sub": "~$59,170 · Sat, Nov 28 · Coinbase"
+    },
+    {
+      "type": "cards",
+      "say": "Ether gained one point seven percent to about sixteen forty-six. Solana rose three percent.",
+      "cap": "ETH +1.7% to ~$1,646. SOL +3.0%.",
+      "k": "WEEKLY MOVE · SAT, NOV 28",
+      "items": [
+        {
+          "k": "ETHER",
+          "v": "$1,646",
+          "n": "+1.7% on the week",
+          "color": "green"
+        },
+        {
+          "k": "SOLANA",
+          "v": "$70.79",
+          "n": "+3.0% on the week",
+          "color": "green"
+        }
+      ]
+    },
+    {
+      "type": "headline",
+      "say": "The big story: Friday's bounce to sixty-two thousand faded. Bitcoin is still down over twenty percent in November.",
+      "cap": "The big story: Friday's bounce to ~$62,100 faded. BTC is still down 20%+ in November.",
+      "k": "THE WEEK'S BIGGEST STORY",
+      "text": "Bitcoin's rebound fades below $60K",
+      "sub": "Fri, Nov 27 – Sat, Nov 28",
+      "items": [
+        {
+          "k": "FRIDAY HIGH",
+          "v": "~$62,100",
+          "color": "amber"
+        },
+        {
+          "k": "NOVEMBER",
+          "v": "−20%+",
+          "n": "TokenPost: 22%+",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "say": "Bitcoin ETFs lost three hundred eighty-nine million on Friday, their eighth straight day of outflows.",
+      "cap": "BTC ETFs lost $389M on Friday, their 8th straight day of outflows.",
+      "k": "SPOT ETF FLOWS · FRI, NOV 27",
+      "items": [
+        {
+          "k": "BITCOIN ETFS",
+          "v": "−$389M",
+          "n": "IBIT −$327.2M",
+          "color": "red"
+        },
+        {
+          "k": "ETHER ETFS",
+          "v": "−$69.3M",
+          "n": "10th straight day out",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "type": "headline",
+      "say": "Strategy kept buying: four hundred fifty-seven Bitcoin, now holding eight hundred fifty-one thousand.",
+      "cap": "Strategy kept buying: 457 BTC, now holding 851,305 BTC.",
+      "k": "INSTITUTIONS · SEC 8-K, NOV 23",
+      "text": "Strategy buys 457 BTC",
+      "items": [
+        {
+          "k": "AVG PRICE",
+          "v": "$64,898",
+          "color": "teal"
+        },
+        {
+          "k": "TOTAL HOLDINGS",
+          "v": "851,305 BTC",
+          "color": "teal"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "say": "Next week: an XRP escrow release Tuesday, the jobs report Friday, a HYPE unlock Sunday. Then the Fed, December ninth.",
+      "cap": "Next week: XRP escrow release Tue, jobs report Fri, HYPE unlock Sun. Then the Fed, Dec 9.",
+      "k": "NEXT WEEK",
+      "items": [
+        {
+          "k": "TUE · DEC 1",
+          "v": "1B XRP ESCROW · PMI"
+        },
+        {
+          "k": "FRI · DEC 4",
+          "v": "US JOBS REPORT"
+        },
+        {
+          "k": "SUN · DEC 6",
+          "v": "9.92M HYPE UNLOCK"
+        }
+      ]
+    }
+  ],
+  "title": "Bitcoin flat on the week after a 20%+ November, ETFs bleed 8 days straight | Weekly Recap",
+  "caption": "the week in crypto 🗓️ btc ended the week +0.6% near $59,170 after friday's bounce to ~$62,100 faded. eth +1.7% to ~$1,646, sol +3.0%. btc is still down 20%+ in november. btc etfs lost $389m friday, 8 straight days of outflows; eth etfs -$69m, 10 straight. strategy added 457 btc, now 851,305. next week: 1b xrp escrow release tue, us jobs report fri, hype unlock sun, then the fed dec 9 (~98% hike odds priced). not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #weeklyrecap"
+}
