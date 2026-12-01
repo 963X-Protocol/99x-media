@@ -1,0 +1,152 @@
+{
+  "id": "brief-2026-12-02",
+  "series": "DAILY BRIEF",
+  "badge": "BREAKING",
+  "date": "DEC 2, 2026",
+  "src": "data as of Dec 1, ~22:00 UTC · sources: Motley Fool, CoinDesk, CoinGlass, Farside, SoSoValue, Capital Street FX · not financial advice",
+  "tape": [
+    "BTC ~$60,180 ▲1.1%",
+    "ETH ~$1,676 ▲0.8%",
+    "SOL ~$73.18 ▲1.0%",
+    "24H LIQ ~$375M",
+    "BTC ETFS NOV −$6.2B",
+    "JOBS FRI · FED DEC 9"
+  ],
+  "tapeColor": "teal",
+  "beats": [
+    {
+      "type": "hero",
+      "say": "Bitcoin is back above sixty thousand, a day after its worst month since June twenty twenty-two.",
+      "cap": "Bitcoin is back above $60K, a day after its worst month since June 2022.",
+      "k": "BITCOIN · DEC 1",
+      "from": 0,
+      "to": 60184,
+      "dec": 0,
+      "prefix": "$",
+      "color": "green",
+      "sub": "▲1.1% 24h · overnight low ~$57,800"
+    },
+    {
+      "type": "cards",
+      "say": "Ether is up near sixteen seventy-six, Solana near seventy-three.",
+      "cap": "ETH is up near $1,676, SOL near $73.",
+      "k": "MAJORS · 24H · DEC 1",
+      "items": [
+        {
+          "k": "ETHER",
+          "v": "$1,676",
+          "n": "▲0.8%",
+          "color": "green"
+        },
+        {
+          "k": "SOLANA",
+          "v": "$73.18",
+          "n": "▲1.0%",
+          "color": "green"
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "say": "About three hundred seventy-five million in futures liquidated, roughly two-thirds of it shorts.",
+      "cap": "~$375M in futures liquidated, roughly two-thirds of it shorts.",
+      "k": "CRYPTO LIQUIDATED · 24H",
+      "v": "~$375M",
+      "items": [
+        {
+          "label": "SHORTS · ~2/3",
+          "pct": 66,
+          "color": "#14532D"
+        },
+        {
+          "label": "LONGS · ~1/3",
+          "pct": 34,
+          "color": "#B91C1C"
+        }
+      ],
+      "note": "CoinGlass"
+    },
+    {
+      "type": "cards",
+      "say": "But Bitcoin E T Fs bled again: four hundred twenty-three million out Monday, the ninth day in a row.",
+      "cap": "But BTC ETFs bled again: $423.5M out Monday, the 9th day in a row.",
+      "k": "SPOT BTC ETF FLOWS",
+      "items": [
+        {
+          "k": "MON · NOV 30",
+          "v": "−$423.5M",
+          "n": "9th day out",
+          "color": "red"
+        },
+        {
+          "k": "NOVEMBER",
+          "v": "−$6.2B",
+          "n": "record month",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "type": "headline",
+      "say": "The driver: leverage is back. Futures open interest rose five point four percent as fifty-eight thousand dollar puts unwound.",
+      "cap": "The driver: leverage is back. Futures OI rose 5.4% as $58K puts unwound.",
+      "k": "THE DRIVER",
+      "text": "Leverage returns, puts unwind",
+      "sub": "CoinDesk · Coinalyze · Deribit",
+      "items": [
+        {
+          "k": "BTC FUTURES OI",
+          "v": "▲5.4%",
+          "color": "amber"
+        },
+        {
+          "k": "$58K PUT OI · BTC",
+          "v": "6,804→3,216",
+          "n": "Dec 4 expiry",
+          "color": "teal"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "say": "This week: jobs Friday, then the Fed on December ninth, with a quarter-point hike nearly priced in.",
+      "cap": "This week: jobs Friday, then the Fed on Dec 9, with a quarter-point hike nearly priced in.",
+      "k": "COMING UP",
+      "items": [
+        {
+          "k": "FRI · DEC 4",
+          "v": "US JOBS REPORT"
+        },
+        {
+          "k": "WED · DEC 9",
+          "v": "FED DECISION"
+        }
+      ]
+    },
+    {
+      "type": "levels",
+      "say": "Levels to watch: sixty-one two and sixty-three three above, fifty-nine three below.",
+      "cap": "Levels to watch: $61.2K and $63.3K above, $59.3K below.",
+      "k": "LEVELS TO WATCH",
+      "rows": [
+        {
+          "k": "20-DAY AVG",
+          "v": "$63,300",
+          "color": "green"
+        },
+        {
+          "k": "RESISTANCE",
+          "v": "$61,200",
+          "color": "green"
+        },
+        {
+          "k": "SUPPORT",
+          "v": "$59,300",
+          "color": "red"
+        }
+      ]
+    }
+  ],
+  "title": "Bitcoin reclaims $60K after its worst month since 2022 | Daily Brief",
+  "caption": "bitcoin is back above $60k, a day after its worst month since june 2022 📈 eth ~$1,676, sol ~$73. ~$375m in futures liquidated in 24h, roughly two-thirds shorts. but btc etfs bled again: $423.5m out monday, 9th day in a row, $6.2b in november. the driver: leverage is back, futures oi +5.4% as $58k puts unwound. this week: jobs report fri, fed dec 9. levels to watch: $61,200 and $63,300 above, $59,300 below. not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #dailybrief #trading"
+}
