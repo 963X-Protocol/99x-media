@@ -1,0 +1,145 @@
+{
+  "id": "insight-2026-12-01",
+  "series": "INSIGHT",
+  "badge": "DEAL FLOW",
+  "badgeColor": "purple",
+  "date": "DEC 1, 2026",
+  "src": "data as of Dec 1, 2026 · sources: The Block, SoSoValue, Strategy 8-K (SEC) · not financial advice",
+  "tape": [
+    "BTC ETFs NOV -$6.2B",
+    "IBIT NOV -$5.24B",
+    "MSTR +1,195 BTC",
+    "DJT $883.5M NOTES REPAID",
+    "GALAXY-LED $103M SKY BUY",
+    "FED HIKE ODDS 99.6%"
+  ],
+  "tapeColor": "purple",
+  "follow": "FOLLOW FOR DAILY INSIGHT",
+  "followSay": "Follow for more insight.",
+  "followCap": "Follow for more insight.",
+  "beats": [
+    {
+      "type": "hero",
+      "say": "Bitcoin ETFs just had their worst month ever: six point two billion dollars out in November.",
+      "cap": "Bitcoin ETFs just had their worst month ever: $6.2B out in November.",
+      "k": "NOVEMBER · US SPOT BTC ETF FLOWS",
+      "text": "-$6.2B",
+      "color": "red",
+      "sub": "record month · prior record $4.51B (June)"
+    },
+    {
+      "type": "headline",
+      "say": "BlackRock's I BIT alone lost five point two billion, as bitcoin fell about twenty-two percent.",
+      "cap": "BlackRock's IBIT alone lost $5.2B, as bitcoin fell about 22%.",
+      "k": "ETFs · SOSOVALUE DATA",
+      "text": "BlackRock's IBIT leads the record exodus",
+      "items": [
+        {
+          "k": "IBIT OUTFLOW",
+          "v": "$5.24B",
+          "color": "red"
+        },
+        {
+          "k": "BTC IN NOVEMBER",
+          "v": "~-22%",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "type": "headline",
+      "say": "Strategy kept buying anyway: eleven hundred ninety-five bitcoin for seventy-one point five million.",
+      "cap": "Strategy kept buying anyway: 1,195 BTC for $71.5M.",
+      "k": "TREASURY · STRATEGY 8-K",
+      "text": "Strategy adds 1,195 BTC",
+      "items": [
+        {
+          "k": "AVG PRICE",
+          "v": "$59,842",
+          "color": "purple"
+        },
+        {
+          "k": "TOTAL HELD",
+          "v": "852,500 BTC",
+          "color": "teal"
+        }
+      ]
+    },
+    {
+      "type": "headline",
+      "say": "Mostly with cash, not new shares, as M S C I dropped Strategy from its indexes.",
+      "cap": "Mostly with cash, not new shares, as MSCI dropped Strategy from its indexes.",
+      "k": "TREASURY · FUNDING",
+      "text": "Cash, not stock, as MSCI exit hits",
+      "items": [
+        {
+          "k": "FROM CASH",
+          "v": "$48.7M",
+          "color": "amber"
+        },
+        {
+          "k": "FROM STOCK",
+          "v": "$22.8M",
+          "color": "purple"
+        }
+      ]
+    },
+    {
+      "type": "headline",
+      "say": "Trump Media repaid all eight eighty-three point five million in notes, partly with a bitcoin-backed loan.",
+      "cap": "Trump Media repaid all $883.5M in notes, partly with a bitcoin-backed loan.",
+      "k": "TREASURY · TRUMP MEDIA",
+      "text": "Trump Media clears its debt with BTC credit",
+      "items": [
+        {
+          "k": "NOTES REPAID",
+          "v": "$883.5M",
+          "color": "teal"
+        },
+        {
+          "k": "BTC-BACKED LOAN",
+          "v": "~$450M",
+          "color": "amber"
+        }
+      ]
+    },
+    {
+      "type": "headline",
+      "say": "And a Galaxy-led group is buying a hundred three million dollars of SKY to refill a drained lending pool.",
+      "cap": "And a Galaxy-led group is buying $103M of SKY to refill a drained lending pool.",
+      "k": "FUNDS · GALAXY-LED GROUP",
+      "text": "Galaxy-led investors rescue Sky's stUSDS pool",
+      "items": [
+        {
+          "k": "SKY PURCHASE",
+          "v": "$103M",
+          "color": "purple"
+        },
+        {
+          "k": "OF SUPPLY",
+          "v": "~14%",
+          "color": "teal"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "say": "Why it matters: big holders lean on cash and credit. Watch E T F flows and the December Fed.",
+      "cap": "Why it matters: big holders lean on cash and credit. Watch ETF flows and the December Fed.",
+      "k": "WHAT TO WATCH",
+      "items": [
+        {
+          "k": "SPOT BTC ETFs",
+          "v": "DAILY FLOWS"
+        },
+        {
+          "k": "FED · DECEMBER",
+          "v": "99.6% HIKE ODDS"
+        }
+      ]
+    }
+  ],
+  "title": "Record $6.2B bitcoin ETF exodus, Strategy buys anyway, Trump Media clears $883M debt",
+  "caption": "deal flow 🏦 us spot bitcoin etfs posted their worst month ever: ~$6.2b out in november, $5.24b from blackrock's ibit. strategy still added 1,195 btc for $71.5m (avg $59,842), mostly paid from cash as msci dropped it from its indexes. trump media repaid all $883.5m of its convertible notes, partly with a ~$450m bitcoin-backed loan. and a galaxy-led group is buying $103m of sky (~14% of supply) to refill sky's drained stusds lending pool. which one matters most? 👇 not financial advice.\n\n#crypto #bitcoin #cryptonews #etf #trading",
+  "speed": 1.1
+}
