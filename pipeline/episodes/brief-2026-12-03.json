@@ -1,0 +1,95 @@
+{
+  "id": "brief-2026-12-03",
+  "series": "DAILY BRIEF",
+  "badge": "BREAKING",
+  "date": "DEC 3, 2026",
+  "src": "data as of Dec 2, ~22:30 UTC · sources: Investing.com, Motley Fool, CoinDesk, SoSoValue, Bitcoin.com, Bitfinex, KuCoin · not financial advice",
+  "tape": [
+    "BTC ~$59,287 ▼1%",
+    "ETH ~$1,661 ▼0.1%",
+    "SOL ~$72 ▼1.3%",
+    "24H LIQ ~$279M",
+    "BTC ETFS −$314M · 10 DAYS",
+    "JOBS FRI · FED DEC 9"
+  ],
+  "tapeColor": "red",
+  "beats": [
+    {
+      "type": "hero",
+      "say": "Bitcoin slipped back under sixty thousand as bets on a Fed rate hike grew.",
+      "cap": "Bitcoin slipped back under $60K as bets on a Fed rate hike grew.",
+      "k": "BITCOIN · DEC 2",
+      "from": 60400,
+      "to": 59287,
+      "dec": 0,
+      "prefix": "$",
+      "color": "red",
+      "sub": "▼1% 24h · rebound high ~$61,400"
+    },
+    {
+      "type": "cards",
+      "say": "Ether is near sixteen sixty-one, Solana near seventy-two, down one point three percent.",
+      "cap": "ETH is near $1,661, SOL near $72, down 1.3%.",
+      "k": "MAJORS · 24H · DEC 2",
+      "items": [
+        { "k": "ETHER", "v": "$1,661", "n": "▼0.1%", "color": "red" },
+        { "k": "SOLANA", "v": "~$72", "n": "▼1.3%", "color": "red" }
+      ]
+    },
+    {
+      "type": "cards",
+      "say": "About two hundred seventy-nine million liquidated in a day, down twenty-six percent.",
+      "cap": "~$279M liquidated in 24h, down 26%.",
+      "k": "CRYPTO LIQUIDATED · 24H",
+      "items": [
+        { "k": "LIQUIDATIONS", "v": "~$279M", "n": "▼26% vs prior day", "color": "amber" }
+      ]
+    },
+    {
+      "type": "cards",
+      "say": "Bitcoin E T Fs lost three hundred fourteen million Tuesday, ten days of outflows in a row.",
+      "cap": "BTC ETFs lost $314M Tuesday, 10 days of outflows in a row.",
+      "k": "SPOT BTC ETF FLOWS",
+      "items": [
+        { "k": "TUE · DEC 1", "v": "−$314.4M", "n": "10th day out", "color": "red" },
+        { "k": "10-DAY STREAK", "v": "−$4.18B", "n": "since Nov 17", "color": "red" }
+      ]
+    },
+    {
+      "type": "headline",
+      "say": "The driver: strong job openings data lifted rate-hike bets, and the ten-year yield is above five percent.",
+      "cap": "The driver: strong job openings data lifted rate-hike bets, and the 10-year yield is above 5%.",
+      "k": "THE DRIVER",
+      "text": "Rate-hike bets weigh on crypto",
+      "sub": "Investing.com · Motley Fool",
+      "items": [
+        { "k": "US 10Y YIELD", "v": "> 5%", "color": "amber" },
+        { "k": "ADP · NOV", "v": "+76K jobs", "n": "est. 80K", "color": "teal" }
+      ]
+    },
+    {
+      "type": "list",
+      "say": "Coming up: I S M services today, the jobs report Friday, then the Fed on December ninth.",
+      "cap": "Coming up: ISM services today, the jobs report Friday, then the Fed on Dec 9.",
+      "k": "COMING UP",
+      "items": [
+        { "k": "THU · DEC 3", "v": "ISM SERVICES" },
+        { "k": "FRI · DEC 4", "v": "US JOBS REPORT" },
+        { "k": "WED · DEC 9", "v": "FED DECISION" }
+      ]
+    },
+    {
+      "type": "levels",
+      "say": "Levels to watch, per Bitfinex: sixty-two two fifty on top, demand near sixty thousand, and fifty-seven three below.",
+      "cap": "Levels to watch, per Bitfinex: $62,250 on top, demand near $60K, and $57,336 below.",
+      "k": "LEVELS TO WATCH · BITFINEX",
+      "rows": [
+        { "k": "RANGE TOP", "v": "$62,250", "color": "green" },
+        { "k": "DEMAND ZONE", "v": "~$60,000", "color": "amber" },
+        { "k": "RANGE LOW", "v": "$57,336", "color": "red" }
+      ]
+    }
+  ],
+  "title": "Bitcoin slips under $60K as Fed hike bets build, ETF outflows hit 10 days | Daily Brief",
+  "caption": "bitcoin slipped back under $60k as fed rate-hike bets grew 📉 btc ~$59,287, eth ~$1,661, sol ~$72. ~$279m liquidated in 24h, down 26%. btc etfs lost $314m tuesday, 10 days of outflows in a row (~$4.18b). the driver: strong job openings data and a 10-year yield above 5%. coming up: ism services today, jobs report fri, fed dec 9. levels to watch (bitfinex): $62,250, ~$60k, $57,336. not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #dailybrief #trading"
+}
