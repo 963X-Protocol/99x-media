@@ -1,0 +1,125 @@
+{
+  "id": "insight-2026-12-03",
+  "series": "INSIGHT",
+  "badge": "DEAL FLOW",
+  "badgeColor": "purple",
+  "date": "DEC 3, 2026",
+  "src": "data as of Dec 3, 2026 · sources: The Block (Hut 8 lease, B2C2 BitLicense) · not financial advice",
+  "tape": [
+    "HUT 8 $7.2B AI LEASE",
+    "18-YEAR TERM",
+    "~200 MW",
+    "ABTC SITES UP TO $460M",
+    "B2C2 NY BITLICENSE"
+  ],
+  "tapeColor": "purple",
+  "follow": "FOLLOW FOR DAILY INSIGHT",
+  "followSay": "Follow for more insight.",
+  "followCap": "Follow for more insight.",
+  "beats": [
+    {
+      "type": "hero",
+      "say": "Hut 8 just signed a seven point two billion dollar lease. With an AI lab.",
+      "cap": "Hut 8 just signed a $7.2B lease. With an AI lab.",
+      "k": "HUT 8 · AI DATA CENTER LEASE",
+      "text": "$7.2B",
+      "color": "purple",
+      "sub": "18-year lease · unnamed frontier AI developer"
+    },
+    {
+      "type": "headline",
+      "say": "Hut 8's eighteen-year deal covers about two hundred megawatts, with completion expected in the second quarter of twenty twenty-seven.",
+      "cap": "Hut 8's 18-year deal covers about 200 MW, with completion expected in Q2 2027.",
+      "k": "AI INFRA · HUT 8",
+      "text": "Hut 8 turns power into AI rent",
+      "items": [
+        {
+          "k": "CAPACITY",
+          "v": "~200 MW",
+          "color": "teal"
+        },
+        {
+          "k": "AVG NOI / YEAR",
+          "v": "~$400M",
+          "color": "purple"
+        }
+      ]
+    },
+    {
+      "type": "headline",
+      "say": "The same day, Hut 8 agreed to pay up to four hundred sixty million for stakes in four American Bitcoin sites.",
+      "cap": "The same day, Hut 8 agreed to pay up to $460M for stakes in four American Bitcoin sites.",
+      "k": "DEALS · AMERICAN BITCOIN",
+      "text": "Hut 8 buys stakes in four American Bitcoin sites",
+      "items": [
+        {
+          "k": "PRICE",
+          "v": "UP TO $460M",
+          "color": "amber"
+        },
+        {
+          "k": "4 SITES",
+          "v": "377 MW",
+          "color": "teal"
+        }
+      ]
+    },
+    {
+      "type": "headline",
+      "say": "Meanwhile, liquidity provider B2C2 won a New York BitLicense for over-the-counter spot trading.",
+      "cap": "Meanwhile, liquidity provider B2C2 won a New York BitLicense for OTC spot trading.",
+      "k": "LIQUIDITY · B2C2",
+      "text": "B2C2 wins New York BitLicense",
+      "items": [
+        {
+          "k": "REGULATOR",
+          "v": "NYDFS",
+          "color": "purple"
+        },
+        {
+          "k": "SERVICE",
+          "v": "OTC SPOT",
+          "color": "teal"
+        }
+      ]
+    },
+    {
+      "type": "headline",
+      "say": "Its U S arm can now serve New York hedge funds, asset managers, corporates and fintechs.",
+      "cap": "Its US arm can now serve New York hedge funds, asset managers, corporates and fintechs.",
+      "k": "LIQUIDITY · B2C2 USA",
+      "text": "New York institutions get another liquidity desk",
+      "items": [
+        {
+          "k": "CLIENTS",
+          "v": "INSTITUTIONS",
+          "color": "teal"
+        },
+        {
+          "k": "MICA (LUX)",
+          "v": "SINCE MAY",
+          "color": "purple"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "say": "Why it matters: bitcoin power is moving to AI, and big liquidity desks keep getting licensed. Watch both.",
+      "cap": "Why it matters: bitcoin power is moving to AI, and big liquidity desks keep getting licensed. Watch both.",
+      "k": "WHAT TO WATCH",
+      "items": [
+        {
+          "k": "HUT 8 AI BUILD",
+          "v": "DUE Q2 2027"
+        },
+        {
+          "k": "B2C2 USA",
+          "v": "NY OTC DESK"
+        }
+      ]
+    }
+  ],
+  "title": "Hut 8 signs $7.2B AI lease, and B2C2 wins a New York BitLicense",
+  "caption": "deal flow 🏦 hut 8 signed an 18-year, $7.2b lease with an unnamed frontier ai developer for about 200 mw, completion expected q2 2027. the same day it agreed to pay up to $460m for stakes in four american bitcoin sites (377 mw). and liquidity provider b2c2's us arm won a new york bitlicense for otc spot trading with institutions. bitcoin power → ai, desks → licensed. which one matters most? 👇 not financial advice.\n\n#crypto #bitcoin #cryptonews #ai #trading",
+  "speed": 1.1
+}
