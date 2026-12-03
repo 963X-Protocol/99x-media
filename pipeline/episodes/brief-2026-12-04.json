@@ -1,0 +1,155 @@
+{
+  "id": "brief-2026-12-04",
+  "series": "DAILY BRIEF",
+  "badge": "BREAKING",
+  "date": "DEC 4, 2026",
+  "src": "data as of Dec 3, ~21:15 UTC · sources: Motley Fool, The Block, JournalArta, Brave New Coin, TokenPost/SoSoValue, Admiral Markets · not financial advice",
+  "tape": [
+    "BTC ~$52,263 ▼11.2%",
+    "ETH ~$1,610",
+    "SOL ~$68",
+    "24H LIQ $2.56B+",
+    "BTC ETFS +$190M DEC 2",
+    "JOBS TODAY · FED DEC 9"
+  ],
+  "tapeColor": "red",
+  "beats": [
+    {
+      "type": "hero",
+      "say": "Bitcoin crashed eleven percent to a two-year low as quantum security fears hit crypto.",
+      "cap": "Bitcoin crashed 11% to a two-year low as quantum security fears hit crypto.",
+      "k": "BITCOIN · DEC 3",
+      "from": 58866,
+      "to": 52263,
+      "dec": 0,
+      "prefix": "$",
+      "color": "red",
+      "sub": "▼11.2% 24h · briefly under $51K"
+    },
+    {
+      "type": "cards",
+      "say": "Ether is near sixteen ten after testing fifteen hundred. Solana is near sixty-eight.",
+      "cap": "ETH is near $1,610 after testing $1,500. SOL is near $68.",
+      "k": "MAJORS · DEC 3",
+      "items": [
+        {
+          "k": "ETHER",
+          "v": "~$1,610",
+          "n": "tested ~$1,500",
+          "color": "red"
+        },
+        {
+          "k": "SOLANA",
+          "v": "~$68",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "say": "Over two and a half billion was liquidated in a day, mostly longs.",
+      "cap": "Over $2.5B liquidated in 24h, mostly longs.",
+      "k": "CRYPTO LIQUIDATED · 24H",
+      "v": "$2.56B+",
+      "items": [
+        {
+          "label": "LONGS $2.11B",
+          "pct": 82,
+          "color": "red"
+        },
+        {
+          "label": "SHORTS ~$0.45B",
+          "pct": 18,
+          "color": "green"
+        }
+      ],
+      "note": "CoinGlass data via JournalArta"
+    },
+    {
+      "type": "cards",
+      "say": "Bitcoin E T Fs took in one hundred ninety million Wednesday, ending ten days of outflows.",
+      "cap": "BTC ETFs took in $190M Wednesday, ending 10 days of outflows.",
+      "k": "SPOT BTC ETF FLOWS · SOSOVALUE",
+      "items": [
+        {
+          "k": "WED · DEC 2",
+          "v": "+$190.2M",
+          "n": "10-day outflow streak ends",
+          "color": "green"
+        },
+        {
+          "k": "IBIT",
+          "v": "+$221.5M",
+          "n": "only fund with inflows",
+          "color": "teal"
+        }
+      ]
+    },
+    {
+      "type": "headline",
+      "say": "The trigger: an N S A push for quantum-safe encryption. No practical attack on Bitcoin has been shown.",
+      "cap": "The trigger: an NSA push for quantum-safe encryption. No practical attack on Bitcoin has been shown.",
+      "k": "THE DRIVER",
+      "text": "NSA quantum warning sparks crypto sell-off",
+      "sub": "The Block · Motley Fool",
+      "items": [
+        {
+          "k": "FEAR & GREED",
+          "v": "13",
+          "n": "extreme fear",
+          "color": "red"
+        },
+        {
+          "k": "PRACTICAL ATTACK",
+          "v": "None shown",
+          "color": "teal"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "say": "Coming up: the US jobs report today, the Fed on December ninth, then C P I on the tenth.",
+      "cap": "Coming up: the US jobs report today, the Fed on Dec 9, then CPI on Dec 10.",
+      "k": "COMING UP",
+      "items": [
+        {
+          "k": "FRI · DEC 4",
+          "v": "US JOBS REPORT"
+        },
+        {
+          "k": "WED · DEC 9",
+          "v": "FED DECISION"
+        },
+        {
+          "k": "THU · DEC 10",
+          "v": "US CPI"
+        }
+      ]
+    },
+    {
+      "type": "levels",
+      "say": "Levels to watch: fifty-five two fifty, fifty-three thousand, and fifty-one thousand below.",
+      "cap": "Levels to watch: $55,250, $53K, and $51K below.",
+      "k": "LEVELS TO WATCH · BTC",
+      "rows": [
+        {
+          "k": "NOV 21 LOW",
+          "v": "~$55,250",
+          "color": "amber"
+        },
+        {
+          "k": "REALISED PRICE",
+          "v": "~$53,000",
+          "color": "amber"
+        },
+        {
+          "k": "KEY THRESHOLD",
+          "v": "$51,000",
+          "color": "red"
+        }
+      ]
+    }
+  ],
+  "title": "Bitcoin crashes 11% to a two-year low on quantum fears, $2.5B liquidated | Daily Brief",
+  "caption": "bitcoin crashed ~11% to a two-year low as quantum security fears hit crypto 📉 btc ~$52,263, eth ~$1,610, sol ~$68. over $2.5b liquidated in 24h, ~$2.1b of it longs. the trigger: the nsa urged a faster move to quantum-safe encryption; no practical attack on bitcoin has been shown. btc etfs took in $190m wednesday, ending 10 days of outflows. coming up: jobs report today, fed dec 9, cpi dec 10. levels to watch: ~$55,250, ~$53k, $51k. not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #dailybrief #trading"
+}
