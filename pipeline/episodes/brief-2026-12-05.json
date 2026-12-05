@@ -1,0 +1,95 @@
+{
+  "id": "brief-2026-12-05",
+  "series": "DAILY BRIEF",
+  "badge": "WEEKEND",
+  "date": "DEC 5, 2026",
+  "src": "data as of Dec 5, ~00:00 UTC · sources: CoinGlass via Bitcoin.com, Crypto Briefing, TokenPost, The Block, SoSoValue, CNBC · not financial advice",
+  "tape": [
+    "BTC ~$45,000 ▼~13%",
+    "ETH ~$1,415",
+    "SOL ~$57 ▼~17%",
+    "24H LIQ $3.62B",
+    "BTC ETFS −$716M THU",
+    "FED DEC 9 · CPI DEC 10"
+  ],
+  "tapeColor": "red",
+  "beats": [
+    {
+      "type": "hero",
+      "say": "Bitcoin flash-crashed near forty-two thousand Friday night, then clawed back to about forty-five.",
+      "cap": "Bitcoin flash-crashed near $42K Friday night, then clawed back to ~$45K.",
+      "k": "BITCOIN · DEC 4",
+      "from": 52000,
+      "to": 45000,
+      "dec": 0,
+      "prefix": "$",
+      "color": "red",
+      "sub": "▼~13% 24h · low ~$41,666 on Bitstamp"
+    },
+    {
+      "type": "cards",
+      "say": "Ether fell to about fourteen fifteen. Solana dropped about seventeen percent, to fifty-seven.",
+      "cap": "ETH fell to ~$1,415. SOL dropped ~17%, to ~$57.",
+      "k": "MAJORS · 24H",
+      "items": [
+        {"k": "ETHEREUM", "v": "~$1,415", "n": "broke under $1,400", "color": "red"},
+        {"k": "SOLANA", "v": "~$57", "n": "▼~17%", "color": "red"}
+      ]
+    },
+    {
+      "type": "bars",
+      "say": "Three point six two billion was liquidated in a day. Almost nine in ten were longs.",
+      "cap": "$3.62B liquidated in 24h. Almost 9 in 10 were longs.",
+      "k": "LIQUIDATED · 24H",
+      "v": "$3.62B",
+      "items": [
+        {"label": "LONGS · ~$3.15B", "pct": 87, "color": "#B91C1C"},
+        {"label": "SHORTS · ~$0.47B", "pct": 13, "color": "#14532D"}
+      ],
+      "note": "CoinGlass via Bitcoin.com, Crypto Briefing"
+    },
+    {
+      "type": "headline",
+      "say": "The drivers: quantum security fears, then a weak jobs report. Payrolls fell six thousand.",
+      "cap": "The drivers: quantum security fears, then a weak jobs report. Payrolls fell 6,000.",
+      "k": "THE DRIVER",
+      "text": "Quantum fears + weak jobs hit crypto",
+      "items": [
+        {"k": "NOV PAYROLLS", "v": "−6,000", "n": "forecast ~+80K", "color": "red"},
+        {"k": "UNEMPLOYMENT", "v": "4.0%", "color": "amber"}
+      ]
+    },
+    {
+      "type": "cards",
+      "say": "Friday's E T F flows aren't out yet. Thursday saw seven hundred sixteen million leave.",
+      "cap": "Friday's ETF flows aren't out yet. Thursday saw $716M leave.",
+      "k": "SPOT BTC ETF FLOWS · SOSOVALUE",
+      "items": [
+        {"k": "THU · DEC 3", "v": "−$715.6M", "n": "all funds", "color": "red"},
+        {"k": "IBIT", "v": "−$420.4M", "n": "biggest exit", "color": "red"}
+      ]
+    },
+    {
+      "type": "list",
+      "say": "Next week: the Fed decides on December ninth, with a hike priced in, then C P I on the tenth.",
+      "cap": "Next week: the Fed decides Dec 9, with a hike priced in, then CPI on Dec 10.",
+      "k": "COMING UP",
+      "items": [
+        {"k": "WED · DEC 9", "v": "FED DECISION"},
+        {"k": "THU · DEC 10", "v": "US CPI · NOV"}
+      ]
+    },
+    {
+      "type": "levels",
+      "say": "Levels to watch: fifty thousand above, and Friday's low near forty-two thousand below.",
+      "cap": "Levels to watch: $50K above, Friday's low near $42K below.",
+      "k": "LEVELS TO WATCH · BTC",
+      "rows": [
+        {"k": "ABOVE", "v": "$50,000", "color": "green"},
+        {"k": "FRIDAY LOW", "v": "~$41,666", "color": "red"}
+      ]
+    }
+  ],
+  "title": "Bitcoin flash-crashes near $42K, $3.62B liquidated | Weekend Brief",
+  "caption": "bitcoin flash-crashed near $42k friday night, then clawed back to ~$45k 📉 eth ~$1,415, sol ~$57. $3.62b liquidated in 24h, almost 9 in 10 longs. drivers: quantum security fears, then a weak jobs report (payrolls −6,000). friday's etf flows aren't out yet; thursday saw −$716m. next week: fed dec 9, cpi dec 10. levels to watch: $50k above, ~$42k below. not financial advice. how are you handling this volatility?\n\n#bitcoin #crypto #ethereum #cryptonews #weekendbrief #trading"
+}
