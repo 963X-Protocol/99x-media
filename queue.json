@@ -509,8 +509,10 @@
       "file": "videos/brief-2026-12-05.mp4",
       "title": "Bitcoin flash-crashes near $42K, $3.62B liquidated | Weekend Brief",
       "caption": "bitcoin flash-crashed near $42k friday night, then clawed back to ~$45k 📉 eth ~$1,415, sol ~$57. $3.62b liquidated in 24h, almost 9 in 10 longs. drivers: quantum security fears, then a weak jobs report (payrolls −6,000). friday's etf flows aren't out yet; thursday saw −$716m. next week: fed dec 9, cpi dec 10. levels to watch: $50k above, ~$42k below. not financial advice. how are you handling this volatility?\n\n#bitcoin #crypto #ethereum #cryptonews #weekendbrief #trading",
-      "status": "draft",
-      "bufferUrl": ""
+      "status": "scheduled",
+      "bufferUrl": "",
+      "bufferPostId": "6b13610d553e4aa09cd4838a",
+      "dueAt": "2026-12-05T09:00:00+07:00"
     }
   ]
 }
