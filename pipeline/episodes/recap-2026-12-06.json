@@ -1,0 +1,136 @@
+{
+  "id": "recap-2026-12-06",
+  "series": "WEEKLY RECAP",
+  "badge": "THIS WEEK",
+  "date": "DEC 6, 2026",
+  "src": "data as of Dec 5 · sources: CoinGecko & CoinGlass via The Coin Republic, Blockonomi, Farside via crypto.news, The Crypto Desk, infopovod · not financial advice",
+  "tape": [
+    "BTC ~$44,600 ▼24.75% 7D",
+    "ETH ~$1,357 ▼16.4% 7D",
+    "24H LIQ $3.6B+",
+    "BTC ETFS −$1.80B WK",
+    "FED DEC 9",
+    "CPI DEC 10"
+  ],
+  "tapeColor": "teal",
+  "follow": "FOLLOW FOR THE WEEKLY RECAP",
+  "followSay": "Follow for the weekly recap.",
+  "beats": [
+    {
+      "type": "hero",
+      "say": "Bitcoin lost a quarter of its value this week, falling to about forty-four thousand six hundred.",
+      "cap": "Bitcoin lost a quarter of its value this week (−24.75%), falling to ~$44,600.",
+      "k": "BITCOIN · 7-DAY CHANGE",
+      "to": 24.75,
+      "from": 0,
+      "prefix": "−",
+      "suffix": "%",
+      "dec": 2,
+      "color": "red",
+      "sub": "~$44,600 · Sat, Dec 5 · CoinGecko"
+    },
+    {
+      "type": "cards",
+      "say": "Ether fell sixteen point four percent on the week, to about thirteen fifty-seven.",
+      "cap": "ETH fell 16.4% on the week, to ~$1,357.",
+      "k": "ETHER · SAT, DEC 5",
+      "items": [
+        {
+          "k": "ETHER",
+          "v": "$1,357",
+          "n": "−16.4% on the week",
+          "color": "red"
+        },
+        {
+          "k": "MONTHLY",
+          "v": "−43.1%",
+          "n": "CoinGecko via Coin Republic",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "type": "headline",
+      "say": "The big story: a Friday-night crash to forty-one six sixty-six, the lowest since January twenty twenty-four.",
+      "cap": "The big story: a Friday-night crash to $41,666, the lowest since January 2024.",
+      "k": "THE WEEK'S BIGGEST STORY",
+      "text": "Bitcoin crashes to lowest since Jan 2024",
+      "sub": "Quantum security fears + weak jobs data",
+      "items": [
+        {
+          "k": "LOW · BITSTAMP",
+          "v": "$41,666",
+          "n": "late Fri, Dec 4",
+          "color": "red"
+        },
+        {
+          "k": "24H LIQUIDATED",
+          "v": "$3.6B+",
+          "n": "mostly longs",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "say": "Bitcoin E T Fs lost one point eight billion this week. Ether E T Fs lost three hundred sixty-five million.",
+      "cap": "BTC ETFs lost $1.8B this week. ETH ETFs lost $365M.",
+      "k": "SPOT ETF FLOWS · NOV 30 – DEC 4",
+      "items": [
+        {
+          "k": "BITCOIN ETFS",
+          "v": "−$1.80B",
+          "n": "IBIT −$1.54B",
+          "color": "red"
+        },
+        {
+          "k": "ETHER ETFS",
+          "v": "−$364.7M",
+          "n": "out all 5 days",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "type": "headline",
+      "say": "Strategy added eleven hundred ninety-five Bitcoin, reaching eight hundred fifty-two thousand five hundred.",
+      "cap": "Strategy added 1,195 BTC, reaching 852,500 BTC.",
+      "k": "INSTITUTIONS · WEEK ENDED NOV 29",
+      "text": "Strategy adds 1,195 BTC",
+      "items": [
+        {
+          "k": "STRC BUYBACK",
+          "v": "$227.1M",
+          "color": "teal"
+        },
+        {
+          "k": "TOTAL HOLDINGS",
+          "v": "852,500 BTC",
+          "color": "teal"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "say": "Next week: the Fed on Wednesday, a hike about ninety-five percent priced. Then C P I, and a PUMP unlock.",
+      "cap": "Next week: the Fed on Wed, a hike ~95% priced. Then CPI, and a PUMP unlock.",
+      "k": "NEXT WEEK",
+      "items": [
+        {
+          "k": "WED · DEC 9",
+          "v": "FED DECISION"
+        },
+        {
+          "k": "THU · DEC 10",
+          "v": "US CPI · NOV"
+        },
+        {
+          "k": "DEC 11–12",
+          "v": "6.9B PUMP UNLOCK"
+        }
+      ]
+    }
+  ],
+  "title": "Bitcoin loses a quarter in a week, $3.6B+ liquidated, ETFs −$1.8B | Weekly Recap",
+  "caption": "the week in crypto 🗓️ btc fell 24.75% on the week to ~$44,600 after a friday-night crash to $41,666, its lowest since january 2024. eth −16.4% to ~$1,357. over $3.6b liquidated in 24h, mostly longs. drivers: quantum security fears and weak jobs data. btc etfs lost $1.80b this week, eth etfs $365m. strategy added 1,195 btc, reaching 852,500. next week: fed dec 9 (~95% hike priced), cpi dec 10, pump unlock dec 11–12. not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #weeklyrecap"
+}
