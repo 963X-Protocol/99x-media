@@ -1,0 +1,151 @@
+{
+  "id": "brief-2026-12-07",
+  "series": "DAILY BRIEF",
+  "badge": "BREAKING",
+  "date": "DEC 7, 2026",
+  "src": "data as of Dec 6, 13:00–20:00 UTC · sources: Bitcoin.com, TokenPost, crypto.news, CoinGlass via PANews, Crypto Briefing, Coinpaper, CoinGape, SoSoValue · not financial advice",
+  "tape": [
+    "BTC ~$46,400 ▲~10%",
+    "ETH ~$1,440",
+    "SOL ~$60.50 ▲8.3%",
+    "24H LIQ $641M",
+    "BTC ETFS −$1.8B WK",
+    "FED DEC 9 · CPI DEC 10"
+  ],
+  "tapeColor": "teal",
+  "beats": [
+    {
+      "type": "hero",
+      "say": "Bitcoin is back above forty-six thousand, up nearly ten percent from Saturday's crash near forty-one thousand.",
+      "cap": "Bitcoin is back above $46K, up nearly 10% from Saturday's crash near $41K.",
+      "k": "BITCOIN · DEC 6",
+      "from": 40800,
+      "to": 46400,
+      "dec": 0,
+      "prefix": "$",
+      "color": "green",
+      "sub": "▲~10% 24h · Saturday low ~$40,800"
+    },
+    {
+      "type": "cards",
+      "say": "Ether bounced to about fourteen forty. Solana jumped eight percent, above sixty.",
+      "cap": "ETH bounced to ~$1,440. SOL jumped 8%, above $60.",
+      "k": "MAJORS · 24H",
+      "items": [
+        {
+          "k": "ETHEREUM",
+          "v": "~$1,440",
+          "n": "▲6%+",
+          "color": "green"
+        },
+        {
+          "k": "SOLANA",
+          "v": "~$60.50",
+          "n": "▲8.3%",
+          "color": "green"
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "say": "Shorts got squeezed: about two thirds of six hundred forty-one million liquidated.",
+      "cap": "Shorts got squeezed: about 2/3 of $641M liquidated.",
+      "k": "LIQUIDATED · 24H",
+      "v": "$641M",
+      "items": [
+        {
+          "label": "SHORTS · $412M",
+          "pct": 64,
+          "color": "#14532D"
+        },
+        {
+          "label": "LONGS · $228M",
+          "pct": 36,
+          "color": "#B91C1C"
+        }
+      ],
+      "note": "CoinGlass via PANews"
+    },
+    {
+      "type": "headline",
+      "say": "The driver: relief after the quantum scare. Bitcoin is still down nearly half this year.",
+      "cap": "The driver: relief after the quantum scare. BTC is still down nearly half this year.",
+      "k": "THE DRIVER",
+      "text": "Relief bounce after the quantum scare",
+      "items": [
+        {
+          "k": "SHORTS · 15 MIN",
+          "v": "$115M",
+          "n": "wiped out",
+          "color": "amber"
+        },
+        {
+          "k": "BTC · YTD",
+          "v": "~−50%",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "say": "But E T Fs kept bleeding: one point eight billion left bitcoin funds last week.",
+      "cap": "But ETFs kept bleeding: $1.8B left bitcoin funds last week.",
+      "k": "SPOT ETF FLOWS · NOV 30–DEC 4",
+      "items": [
+        {
+          "k": "BTC ETFS",
+          "v": "−$1.8B",
+          "n": "IBIT −$1.54B",
+          "color": "red"
+        },
+        {
+          "k": "ETH ETFS",
+          "v": "−$364.7M",
+          "n": "weekly",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "say": "This week: the Fed decides Wednesday, a hike over ninety percent priced in, then C P I.",
+      "cap": "This week: the Fed decides Wednesday, a hike 90%+ priced in, then CPI.",
+      "k": "COMING UP",
+      "items": [
+        {
+          "k": "WED · DEC 9",
+          "v": "FED DECISION"
+        },
+        {
+          "k": "THU · DEC 10",
+          "v": "US CPI · NOV"
+        }
+      ]
+    },
+    {
+      "type": "levels",
+      "say": "Levels to watch: fifty thousand above, forty-five and forty-one thousand below.",
+      "cap": "Levels to watch: $50K above, $45K and $41K below.",
+      "k": "LEVELS TO WATCH · BTC",
+      "rows": [
+        {
+          "k": "ABOVE",
+          "v": "$50,000",
+          "color": "green"
+        },
+        {
+          "k": "SUPPORT",
+          "v": "~$45,000",
+          "color": "amber"
+        },
+        {
+          "k": "SATURDAY LOW",
+          "v": "~$40,800",
+          "color": "red"
+        }
+      ]
+    }
+  ],
+  "title": "Bitcoin snaps back above $46K as shorts get squeezed | Daily Brief",
+  "caption": "bitcoin snapped back above $46k, up nearly 10% a day after crashing near $41k 📈 eth ~$1,440, sol ~$60.50. $641m liquidated in 24h, about two thirds shorts. the driver: a relief bounce after the quantum scare, but btc is still down nearly half this year. etfs kept selling: −$1.8b from btc funds and −$365m from eth funds last week. this week: fed dec 9 (hike 90%+ priced), cpi dec 10. levels to watch: $50k above, $45k support, ~$40.8k saturday low. not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #dailybrief #trading"
+}
