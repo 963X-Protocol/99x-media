@@ -1,0 +1,156 @@
+{
+  "id": "brief-2026-12-08",
+  "series": "DAILY BRIEF",
+  "badge": "BREAKING",
+  "date": "DEC 8, 2026",
+  "src": "data as of Dec 7, 12:30–17:07 UTC · sources: Bitcoin.com News, BitcoinWorld/CoinPaprika, CoinGlass via PANews, The Block, SoSoValue, KuCoin News, crypto.news · not financial advice",
+  "tape": [
+    "BTC ~$47,230",
+    "ETH ~$1,484 ▲2.4%",
+    "SOL ~$62.45 ▲0.8%",
+    "24H LIQ $532M",
+    "BTC ETFS −$1.8B WK",
+    "FED DEC 9 · CPI DEC 10"
+  ],
+  "tapeColor": "teal",
+  "beats": [
+    {
+      "type": "hero",
+      "say": "Bitcoin just tied a 2022 record: nine red weeks in a row. Then it bounced to forty-eight six.",
+      "cap": "Bitcoin just tied a 2022 record: 9 red weeks in a row. Then it bounced to $48.6K.",
+      "k": "BITCOIN · DEC 7",
+      "from": 40810,
+      "to": 48600,
+      "dec": 0,
+      "prefix": "$",
+      "color": "green",
+      "sub": "Monday high · then ~$47,230 · weekend low ~$40,800"
+    },
+    {
+      "type": "cards",
+      "say": "Ether is near fourteen eighty-four, up two point four percent. Solana about sixty-two.",
+      "cap": "ETH is near $1,484, up 2.4%. SOL about $62.",
+      "k": "MAJORS · 24H",
+      "items": [
+        {
+          "k": "ETHEREUM",
+          "v": "~$1,484",
+          "n": "▲2.4%",
+          "color": "green"
+        },
+        {
+          "k": "SOLANA",
+          "v": "~$62.45",
+          "n": "▲0.8%",
+          "color": "green"
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "say": "Five hundred thirty-two million liquidated in a day, mostly longs this time.",
+      "cap": "$532M liquidated in a day, mostly longs this time.",
+      "k": "LIQUIDATED · 24H",
+      "v": "$532M",
+      "items": [
+        {
+          "label": "LONGS · $293M",
+          "pct": 55,
+          "color": "#B91C1C"
+        },
+        {
+          "label": "SHORTS · $239M",
+          "pct": 45,
+          "color": "#14532D"
+        }
+      ],
+      "note": "CoinGlass via PANews"
+    },
+    {
+      "type": "headline",
+      "say": "The driver: OpenAI and Anthropic said encryption flaws aren't an immediate threat. Fear stays extreme.",
+      "cap": "The driver: OpenAI and Anthropic said encryption flaws aren't an immediate threat. Fear stays extreme.",
+      "k": "THE DRIVER",
+      "text": "AI labs ease encryption fears",
+      "items": [
+        {
+          "k": "FEAR & GREED",
+          "v": "6",
+          "n": "extreme fear",
+          "color": "red"
+        },
+        {
+          "k": "BTC FUNDING",
+          "v": "−0.012%",
+          "n": "shorts paying",
+          "color": "amber"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "say": "E T Fs still bleeding: one point eight billion out of bitcoin funds last week.",
+      "cap": "ETFs still bleeding: $1.8B out of bitcoin funds last week.",
+      "k": "SPOT ETF FLOWS · NOV 30–DEC 4",
+      "items": [
+        {
+          "k": "BTC ETFS",
+          "v": "−$1.8B",
+          "n": "IBIT −$1.54B",
+          "color": "red"
+        },
+        {
+          "k": "ETH ETFS",
+          "v": "−$364.6M",
+          "n": "10th week out",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "say": "This week: the Fed decides Wednesday, a hike about ninety-five percent priced, then C P I Thursday.",
+      "cap": "This week: the Fed decides Wednesday, a hike ~95% priced, then CPI Thursday.",
+      "k": "COMING UP",
+      "items": [
+        {
+          "k": "WED · DEC 9",
+          "v": "FED DECISION"
+        },
+        {
+          "k": "WED · DEC 9",
+          "v": "BROADCOM EARNINGS"
+        },
+        {
+          "k": "THU · DEC 10",
+          "v": "US CPI · NOV"
+        }
+      ]
+    },
+    {
+      "type": "levels",
+      "say": "Levels to watch: fifty thousand above, forty-five thousand support, weekend low near forty-one.",
+      "cap": "Levels to watch: $50K above, $45K support, weekend low near $41K.",
+      "k": "LEVELS TO WATCH · BTC",
+      "rows": [
+        {
+          "k": "ABOVE",
+          "v": "$50,000",
+          "color": "green"
+        },
+        {
+          "k": "SUPPORT",
+          "v": "~$45,000",
+          "color": "amber"
+        },
+        {
+          "k": "WEEKEND LOW",
+          "v": "~$40,800",
+          "color": "red"
+        }
+      ]
+    }
+  ],
+  "title": "Bitcoin ties a 2022 record: 9 red weeks, then a bounce | Daily Brief",
+  "caption": "bitcoin just tied its 2022 record with 9 straight red weeks, then bounced to $48.6k on monday before cooling to ~$47.2k 📉📈 eth ~$1,484, sol ~$62. $532m liquidated in 24h, longs took the bigger hit. the driver: openai and anthropic said the encryption flaws they found aren't an immediate threat, but fear & greed sits at 6. btc etfs lost $1.8b last week, eth etfs $364.6m. this week: fed dec 9 (25bp hike ~95% priced), broadcom earnings dec 9, cpi dec 10. levels to watch: $50k above, $45k support, ~$40.8k weekend low. not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #dailybrief #trading"
+}
