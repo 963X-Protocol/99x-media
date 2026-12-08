@@ -1,0 +1,156 @@
+{
+  "id": "brief-2026-12-09",
+  "series": "DAILY BRIEF",
+  "badge": "BREAKING",
+  "date": "DEC 9, 2026",
+  "src": "data as of Dec 8, 03:48–17:11 UTC · sources: crypto.news, CoinDesk, CoinGlass via PANews, Farside via Coinpaper, CryptoTicker, Crypto Briefing, KuCoin News · not financial advice",
+  "tape": [
+    "BTC ~$46,270",
+    "ETH ~$1,412",
+    "SOL ~$59 ▼3.2%",
+    "24H LIQ $266M",
+    "BTC ETFS +$214M",
+    "FED DEC 9 · CPI DEC 10"
+  ],
+  "tapeColor": "red",
+  "beats": [
+    {
+      "type": "hero",
+      "say": "Fed day. Markets price a rate hike at about ninety-seven percent, and bitcoin slipped to forty-six thousand.",
+      "cap": "Fed day. Markets price a rate hike at ~97%, and bitcoin slipped to $46K.",
+      "k": "BITCOIN · DEC 8",
+      "from": 48700,
+      "to": 46270,
+      "dec": 0,
+      "prefix": "$",
+      "color": "red",
+      "sub": "Coinbase · from a ~$48,700 Monday high"
+    },
+    {
+      "type": "cards",
+      "say": "Ether is around fourteen twelve. Solana near fifty-nine, down three percent.",
+      "cap": "ETH is around $1,412. SOL near $59, down 3%.",
+      "k": "MAJORS · DEC 8",
+      "items": [
+        {
+          "k": "ETHEREUM",
+          "v": "~$1,412",
+          "n": "Coinbase",
+          "color": "red"
+        },
+        {
+          "k": "SOLANA",
+          "v": "~$59",
+          "n": "▼3.2% · 24h",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "say": "Two hundred sixty-six million liquidated in a day, longs took the bigger hit.",
+      "cap": "$266M liquidated in a day, longs took the bigger hit.",
+      "k": "LIQUIDATED · 24H",
+      "v": "$266M",
+      "items": [
+        {
+          "label": "LONGS · $151M",
+          "pct": 57,
+          "color": "#B91C1C"
+        },
+        {
+          "label": "SHORTS · $115M",
+          "pct": 43,
+          "color": "#14532D"
+        }
+      ],
+      "note": "CoinGlass via PANews"
+    },
+    {
+      "type": "cards",
+      "say": "But E T F money came back: two hundred fourteen million into bitcoin funds Monday, led by Fidelity.",
+      "cap": "But ETF money came back: $214M into bitcoin funds Monday, led by Fidelity.",
+      "k": "SPOT BTC ETF FLOWS · DEC 7",
+      "items": [
+        {
+          "k": "BTC ETFS",
+          "v": "+$214M",
+          "n": "after −$1.8B week",
+          "color": "green"
+        },
+        {
+          "k": "FIDELITY FBTC",
+          "v": "+$340.4M",
+          "n": "IBIT −$119.6M",
+          "color": "green"
+        }
+      ]
+    },
+    {
+      "type": "headline",
+      "say": "The driver: a quarter-point Fed hike to four to four and a quarter percent. Fear sits at seven.",
+      "cap": "The driver: a quarter-point Fed hike to 4–4.25%. Fear sits at 7.",
+      "k": "THE DRIVER",
+      "text": "Fed set to hike 25bp on Wednesday",
+      "items": [
+        {
+          "k": "HIKE ODDS",
+          "v": "97.4%",
+          "n": "Polymarket",
+          "color": "amber"
+        },
+        {
+          "k": "FEAR & GREED",
+          "v": "7",
+          "n": "extreme fear",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "say": "Coming up: the Fed at two p m Eastern, Warsh at two thirty, then C P I Thursday.",
+      "cap": "Coming up: the Fed at 2pm ET, Warsh at 2:30, then CPI Thursday.",
+      "k": "COMING UP",
+      "items": [
+        {
+          "k": "WED · 2PM ET",
+          "v": "FED DECISION"
+        },
+        {
+          "k": "WED · 2:30PM ET",
+          "v": "WARSH PRESSER"
+        },
+        {
+          "k": "THU · DEC 10",
+          "v": "US CPI · NOV"
+        }
+      ]
+    },
+    {
+      "type": "levels",
+      "say": "Levels to watch: forty-eight seven above, forty-six four weekly close, forty-one weekend low.",
+      "cap": "Levels to watch: $48.7K above, $46.4K weekly close, $41K weekend low.",
+      "k": "LEVELS TO WATCH · BTC",
+      "rows": [
+        {
+          "k": "ABOVE",
+          "v": "~$48,700",
+          "color": "green"
+        },
+        {
+          "k": "WEEKLY CLOSE",
+          "v": "~$46,406",
+          "color": "amber"
+        },
+        {
+          "k": "WEEKEND LOW",
+          "v": "~$40,800",
+          "color": "red"
+        }
+      ]
+    }
+  ],
+  "title": "Fed day: hike ~97% priced, bitcoin slips to $46K | Daily Brief",
+  "caption": "fed day: markets price a 25bp hike at ~97% (polymarket) and bitcoin slipped to ~$46.3k after a ~$48.7k monday high 📉 eth ~$1,412, sol ~$59. $266m liquidated in 24h, longs took the bigger hit. but etf money came back: +$214m into spot btc etfs on dec 7, fidelity's fbtc +$340.4m while ibit saw −$119.6m. fear & greed at 7. coming up: fed decision 2pm et, warsh presser 2:30pm et, cpi thursday dec 10. levels to watch: ~$48.7k monday high, ~$46.4k weekly close, ~$40.8k weekend low. not financial advice.\n\n#bitcoin #crypto #fed #cryptonews #dailybrief #trading"
+}
