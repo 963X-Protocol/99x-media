@@ -1,0 +1,156 @@
+{
+  "id": "brief-2026-12-10",
+  "series": "DAILY BRIEF",
+  "badge": "BREAKING",
+  "date": "DEC 10, 2026",
+  "src": "data as of Dec 9, 19:43–22:33 UTC · sources: Motley Fool (FMP), Bitcoin.com News (CoinGlass), The Block (SoSoValue), crypto.news, CoinDesk · not financial advice",
+  "tape": [
+    "BTC ~$50,220 ▲6.2%",
+    "ETH ~$1,510 ▲5.7%",
+    "SOL ~$61.9 ▲3.8%",
+    "24H LIQ $471M+",
+    "BTC ETFS +$418M",
+    "CPI THU DEC 10"
+  ],
+  "tapeColor": "teal",
+  "beats": [
+    {
+      "type": "hero",
+      "say": "The Fed hiked rates, and bitcoin still jumped six percent, back to fifty thousand.",
+      "cap": "The Fed hiked rates, and bitcoin still jumped 6%, back to $50K.",
+      "k": "BITCOIN · DEC 9",
+      "from": 46850,
+      "to": 50220,
+      "dec": 0,
+      "prefix": "$",
+      "color": "green",
+      "sub": "▲6.2% · 24h low ~$46,850"
+    },
+    {
+      "type": "cards",
+      "say": "Ether rose almost six percent to about fifteen ten. Solana near sixty-two, up nearly four.",
+      "cap": "ETH rose ~5.7% to ~$1,510. SOL near $62, up ~3.8%.",
+      "k": "MAJORS · DEC 9",
+      "items": [
+        {
+          "k": "ETHEREUM",
+          "v": "~$1,510",
+          "n": "▲5.7% · 24h",
+          "color": "green"
+        },
+        {
+          "k": "SOLANA",
+          "v": "~$61.9",
+          "n": "▲3.8% · 24h",
+          "color": "green"
+        }
+      ]
+    },
+    {
+      "type": "headline",
+      "say": "The driver: a quarter-point hike, twelve to zero, and two more pencilled in for twenty twenty-seven.",
+      "cap": "The driver: a 25bp hike, 12–0, and two more pencilled in for 2027.",
+      "k": "THE DRIVER",
+      "text": "Fed hikes 25bp to 4.00–4.25%",
+      "items": [
+        {
+          "k": "VOTE",
+          "v": "12–0",
+          "n": "FOMC",
+          "color": "amber"
+        },
+        {
+          "k": "2027 MEDIAN DOT",
+          "v": "4.6%",
+          "n": "from 4.1% in Sept",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "say": "Shorts got squeezed: over four hundred seventy million liquidated, mostly shorts.",
+      "cap": "Shorts got squeezed: $471M+ liquidated, mostly shorts.",
+      "k": "LIQUIDATED · 24H",
+      "items": [
+        {
+          "k": "TOTAL",
+          "v": "$471M+",
+          "n": "CoinGlass",
+          "color": "white"
+        },
+        {
+          "k": "SHORTS",
+          "v": "$318M",
+          "n": "BTC shorts $214M",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "say": "E T F money is back: four hundred eighteen million into bitcoin funds on Tuesday.",
+      "cap": "ETF money is back: $418M into bitcoin funds on Tuesday.",
+      "k": "SPOT BTC ETF FLOWS · DEC 8",
+      "items": [
+        {
+          "k": "BTC ETFS",
+          "v": "+$418.1M",
+          "n": "2 days: +$632M",
+          "color": "green"
+        },
+        {
+          "k": "FIDELITY FBTC",
+          "v": "+$298.2M",
+          "n": "IBIT +$135.9M",
+          "color": "green"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "say": "Coming up: C P I today, options expiry Friday, Fed minutes December thirtieth.",
+      "cap": "Coming up: CPI today, options expiry Friday, Fed minutes Dec 30.",
+      "k": "COMING UP",
+      "items": [
+        {
+          "k": "THU · DEC 10",
+          "v": "US CPI · NOV"
+        },
+        {
+          "k": "FRI · DEC 11",
+          "v": "OPTIONS EXPIRY"
+        },
+        {
+          "k": "WED · DEC 30",
+          "v": "FOMC MINUTES"
+        }
+      ]
+    },
+    {
+      "type": "levels",
+      "say": "Levels to watch: fifty-one thousand peak, forty-eight thousand support, forty-six eight fifty low.",
+      "cap": "Levels to watch: $51K peak, $48K support, $46,850 low.",
+      "k": "LEVELS TO WATCH · BTC",
+      "rows": [
+        {
+          "k": "PRE-FED PEAK",
+          "v": "~$50,990",
+          "color": "green"
+        },
+        {
+          "k": "SUPPORT",
+          "v": "~$48,000",
+          "color": "amber"
+        },
+        {
+          "k": "24H LOW",
+          "v": "~$46,850",
+          "color": "red"
+        }
+      ]
+    }
+  ],
+  "title": "Fed hikes, bitcoin jumps 6% back to $50K anyway | Daily Brief",
+  "caption": "the fed hiked 25bp to 4–4.25% (12–0, two more hikes pencilled in for 2027) and bitcoin still jumped ~6.2% to ~$50.2k 📈 eth ~$1,510 (+5.7%), sol ~$61.9 (+3.8%). shorts got squeezed: $471m+ liquidated in 24h, $318m of it shorts. etf money is back: +$418.1m into spot btc etfs on dec 8, the biggest day in over a month, led by fidelity's fbtc (+$298.2m). coming up: november cpi today, options expiry friday, fomc minutes dec 30. levels to watch: ~$50,990 pre-fed peak, ~$48k support (21shares), ~$46,850 24h low. not financial advice.\n\n#bitcoin #crypto #fed #cryptonews #dailybrief #trading"
+}
