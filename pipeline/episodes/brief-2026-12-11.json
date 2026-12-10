@@ -1,0 +1,153 @@
+{
+  "id": "brief-2026-12-11",
+  "series": "DAILY BRIEF",
+  "badge": "BREAKING",
+  "date": "DEC 11, 2026",
+  "src": "data as of Dec 10, 15:00–21:52 UTC · sources: The Coin Republic (CMC), Wisevoter (Binance, CoinGlass), Crypto Times, FinScans, Bloomingbit (SoSoValue), Invezz, NewsBTC · not financial advice",
+  "tape": [
+    "BTC ~$47,500 ▼6.5%",
+    "ETH ~$1,468",
+    "24H LIQ $531M+",
+    "CPI 3.7% Y/Y",
+    "BTC ETFS +$177M",
+    "FEAR & GREED 5"
+  ],
+  "tapeColor": "red",
+  "beats": [
+    {
+      "type": "hero",
+      "say": "Bitcoin gave back its Fed rally: down six and a half percent, to about forty-seven five.",
+      "cap": "Bitcoin gave back its Fed rally: down 6.5%, to ~$47.5K.",
+      "k": "BITCOIN · DEC 10",
+      "from": 51000,
+      "to": 47500,
+      "dec": 0,
+      "prefix": "$",
+      "color": "red",
+      "sub": "▼6.5% · 24h · Wed high ~$51K"
+    },
+    {
+      "type": "cards",
+      "say": "Ether slipped to about fourteen sixty-eight. Fear and greed: five, extreme fear.",
+      "cap": "ETH slipped to ~$1,468. Fear & Greed: 5, extreme fear.",
+      "k": "MARKET · DEC 10",
+      "items": [
+        {
+          "k": "ETHEREUM",
+          "v": "~$1,468",
+          "n": "Binance · Dec 10",
+          "color": "red"
+        },
+        {
+          "k": "FEAR & GREED",
+          "v": "5",
+          "n": "Extreme fear",
+          "color": "amber"
+        }
+      ]
+    },
+    {
+      "type": "headline",
+      "say": "The driver: a hawkish Fed hike, then C P I at three point seven. Core two point nine, a one-year high.",
+      "cap": "The driver: a hawkish Fed hike, then CPI at 3.7%. Core 2.9%, a one-year high.",
+      "k": "THE DRIVER",
+      "text": "November CPI 3.7% y/y, in line",
+      "sub": "after a 25bp Fed hike to 4.00–4.25%",
+      "items": [
+        {
+          "k": "CORE CPI Y/Y",
+          "v": "2.9%",
+          "n": "from 2.6%",
+          "color": "red"
+        },
+        {
+          "k": "HEADLINE M/M",
+          "v": "-0.1%",
+          "n": "gasoline -8.6%",
+          "color": "amber"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "say": "Over five hundred thirty million liquidated, three seventy-five million of it longs.",
+      "cap": "$531M+ liquidated, $375M of it longs.",
+      "k": "LIQUIDATED · 24H",
+      "items": [
+        {
+          "k": "TOTAL",
+          "v": "$531M+",
+          "n": "CoinGlass",
+          "color": "white"
+        },
+        {
+          "k": "LONGS",
+          "v": "$375M",
+          "n": "shorts $156M",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "say": "E T F buyers stayed: one seventy-seven million in Wednesday, eight hundred nine million in three days.",
+      "cap": "ETF buyers stayed: $177M in Wednesday, $809M in three days.",
+      "k": "SPOT BTC ETF FLOWS · DEC 9",
+      "items": [
+        {
+          "k": "BTC ETFS",
+          "v": "+$177.1M",
+          "n": "3 days: +$809M",
+          "color": "green"
+        },
+        {
+          "k": "FIDELITY FBTC",
+          "v": "+$130.2M",
+          "n": "IBIT +$60.9M",
+          "color": "green"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "say": "Coming up: options expiry this morning, the month's biggest on Christmas Day.",
+      "cap": "Coming up: options expiry this morning, the month's biggest on Christmas Day.",
+      "k": "COMING UP",
+      "items": [
+        {
+          "k": "FRI · DEC 11 · 08:00 UTC",
+          "v": "BTC OPTIONS EXPIRY"
+        },
+        {
+          "k": "FRI · DEC 25",
+          "v": "BIGGEST EXPIRY BY OI"
+        }
+      ]
+    },
+    {
+      "type": "levels",
+      "say": "Levels to watch: fifty-one thousand, forty-six thousand, and forty-four four hundred.",
+      "cap": "Levels to watch: $51K, $46K, and $44,400.",
+      "k": "LEVELS TO WATCH · BTC",
+      "rows": [
+        {
+          "k": "WED HIGH",
+          "v": "~$51,000",
+          "color": "green"
+        },
+        {
+          "k": "BUYERS · COINGLASS",
+          "v": "~$46,000",
+          "color": "amber"
+        },
+        {
+          "k": "KEY · BITFINEX",
+          "v": "~$44,400",
+          "color": "red"
+        }
+      ]
+    }
+  ],
+  "title": "Bitcoin gives back its Fed rally, slides 6.5% to $47.5K | Daily Brief",
+  "caption": "bitcoin gave back its whole fed rally: down ~6.5% in 24h to ~$47.5k after topping ~$51k on wednesday 📉 eth ~$1,468. the driver: a hawkish 25bp fed hike to 4–4.25%, then november cpi at 3.7% y/y with core at 2.9%, highest in over a year (headline in line with forecasts). longs got hit: $531m+ liquidated in 24h, $375m of it longs (coinglass). etf buyers kept coming: +$177.1m into spot btc etfs on dec 9, +$809m over three days, led by fidelity's fbtc. fear & greed: 5. coming up: btc options expiry today 08:00 utc, the month's biggest expiry dec 25. levels to watch: ~$51k wed high, ~$46k buyer interest (coinglass), ~$44,400 key level (bitfinex). not financial advice.\n\n#bitcoin #crypto #cpi #cryptonews #dailybrief #trading"
+}
