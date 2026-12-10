@@ -1,0 +1,138 @@
+{
+  "id": "insight-2026-12-10",
+  "series": "INSIGHT",
+  "badge": "DEAL FLOW",
+  "badgeColor": "purple",
+  "date": "DEC 10, 2026",
+  "src": "data as of Dec 10, 2026 · sources: The Block, Benzinga, Forbes, CoinMarketCap, Cryptopolitan, NewsBTC, Crypto Briefing, CoinCentral, Crypto Times · not financial advice",
+  "tape": [
+    "GME SOLD ~3,858 BTC",
+    "GME BTC LEFT: 0",
+    "HOOD US PERPS LIVE",
+    "8 COINS · UP TO 10X",
+    "TETHER → ETHENA",
+    "ENA OPTION UP TO 3%"
+  ],
+  "tapeColor": "purple",
+  "follow": "FOLLOW FOR DAILY INSIGHT",
+  "followSay": "Follow for more insight.",
+  "followCap": "Follow for more insight.",
+  "beats": [
+    {
+      "type": "hero",
+      "say": "GameStop just emptied its bitcoin treasury, selling coins for three hundred twenty-nine million.",
+      "cap": "GameStop just emptied its bitcoin treasury, selling coins for $329M.",
+      "k": "GAMESTOP · 10-Q · QUARTER TO OCT 31",
+      "text": "$328.7M",
+      "color": "purple",
+      "sub": "~3,858 BTC sold · ~$85,200 each"
+    },
+    {
+      "type": "headline",
+      "say": "It paid five hundred million for forty-seven hundred ten bitcoin last year, and sold nearly twenty percent below that.",
+      "cap": "It paid $500M for 4,710 BTC last year, and sold nearly 20% below that.",
+      "k": "TREASURY · GAMESTOP",
+      "text": "GameStop exits bitcoin below its cost",
+      "items": [
+        {
+          "k": "BOUGHT (MAY 2025)",
+          "v": "$500M",
+          "color": "amber"
+        },
+        {
+          "k": "VS. PURCHASE PRICE",
+          "v": "~20% LOWER",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "say": "The filing says no digital assets remained at October thirty-first.",
+      "cap": "The filing says no digital assets remained at October 31.",
+      "k": "GAMESTOP · 10-Q FILING",
+      "text": "No digital assets or related receivables remained at October 31, 2026",
+      "who": "GameStop quarterly filing, via The Block"
+    },
+    {
+      "type": "headline",
+      "say": "Same day, Robinhood launched crypto perps for eligible U S customers: eight coins, up to ten-x, twenty-four seven.",
+      "cap": "Same day, Robinhood launched crypto perps for eligible US customers: 8 coins, up to 10x, 24/7.",
+      "k": "EXCHANGES · ROBINHOOD",
+      "text": "Robinhood opens crypto perps to US traders",
+      "items": [
+        {
+          "k": "MAX LEVERAGE",
+          "v": "UP TO 10X",
+          "color": "amber"
+        },
+        {
+          "k": "VENUE",
+          "v": "BITSTAMP",
+          "color": "teal"
+        }
+      ]
+    },
+    {
+      "type": "headline",
+      "say": "It needs the volume: app crypto trading fell fifty-one percent year over year in October.",
+      "cap": "It needs the volume: app crypto trading fell 51% year over year in October.",
+      "k": "ROBINHOOD · OCTOBER DATA",
+      "text": "Robinhood app crypto volume falls 51%",
+      "items": [
+        {
+          "k": "OCT APP VOLUME",
+          "v": "$6.8B",
+          "color": "white"
+        },
+        {
+          "k": "YEAR OVER YEAR",
+          "v": "▼51%",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "type": "headline",
+      "say": "And Tether plans a strategic investment in Ethena Labs, with an option on up to three percent of the E N A supply.",
+      "cap": "And Tether plans a strategic investment in Ethena Labs, with an option on up to 3% of the ENA supply.",
+      "k": "STABLECOINS · TETHER",
+      "text": "Tether to invest in Ethena Labs",
+      "items": [
+        {
+          "k": "ENA OPTION",
+          "v": "UP TO 3%",
+          "color": "purple"
+        },
+        {
+          "k": "DEAL SIZE",
+          "v": "UNDISCLOSED",
+          "color": "grey"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "say": "Why it matters: one treasury cashed out, while leverage and stablecoin liquidity spread. Watch who follows.",
+      "cap": "Why it matters: one treasury cashed out, while leverage and stablecoin liquidity spread. Watch who follows.",
+      "k": "WHAT TO WATCH",
+      "items": [
+        {
+          "k": "TREASURIES",
+          "v": "HOLD OR SELL?"
+        },
+        {
+          "k": "US PERPS",
+          "v": "ROBINHOOD FLOW"
+        },
+        {
+          "k": "STABLECOINS",
+          "v": "USDT INTO DEFI"
+        }
+      ]
+    }
+  ],
+  "title": "GameStop empties its bitcoin treasury, Robinhood launches US perps, Tether backs Ethena",
+  "caption": "deal flow 🏦 gamestop emptied its bitcoin treasury: it sold ~3,858 btc for $328.7m (~$85,200 each), nearly 20% below its 2025 purchase price, and its filing says no digital assets remained at oct 31. same day, robinhood opened crypto perpetual futures to eligible us customers: 8 coins, up to 10x, 24/7, routed to bitstamp. its app crypto volume fell 51% yoy in october. and tether plans a strategic investment in ethena labs, with an option on up to 3% of ena supply (terms undisclosed). what's your read? 👇 not financial advice.\n\n#crypto #bitcoin #cryptonews #gamestop #robinhood #trading",
+  "speed": 1.1
+}
