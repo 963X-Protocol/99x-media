@@ -1,0 +1,141 @@
+{
+  "id": "brief-2026-12-12",
+  "series": "DAILY BRIEF",
+  "badge": "WEEKEND",
+  "date": "DEC 12, 2026",
+  "src": "data as of Dec 11, late UTC · sources: CoinGlass, U.Today, Tokenpost, CoinDesk, KuCoin & PANews (CoinGlass), Bloomingbit (SoSoValue) · not financial advice",
+  "tape": [
+    "BTC ~$46,900",
+    "ETH ~$1,450",
+    "SOL ~$57",
+    "24H LIQ $380M+",
+    "BTC ETFS -$41M"
+  ],
+  "tapeColor": "red",
+  "beats": [
+    {
+      "type": "hero",
+      "say": "Bitcoin starts the weekend under forty-seven thousand, more than four thousand below Wednesday's high.",
+      "cap": "Bitcoin starts the weekend under $47K, $4K+ below Wednesday's high.",
+      "k": "BITCOIN · DEC 11",
+      "from": 51000,
+      "to": 46900,
+      "dec": 0,
+      "prefix": "$",
+      "color": "red",
+      "sub": "Wed high ~$51,023 · CoinGlass"
+    },
+    {
+      "type": "cards",
+      "say": "Ether sits near fourteen fifty. Solana near fifty-seven.",
+      "cap": "ETH sits near $1,450. SOL near $57.",
+      "k": "MARKET · DEC 11",
+      "items": [
+        {
+          "k": "ETHEREUM",
+          "v": "~$1,450",
+          "n": "Tokenpost",
+          "color": "red"
+        },
+        {
+          "k": "SOLANA",
+          "v": "~$57",
+          "n": "U.Today",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "type": "headline",
+      "say": "The driver: A I funding fears sank tech stocks, and bitcoin dropped nearly five percent to forty-six seven.",
+      "cap": "The driver: AI funding fears sank tech stocks. BTC dropped nearly 5% to $46.7K.",
+      "k": "THE DRIVER",
+      "text": "AI funding fears sink tech stocks",
+      "sub": "risk-off spread from Wall Street to Asia",
+      "items": [
+        {
+          "k": "BTC LOW",
+          "v": "~$46,700",
+          "n": "▼ nearly 5% · CoinDesk",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "say": "Over three hundred eighty million liquidated in a day, more than seventy percent of it longs.",
+      "cap": "$380M+ liquidated in a day, 70%+ of it longs.",
+      "k": "LIQUIDATED · 24H",
+      "items": [
+        {
+          "k": "TOTAL",
+          "v": "$380M+",
+          "n": "CoinGlass",
+          "color": "white"
+        },
+        {
+          "k": "LONGS",
+          "v": "70%+",
+          "n": "of the total",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "say": "E T F buyers paused: forty-one million out Thursday, ending a three-day, eight hundred nine million inflow run.",
+      "cap": "ETF buyers paused: $41M out Thursday, ending a 3-day, $809M inflow run.",
+      "k": "SPOT BTC ETF FLOWS · DEC 10",
+      "items": [
+        {
+          "k": "BTC ETFS",
+          "v": "-$41.05M",
+          "n": "SoSoValue",
+          "color": "red"
+        },
+        {
+          "k": "BLACKROCK IBIT",
+          "v": "+$40.8M",
+          "n": "FBTC -$41.2M",
+          "color": "green"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "say": "Next week: the E C B and Bank of England decide Thursday, the Bank of Japan Friday.",
+      "cap": "Next week: the ECB and Bank of England decide Thursday, the Bank of Japan Friday.",
+      "k": "NEXT WEEK",
+      "items": [
+        {
+          "k": "THU · DEC 17",
+          "v": "ECB + BOE DECISIONS"
+        },
+        {
+          "k": "FRI · DEC 18",
+          "v": "BOJ DECISION"
+        }
+      ]
+    },
+    {
+      "type": "levels",
+      "say": "Levels to watch: fifty-one thousand above, forty-six seven below.",
+      "cap": "Levels to watch: $51K above, $46.7K below.",
+      "k": "LEVELS TO WATCH · BTC",
+      "rows": [
+        {
+          "k": "WED HIGH",
+          "v": "~$51,000",
+          "color": "green"
+        },
+        {
+          "k": "THU LOW",
+          "v": "~$46,700",
+          "color": "red"
+        }
+      ]
+    }
+  ],
+  "title": "Bitcoin starts the weekend under $47K as AI fears hit tech | Weekend Brief",
+  "caption": "bitcoin starts the weekend under $47k, ~$46.9k and more than $4k below wednesday's ~$51k high 📉 eth ~$1,450, sol ~$57. the driver: ai funding fears sank tech stocks and btc dropped nearly 5% to ~$46.7k. longs got hit: $380m+ liquidated in 24h, 70%+ of it longs (coinglass). etf buyers paused: -$41.05m from spot btc etfs on thursday (sosovalue), ending a 3-day $809m inflow run; ibit still took +$40.8m. next week: ecb + bank of england decide thursday, bank of japan friday. levels to watch: ~$51k wed high, ~$46.7k thu low. what's your weekend plan? 👇 not financial advice.\n\n#bitcoin #crypto #cryptonews #weekendbrief #trading"
+}
