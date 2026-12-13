@@ -608,6 +608,14 @@
       "bufferPostId": "6b1c9bbabc9ba00e323b9318",
       "dueAt": "",
       "note": "Buffer upload_asset failed (connector needs reconnect with more permissions); draft has caption/title but NO video attached. Fact check passed; intended dueAt 2026-12-12T09:00:00+07:00. Friday Dec 11 ETF flows not yet published, used Dec 10."
+    },
+    {
+      "id": "recap-2026-12-13",
+      "file": "videos/recap-2026-12-13.mp4",
+      "title": "Bitcoin's 9th straight losing week: −7.5% after the Fed hike | Weekly Recap",
+      "caption": "the week in crypto 🗓️ btc fell ~7.5% on the week to ~$47,649, its 9th straight weekly loss (coinglass). the big story: the fed hiked 25bp to 4–4.25% on dec 9; btc touched ~$51,100 that day, then sold off. us inflation 3.7% y/y in november. spot btc etfs still took in +$571.3m for dec 7–11, led by fidelity's fbtc (+$606.1m). strategy added 500 btc for $24.1m, reaching 853,000 btc. next week: us ppi tue dec 15, retail sales wed dec 16, ecb + bank of england + micron earnings thu dec 17, bank of japan fri dec 18, layerzero (zro) unlock dec 20. not financial advice.\n\n#bitcoin #crypto #cryptonews #weeklyrecap #fed",
+      "status": "draft",
+      "bufferUrl": ""
     }
   ]
 }

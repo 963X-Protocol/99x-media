@@ -1,0 +1,135 @@
+{
+  "id": "recap-2026-12-13",
+  "series": "WEEKLY RECAP",
+  "badge": "THIS WEEK",
+  "date": "DEC 13, 2026",
+  "src": "data as of Dec 12 · sources: Wisevoter (Farside), 24/7 Wall St. (CoinGlass), KuCoin, The Block, investinglive, Stock Titan · not financial advice",
+  "tape": [
+    "BTC ~$47,649 ▼7.5% 7D",
+    "ETH ~$1,460",
+    "BTC ETFS +$571M WK",
+    "FED 4–4.25%",
+    "ECB · BOE DEC 17",
+    "BOJ DEC 18"
+  ],
+  "tapeColor": "teal",
+  "follow": "FOLLOW FOR THE WEEKLY RECAP",
+  "followSay": "Follow for the weekly recap.",
+  "beats": [
+    {
+      "type": "hero",
+      "say": "Bitcoin fell about seven and a half percent this week, to around forty-seven thousand six hundred.",
+      "cap": "Bitcoin fell ~7.5% this week, to ~$47,600.",
+      "k": "BITCOIN · 7-DAY CHANGE",
+      "to": 7.5,
+      "from": 0,
+      "prefix": "−",
+      "suffix": "%",
+      "dec": 1,
+      "color": "red",
+      "sub": "~$47,649 · Sat, Dec 12 · Wisevoter"
+    },
+    {
+      "type": "headline",
+      "say": "The big story: a Fed hike to four to four and a quarter percent. Bitcoin hit fifty-one thousand, then faded.",
+      "cap": "The big story: a Fed hike to 4–4.25%. BTC hit $51.1K, then faded.",
+      "k": "THE WEEK'S BIGGEST STORY",
+      "text": "Fed hikes 25bp to 4–4.25%",
+      "items": [
+        {
+          "k": "BTC · DEC 9",
+          "v": "$51,100",
+          "n": "then sold off",
+          "color": "red"
+        },
+        {
+          "k": "US INFLATION · NOV",
+          "v": "3.7%",
+          "n": "headline, y/y",
+          "color": "amber"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "say": "That makes nine losing weeks in a row. A tenth would be a record, CoinGlass data shows.",
+      "cap": "That makes 9 losing weeks in a row. A 10th would be a record (CoinGlass).",
+      "k": "BITCOIN · WEEKLY CANDLES",
+      "items": [
+        {
+          "k": "LOSING STREAK",
+          "v": "9 WEEKS",
+          "n": "via 24/7 Wall St.",
+          "color": "red"
+        },
+        {
+          "k": "OVER 9 WEEKS",
+          "v": "−46%",
+          "n": "about · CoinGlass",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "say": "Spot Bitcoin E T Fs still took in five hundred seventy-one million this week, led by Fidelity.",
+      "cap": "Spot BTC ETFs still took in $571.3M this week, led by Fidelity.",
+      "k": "SPOT BTC ETF FLOWS · DEC 7–11",
+      "items": [
+        {
+          "k": "WEEK NET",
+          "v": "+$571.3M",
+          "n": "Fri: −$197.2M",
+          "color": "green"
+        },
+        {
+          "k": "FIDELITY FBTC",
+          "v": "+$606.1M",
+          "n": "led the week",
+          "color": "green"
+        }
+      ]
+    },
+    {
+      "type": "headline",
+      "say": "Strategy bought five hundred more Bitcoin for twenty-four million, bringing its stack to eight hundred fifty-three thousand.",
+      "cap": "Strategy bought 500 more BTC for $24.1M, bringing its stack to 853,000 BTC.",
+      "k": "INSTITUTIONS · NOV 30 – DEC 6",
+      "text": "Strategy adds 500 BTC for $24.1M",
+      "items": [
+        {
+          "k": "AVG PRICE",
+          "v": "$48,270",
+          "color": "teal"
+        },
+        {
+          "k": "TOTAL HOLDINGS",
+          "v": "853,000 BTC",
+          "color": "teal"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "say": "Next week: U S P P I Tuesday, the E C B, Bank of England and Micron Thursday, then the Bank of Japan Friday.",
+      "cap": "Next week: US PPI Tue; ECB, BoE & Micron Thu; then the BoJ Fri.",
+      "k": "NEXT WEEK",
+      "items": [
+        {
+          "k": "TUE · DEC 15",
+          "v": "US PPI · NOV"
+        },
+        {
+          "k": "THU · DEC 17",
+          "v": "ECB · BOE · MICRON"
+        },
+        {
+          "k": "FRI · DEC 18",
+          "v": "BOJ DECISION"
+        }
+      ]
+    }
+  ],
+  "title": "Bitcoin's 9th straight losing week: −7.5% after the Fed hike | Weekly Recap",
+  "caption": "the week in crypto 🗓️ btc fell ~7.5% on the week to ~$47,649, its 9th straight weekly loss (coinglass). the big story: the fed hiked 25bp to 4–4.25% on dec 9; btc touched ~$51,100 that day, then sold off. us inflation 3.7% y/y in november. spot btc etfs still took in +$571.3m for dec 7–11, led by fidelity's fbtc (+$606.1m). strategy added 500 btc for $24.1m, reaching 853,000 btc. next week: us ppi tue dec 15, retail sales wed dec 16, ecb + bank of england + micron earnings thu dec 17, bank of japan fri dec 18, layerzero (zro) unlock dec 20. not financial advice.\n\n#bitcoin #crypto #cryptonews #weeklyrecap #fed"
+}
