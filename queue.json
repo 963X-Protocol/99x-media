@@ -619,6 +619,14 @@
       "bufferPostId": "6b1deefabee0e9daaeb05ecd",
       "dueAt": "",
       "note": "Buffer upload_asset failed (connector needs reconnect with more permissions); draft has caption/title but NO video attached. Fact check passed; intended dueAt 2026-12-13T09:00:00+07:00"
+    },
+    {
+      "id": "brief-2026-12-14",
+      "file": "videos/brief-2026-12-14.mp4",
+      "title": "Bitcoin bounces back above $48K as shorts get squeezed | Daily Brief",
+      "caption": "bitcoin bounced back above $48k: ~$48,361, up ~1.74% in 24h on dec 13 📈 eth ~$1,486 (+1.78%), sol ~$58.31 (+0.52%). the driver: a market-wide relief rally with no clear btc-specific catalyst, while whales sold or redistributed ~40,000 btc in a week. shorts got squeezed: $151m liquidated in 24h, ~$91.9m of it shorts (coinglass). spot btc etfs took in $570.9m last week (sosovalue), ending a 6-week outflow streak, despite a -$197.2m friday. this week: us ppi tue, ecb + bank of england thu, bank of japan fri. levels to watch: ~$50,955 above, ~$45,963 below. what are you watching this week? 👇 not financial advice.\n\n#bitcoin #crypto #cryptonews #dailybrief #trading",
+      "status": "draft",
+      "bufferUrl": ""
     }
   ]
 }

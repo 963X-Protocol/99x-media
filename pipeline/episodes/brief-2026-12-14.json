@@ -1,0 +1,145 @@
+{
+  "id": "brief-2026-12-14",
+  "series": "DAILY BRIEF",
+  "badge": "BREAKING",
+  "date": "DEC 14, 2026",
+  "src": "data as of Dec 13 UTC · sources: crypto.news, TokenPost, PANews (CoinGlass), Crypto Reporter (SoSoValue), Reuters, ThriveInMarkets · not financial advice",
+  "tape": [
+    "BTC ~$48,361 ▲1.7%",
+    "ETH ~$1,486 ▲1.8%",
+    "SOL ~$58.31 ▲0.5%",
+    "24H LIQ $151M",
+    "BTC ETFS WK +$570.9M"
+  ],
+  "tapeColor": "teal",
+  "beats": [
+    {
+      "type": "hero",
+      "say": "Bitcoin bounces back above forty-eight thousand, up one point seven percent in a day.",
+      "cap": "Bitcoin bounces back above $48K, up 1.7% in a day.",
+      "k": "BITCOIN · DEC 13",
+      "from": 47381,
+      "to": 48361,
+      "dec": 0,
+      "prefix": "$",
+      "color": "green",
+      "sub": "▲1.74% · 24h range $47,381–$48,610"
+    },
+    {
+      "type": "cards",
+      "say": "Ether climbs to fourteen eighty-six. Solana sits near fifty-eight.",
+      "cap": "ETH climbs to $1,486. SOL sits near $58.",
+      "k": "MARKET · DEC 13",
+      "items": [
+        {
+          "k": "ETHEREUM",
+          "v": "$1,486",
+          "n": "▲1.78% · TokenPost",
+          "color": "green"
+        },
+        {
+          "k": "SOLANA",
+          "v": "$58.31",
+          "n": "▲0.52% · TokenPost",
+          "color": "green"
+        }
+      ]
+    },
+    {
+      "type": "headline",
+      "say": "The driver: a relief rally with no clear bitcoin catalyst, even as whales sold or moved forty thousand B T C in a week.",
+      "cap": "The driver: a relief rally with no clear BTC catalyst, even as whales sold or moved ~40,000 BTC in a week.",
+      "k": "THE DRIVER",
+      "text": "Relief rally, no clear Bitcoin catalyst",
+      "sub": "per crypto.news",
+      "items": [
+        {
+          "k": "WHALES SOLD/MOVED · 7D",
+          "v": "~40,000 BTC",
+          "n": "worth nearly $2B",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "say": "Shorts got squeezed: one hundred fifty-one million liquidated, sixty percent of it shorts.",
+      "cap": "Shorts got squeezed: $151M liquidated, 60% of it shorts.",
+      "k": "LIQUIDATED · 24H",
+      "v": "$151M",
+      "items": [
+        {
+          "label": "SHORTS · $91.9M",
+          "pct": 61,
+          "color": "#14532D"
+        },
+        {
+          "label": "LONGS · $59.1M",
+          "pct": 39,
+          "color": "#B91C1C"
+        }
+      ],
+      "note": "CoinGlass via PANews"
+    },
+    {
+      "type": "cards",
+      "say": "Bitcoin E T Fs took in five hundred seventy million last week, ending six weeks of outflows.",
+      "cap": "BTC ETFs took in $570.9M last week, ending six weeks of outflows.",
+      "k": "SPOT BTC ETF FLOWS · WEEK TO DEC 11",
+      "items": [
+        {
+          "k": "WEEK",
+          "v": "+$570.9M",
+          "n": "SoSoValue",
+          "color": "green"
+        },
+        {
+          "k": "FRIDAY DEC 11",
+          "v": "-$197.2M",
+          "n": "FBTC -$121.4M",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "say": "This week: U S P P I Tuesday, the E C B and Bank of England Thursday, Bank of Japan Friday.",
+      "cap": "This week: US PPI Tuesday, the ECB and Bank of England Thursday, Bank of Japan Friday.",
+      "k": "THIS WEEK",
+      "items": [
+        {
+          "k": "TUE · DEC 15",
+          "v": "US PPI (NOV)"
+        },
+        {
+          "k": "THU · DEC 17",
+          "v": "ECB + BOE DECISIONS"
+        },
+        {
+          "k": "FRI · DEC 18",
+          "v": "BOJ DECISION"
+        }
+      ]
+    },
+    {
+      "type": "levels",
+      "say": "Levels to watch: about fifty-one thousand above, about forty-six thousand below.",
+      "cap": "Levels to watch: ~$51K above, ~$46K below.",
+      "k": "LEVELS TO WATCH · BTC",
+      "rows": [
+        {
+          "k": "RESISTANCE",
+          "v": "~$50,955",
+          "color": "green"
+        },
+        {
+          "k": "SUPPORT",
+          "v": "~$45,963",
+          "color": "red"
+        }
+      ]
+    }
+  ],
+  "title": "Bitcoin bounces back above $48K as shorts get squeezed | Daily Brief",
+  "caption": "bitcoin bounced back above $48k: ~$48,361, up ~1.74% in 24h on dec 13 📈 eth ~$1,486 (+1.78%), sol ~$58.31 (+0.52%). the driver: a market-wide relief rally with no clear btc-specific catalyst, while whales sold or redistributed ~40,000 btc in a week. shorts got squeezed: $151m liquidated in 24h, ~$91.9m of it shorts (coinglass). spot btc etfs took in $570.9m last week (sosovalue), ending a 6-week outflow streak, despite a -$197.2m friday. this week: us ppi tue, ecb + bank of england thu, bank of japan fri. levels to watch: ~$50,955 above, ~$45,963 below. what are you watching this week? 👇 not financial advice.\n\n#bitcoin #crypto #cryptonews #dailybrief #trading"
+}
