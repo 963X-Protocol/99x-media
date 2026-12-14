@@ -630,6 +630,14 @@
       "bufferPostId": "6b1f315b5764005428aa97dd",
       "dueAt": "",
       "note": "Buffer upload_asset failed (connector needs reconnect with more permissions); draft has caption/title but NO video attached. Fact check passed; intended dueAt 2026-12-14T08:30:00+07:00. 99x.exchange/en/news not reachable from this run (network allowlist)."
+    },
+    {
+      "id": "brief-2026-12-15",
+      "file": "videos/brief-2026-12-15.mp4",
+      "title": "Bitcoin slides 3% to $46K as Wall Street sells off | Daily Brief",
+      "caption": "bitcoin slid ~3.2% in 24h to ~$46,409 (coingecko, dec 14 21:21 utc) 📉 eth ~$1,424 (-3.7%), sol ~$56.41 (-2.7%). the driver: wall street sold off on rate worries after the dec 9 fed hike, s&p 500 -1.15%, vix 24.91. no crypto-specific trigger. ~$177m liquidated in 24h, ~$120m of it longs (coinglass). fear & greed at 6, extreme fear, even after spot btc etfs took in $570.9m last week (sosovalue). today: us ppi + trump–xi meeting; ecb thu, bank of japan fri. levels to watch: $50,000 above, the dec 11 low ~$45,646 below. what are you watching today? 👇 not financial advice.\n\n#bitcoin #crypto #cryptonews #dailybrief #trading",
+      "status": "draft",
+      "bufferUrl": ""
     }
   ]
 }

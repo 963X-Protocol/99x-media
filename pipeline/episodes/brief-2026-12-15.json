@@ -1,0 +1,97 @@
+{
+  "id": "brief-2026-12-15",
+  "series": "DAILY BRIEF",
+  "badge": "BREAKING",
+  "date": "DEC 15, 2026",
+  "src": "data as of Dec 14, 21:21 UTC · sources: CryptoTicker (CoinGecko), Cointelegraph (CoinGlass), FinanceFeeds, CryptoDaily (SoSoValue) · not financial advice",
+  "tape": [
+    "BTC ~$46,409 ▼3.2%",
+    "ETH ~$1,424 ▼3.7%",
+    "SOL ~$56.41 ▼2.7%",
+    "24H LIQ $177M",
+    "FEAR & GREED 6",
+    "BTC ETFS WK +$570.9M"
+  ],
+  "tapeColor": "red",
+  "beats": [
+    {
+      "type": "hero",
+      "say": "Bitcoin slides to forty-six thousand four hundred, down three point two percent in a day.",
+      "cap": "Bitcoin slides to $46,400, down 3.2% in a day.",
+      "k": "BITCOIN · DEC 14",
+      "from": 47600,
+      "to": 46409,
+      "dec": 0,
+      "prefix": "$",
+      "color": "red",
+      "sub": "▼3.2% · 24h · CoinGecko, 21:21 UTC"
+    },
+    {
+      "type": "cards",
+      "say": "Ether drops to fourteen twenty-four. Solana falls to fifty-six.",
+      "cap": "ETH drops to $1,424. SOL falls to $56.",
+      "k": "MARKET · DEC 14",
+      "items": [
+        {"k": "ETHEREUM", "v": "$1,423.63", "n": "▼3.7% · 24h", "color": "red"},
+        {"k": "SOLANA", "v": "$56.41", "n": "▼2.7% · 24h", "color": "red"}
+      ]
+    },
+    {
+      "type": "headline",
+      "say": "The driver: Wall Street sold off on rate worries after the Fed hike. No crypto-specific trigger.",
+      "cap": "The driver: Wall Street sold off on rate worries after the Fed hike. No crypto-specific trigger.",
+      "k": "THE DRIVER",
+      "text": "Wall Street sells off on rate worries",
+      "sub": "per CryptoTicker · no hack, no exchange failure",
+      "items": [
+        {"k": "S&P 500", "v": "▼1.15%", "n": "6,984.58", "color": "red"},
+        {"k": "VIX", "v": "24.91", "n": "from 23.25", "color": "amber"}
+      ]
+    },
+    {
+      "type": "bars",
+      "say": "Longs took the hit: one hundred seventy-seven million liquidated, about two thirds of it longs.",
+      "cap": "Longs took the hit: $177M liquidated, about two-thirds of it longs.",
+      "k": "LIQUIDATED · 24H",
+      "v": "$177M",
+      "items": [
+        {"label": "LONGS · ~$120M", "pct": 68, "color": "#B91C1C"},
+        {"label": "SHORTS · $57.4M", "pct": 32, "color": "#14532D"}
+      ],
+      "note": "CoinGlass via Cointelegraph"
+    },
+    {
+      "type": "cards",
+      "say": "Sentiment sits at six on the fear and greed index, even after bitcoin E T Fs took in five hundred seventy million last week.",
+      "cap": "Sentiment sits at 6 on the Fear & Greed Index, even after BTC ETFs took in $570.9M last week.",
+      "k": "SENTIMENT VS FLOWS",
+      "items": [
+        {"k": "FEAR & GREED", "v": "6 / 100", "n": "extreme fear", "color": "red"},
+        {"k": "BTC ETFS · WEEK", "v": "+$570.9M", "n": "to Dec 11 · SoSoValue", "color": "green"}
+      ]
+    },
+    {
+      "type": "list",
+      "say": "Today: U S producer prices and a Trump Xi meeting. Thursday the E C B, Friday the Bank of Japan.",
+      "cap": "Today: US PPI and a Trump–Xi meeting. Thursday the ECB, Friday the Bank of Japan.",
+      "k": "THIS WEEK",
+      "items": [
+        {"k": "TUE · DEC 15", "v": "US PPI + TRUMP–XI"},
+        {"k": "THU · DEC 17", "v": "ECB DECISION"},
+        {"k": "FRI · DEC 18", "v": "BOJ DECISION"}
+      ]
+    },
+    {
+      "type": "levels",
+      "say": "Levels to watch: fifty thousand above, and the December eleventh low near forty-five six below.",
+      "cap": "Levels to watch: $50K above, and the Dec 11 low near $45.6K below.",
+      "k": "LEVELS TO WATCH · BTC",
+      "rows": [
+        {"k": "ROUND NUMBER", "v": "$50,000", "color": "green"},
+        {"k": "DEC 11 LOW", "v": "~$45,646", "color": "red"}
+      ]
+    }
+  ],
+  "title": "Bitcoin slides 3% to $46K as Wall Street sells off | Daily Brief",
+  "caption": "bitcoin slid ~3.2% in 24h to ~$46,409 (coingecko, dec 14 21:21 utc) 📉 eth ~$1,424 (-3.7%), sol ~$56.41 (-2.7%). the driver: wall street sold off on rate worries after the dec 9 fed hike, s&p 500 -1.15%, vix 24.91. no crypto-specific trigger. ~$177m liquidated in 24h, ~$120m of it longs (coinglass). fear & greed at 6, extreme fear, even after spot btc etfs took in $570.9m last week (sosovalue). today: us ppi + trump–xi meeting; ecb thu, bank of japan fri. levels to watch: $50,000 above, the dec 11 low ~$45,646 below. what are you watching today? 👇 not financial advice.\n\n#bitcoin #crypto #cryptonews #dailybrief #trading"
+}
