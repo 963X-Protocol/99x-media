@@ -1,0 +1,138 @@
+{
+  "id": "insight-2026-12-15",
+  "series": "INSIGHT",
+  "badge": "DEAL FLOW",
+  "badgeColor": "purple",
+  "date": "DEC 15, 2026",
+  "src": "data as of Dec 15, 2026 · sources: Strategy 8-K (SEC), The Block, CoinMarketCap, Crypto Briefing, Crypto Economy, The Crypto Basic · not financial advice",
+  "tape": [
+    "MSTR +500 BTC",
+    "MSTR 853,500 BTC",
+    "STRC BUYBACK $307M",
+    "BMNR +7,578 ETH",
+    "BMNR 6.11M ETH",
+    "KRAKEN BTC-BACKED LOANS"
+  ],
+  "tapeColor": "purple",
+  "follow": "FOLLOW FOR DAILY INSIGHT",
+  "followSay": "Follow for more insight.",
+  "followCap": "Follow for more insight.",
+  "beats": [
+    {
+      "type": "hero",
+      "say": "Strategy spent nearly thirteen times more buying back its own preferred stock than buying bitcoin last week.",
+      "cap": "Strategy spent nearly 13x more buying back its own preferred stock than buying bitcoin last week.",
+      "k": "STRATEGY · 8-K · DEC 7–13",
+      "text": "$307.2M",
+      "color": "purple",
+      "sub": "STRC buyback vs $23.8M on bitcoin"
+    },
+    {
+      "type": "headline",
+      "say": "It still bought five hundred bitcoin near forty-seven thousand six hundred, versus a seventy-five thousand average cost.",
+      "cap": "It still bought 500 BTC near $47,600, versus a $75K average cost.",
+      "k": "TREASURY · STRATEGY",
+      "text": "Strategy adds 500 BTC, now holds 853,500",
+      "items": [
+        {
+          "k": "AVG BUY PRICE",
+          "v": "$47,590",
+          "color": "white"
+        },
+        {
+          "k": "AVG COST BASIS",
+          "v": "$75,392",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "type": "headline",
+      "say": "And it raised that buyback cap to five billion dollars.",
+      "cap": "And it raised that buyback cap to $5B.",
+      "k": "STRATEGY · BUYBACK PROGRAM",
+      "text": "Preferred buyback cap raised to $5B",
+      "items": [
+        {
+          "k": "PROGRAM",
+          "v": "$4B → $5B",
+          "color": "amber"
+        },
+        {
+          "k": "STILL AVAILABLE",
+          "v": "$1.29B",
+          "color": "teal"
+        }
+      ]
+    },
+    {
+      "type": "headline",
+      "say": "BitMine bought seven thousand five hundred seventy-eight E T H, now about six point one million.",
+      "cap": "BitMine bought 7,578 ETH, now about 6.1M.",
+      "k": "TREASURY · BITMINE",
+      "text": "BitMine nears 5% of ether's supply",
+      "items": [
+        {
+          "k": "HOLDINGS",
+          "v": "6.11M ETH",
+          "color": "purple"
+        },
+        {
+          "k": "STAKED",
+          "v": "~86%",
+          "color": "teal"
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "say": "It also bought back a hundred twenty-one million in stock. Tom Lee calls the selloff largely behind us.",
+      "cap": "It also bought back $121M in stock. Tom Lee calls the selloff largely behind us.",
+      "k": "BITMINE · VIA THE BLOCK",
+      "text": "The risk-asset selloff, we believe, is largely behind us",
+      "who": "Tom Lee, BitMine, via The Block"
+    },
+    {
+      "type": "headline",
+      "say": "And Kraken launched U S D C loans against bitcoin, from six point five percent, with liquidation risk.",
+      "cap": "And Kraken launched USDC loans against bitcoin, from 6.5%, with liquidation risk.",
+      "k": "EXCHANGES · KRAKEN",
+      "text": "Kraken launches Onchain Borrow on Kraken Pro",
+      "items": [
+        {
+          "k": "STARTING RATE",
+          "v": "6.5%",
+          "color": "amber"
+        },
+        {
+          "k": "MAX LTV",
+          "v": "~84%",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "say": "Why it matters: treasuries are defending their stock, and bitcoin-backed loans add new liquidation levels to watch.",
+      "cap": "Why it matters: treasuries are defending their stock, and bitcoin-backed loans add new liquidation levels to watch.",
+      "k": "WHAT TO WATCH",
+      "items": [
+        {
+          "k": "TREASURIES",
+          "v": "BUYBACKS > BUYS"
+        },
+        {
+          "k": "ETHER",
+          "v": "BITMINE NEAR 5%"
+        },
+        {
+          "k": "BTC LOANS",
+          "v": "LIQUIDATION RISK"
+        }
+      ]
+    }
+  ],
+  "title": "Strategy's buyback dwarfs its bitcoin buy, BitMine nears 5% of ETH, Kraken lends on BTC",
+  "caption": "deal flow 🏦 strategy spent $307.2m buying back strc preferred last week, ~13x the $23.8m it spent on 500 btc (avg $47,590). it now holds 853,500 btc at a $75,392 average cost and raised its buyback program from $4b to $5b (sec 8-k). bitmine bought 7,578 eth, now ~6.11m eth (~4.99% of supply, ~86% staked), and repurchased ~$121m of its stock. and kraken launched onchain borrow: usdc loans against btc on kraken pro, from 6.5%, no fixed repayment, liquidation risk applies. what's your read? 👇 not financial advice.\n\n#crypto #bitcoin #ethereum #cryptonews #kraken #trading",
+  "speed": 1.1
+}
