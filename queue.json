@@ -648,7 +648,10 @@
       "title": "Strategy's buyback dwarfs its bitcoin buy, BitMine nears 5% of ETH, Kraken lends on BTC",
       "caption": "deal flow 🏦 strategy spent $307.2m buying back strc preferred last week, ~13x the $23.8m it spent on 500 btc (avg $47,590). it now holds 853,500 btc at a $75,392 average cost and raised its buyback program from $4b to $5b (sec 8-k). bitmine bought 7,578 eth, now ~6.11m eth (~4.99% of supply, ~86% staked), and repurchased ~$121m of its stock. and kraken launched onchain borrow: usdc loans against btc on kraken pro, from 6.5%, no fixed repayment, liquidation risk applies. what's your read? 👇 not financial advice.\n\n#crypto #bitcoin #ethereum #cryptonews #kraken #trading",
       "status": "draft",
-      "bufferUrl": ""
+      "bufferUrl": "",
+      "bufferPostId": "6b2100a18c694ca8126fa7f1",
+      "dueAt": "",
+      "note": "Buffer upload_asset failed (connector needs reconnect with more permissions); draft has caption/title but NO video attached. Fact check passed; intended dueAt 2026-12-15T20:00:00+07:00. 99x.exchange/en/news and Kraken's official blog not fetched (permission prompt timed out)."
     }
   ]
 }
