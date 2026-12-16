@@ -652,6 +652,14 @@
       "bufferPostId": "6b2100a18c694ca8126fa7f1",
       "dueAt": "",
       "note": "Buffer upload_asset failed (connector needs reconnect with more permissions); draft has caption/title but NO video attached. Fact check passed; intended dueAt 2026-12-15T20:00:00+07:00. 99x.exchange/en/news and Kraken's official blog not fetched (permission prompt timed out)."
+    },
+    {
+      "id": "brief-2026-12-16",
+      "file": "videos/brief-2026-12-16.mp4",
+      "title": "Bitcoin dips to $43.6K, $797M liquidated as core PPI runs hot | Daily Brief",
+      "caption": "bitcoin hit $43,628.88 at 1:54 a.m. et tuesday, then bounced back toward ~$45,800 (bitcoin magazine) 📉 at 13:50 utc: btc $45,760 (-2.4%), eth $1,397.70 (-3.7%) (coingecko); sol $55.58 (-3.1%, 10:24 utc). ~$797m liquidated in 24h, $618.6m of it longs (coinglass). the driver: a strong dollar (dxy 105.92, ~21-month high) and rate-hike fears; us core ppi +0.4% m/m, double the 0.2% expected. spot btc etfs -$289.0m on dec 14 (farside), eth etfs -$46.5m (sosovalue). fear & greed: 5. this week: us retail sales wed, ecb thu, bank of japan fri. levels to watch: dec 9 high ~$51,000 above, tuesday's low $43,629 below. what are you watching? 👇 not financial advice.\n\n#bitcoin #crypto #cryptonews #dailybrief #trading",
+      "status": "draft",
+      "bufferUrl": ""
     }
   ]
 }

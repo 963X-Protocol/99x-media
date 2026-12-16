@@ -1,0 +1,151 @@
+{
+  "id": "brief-2026-12-16",
+  "series": "DAILY BRIEF",
+  "badge": "BREAKING",
+  "date": "DEC 16, 2026",
+  "src": "data as of Dec 15, 13:50 UTC · sources: Bitcoin Magazine, CryptoTimes (CoinGecko, CoinGlass), The Crypto Desk, FinanceFeeds, Farside, SoSoValue · not financial advice",
+  "tape": [
+    "BTC ~$45,760 ▼2.4%",
+    "ETH ~$1,398 ▼3.7%",
+    "SOL ~$55.58 ▼3.1%",
+    "24H LIQ $797M",
+    "FEAR & GREED 5",
+    "BTC ETFS MON −$289M"
+  ],
+  "tapeColor": "red",
+  "beats": [
+    {
+      "type": "hero",
+      "say": "Bitcoin dumped to forty-three thousand six hundred overnight, then clawed back toward forty-five eight.",
+      "cap": "Bitcoin dumped to $43,600 overnight, then clawed back toward $45.8K.",
+      "k": "BITCOIN · TUE DEC 15 LOW",
+      "from": 45800,
+      "to": 43629,
+      "dec": 0,
+      "prefix": "$",
+      "color": "red",
+      "sub": "1:54 a.m. ET low · Bitcoin Magazine"
+    },
+    {
+      "type": "cards",
+      "say": "Ether drops to fourteen hundred, down three point seven percent. Solana slips to fifty-five.",
+      "cap": "ETH drops to $1,400, down 3.7%. SOL slips to $55.",
+      "k": "MARKET · 24H",
+      "items": [
+        {
+          "k": "ETHEREUM",
+          "v": "$1,397.70",
+          "n": "▼3.7% · 24h · 13:50 UTC",
+          "color": "red"
+        },
+        {
+          "k": "SOLANA",
+          "v": "$55.58",
+          "n": "▼3.1% · 24h · 10:24 UTC",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "say": "Nearly eight hundred million dollars got liquidated in a day, more than three quarters of it longs.",
+      "cap": "Nearly $800M got liquidated in a day, more than three-quarters of it longs.",
+      "k": "LIQUIDATED · 24H",
+      "v": "$797M",
+      "items": [
+        {
+          "label": "LONGS · $618.6M",
+          "pct": 78,
+          "color": "#B91C1C"
+        },
+        {
+          "label": "SHORTS · $178.8M",
+          "pct": 22,
+          "color": "#14532D"
+        }
+      ],
+      "note": "CoinGlass via CryptoTimes · 13:50 UTC"
+    },
+    {
+      "type": "headline",
+      "say": "The driver: a strong dollar and rate hike fears. Core producer prices rose point four percent, double forecasts.",
+      "cap": "The driver: a strong dollar and rate-hike fears. Core producer prices rose 0.4%, double forecasts.",
+      "k": "THE DRIVER",
+      "text": "Core PPI runs hot, dollar stays strong",
+      "items": [
+        {
+          "k": "CORE PPI · M/M",
+          "v": "+0.4%",
+          "n": "vs 0.2% expected",
+          "color": "red"
+        },
+        {
+          "k": "DOLLAR INDEX",
+          "v": "105.92",
+          "n": "~21-month high",
+          "color": "amber"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "say": "Bitcoin E T Fs bled two hundred eighty-nine million on Monday. Fear and greed sits at five.",
+      "cap": "BTC ETFs bled $289M on Monday. Fear & Greed sits at 5.",
+      "k": "FLOWS & SENTIMENT",
+      "items": [
+        {
+          "k": "BTC ETFS · DEC 14",
+          "v": "−$289.0M",
+          "n": "Farside",
+          "color": "red"
+        },
+        {
+          "k": "FEAR & GREED",
+          "v": "5 / 100",
+          "n": "extreme fear",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "say": "This week: U S retail sales today, the E C B on Thursday, the Bank of Japan on Friday.",
+      "cap": "This week: US retail sales today, the ECB on Thursday, the Bank of Japan on Friday.",
+      "k": "THIS WEEK",
+      "items": [
+        {
+          "k": "WED · DEC 16",
+          "v": "US RETAIL SALES"
+        },
+        {
+          "k": "THU · DEC 17",
+          "v": "ECB DECISION"
+        },
+        {
+          "k": "FRI · DEC 18",
+          "v": "BOJ DECISION"
+        }
+      ]
+    },
+    {
+      "type": "levels",
+      "say": "Levels to watch: the December ninth high near fifty-one thousand above, Tuesday's low at forty-three six below.",
+      "cap": "Levels to watch: the Dec 9 high near $51K above, Tuesday's low at $43.6K below.",
+      "k": "LEVELS TO WATCH · BTC",
+      "rows": [
+        {
+          "k": "DEC 9 HIGH",
+          "v": "~$51,000",
+          "color": "green"
+        },
+        {
+          "k": "TUE DEC 15 LOW",
+          "v": "$43,629",
+          "color": "red"
+        }
+      ]
+    }
+  ],
+  "title": "Bitcoin dips to $43.6K, $797M liquidated as core PPI runs hot | Daily Brief",
+  "caption": "bitcoin hit $43,628.88 at 1:54 a.m. et tuesday, then bounced back toward ~$45,800 (bitcoin magazine) 📉 at 13:50 utc: btc $45,760 (-2.4%), eth $1,397.70 (-3.7%) (coingecko); sol $55.58 (-3.1%, 10:24 utc). ~$797m liquidated in 24h, $618.6m of it longs (coinglass). the driver: a strong dollar (dxy 105.92, ~21-month high) and rate-hike fears; us core ppi +0.4% m/m, double the 0.2% expected. spot btc etfs -$289.0m on dec 14 (farside), eth etfs -$46.5m (sosovalue). fear & greed: 5. this week: us retail sales wed, ecb thu, bank of japan fri. levels to watch: dec 9 high ~$51,000 above, tuesday's low $43,629 below. what are you watching? 👇 not financial advice.\n\n#bitcoin #crypto #cryptonews #dailybrief #trading"
+}
