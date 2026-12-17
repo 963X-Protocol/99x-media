@@ -685,6 +685,14 @@
       "bufferPostId": "6b23a3b239c237793f9d6903",
       "dueAt": "",
       "note": "Buffer upload_asset failed again (connector needs reconnect with more permissions); draft has caption/title but NO video attached. Fact check passed (all 13 claims confirmed); intended dueAt 2026-12-17T20:00:00+07:00. 99x.exchange/en/news and The Block article pages not fetched (permission prompt timed out)."
+    },
+    {
+      "id": "brief-2026-12-18",
+      "file": "videos/brief-2026-12-18.mp4",
+      "title": "Bitcoin rips back above $46K as $374M in shorts get liquidated | Daily Brief",
+      "caption": "bitcoin bounced to $46,296.86, up 8.5% in 24h (coingecko, dec 17 18:00 utc) 📈 eth $1,444 (+5.5%) and sol $57.06 (+3.7%) followed (coinbase, 13:07 utc). ~$503m liquidated in 24h, $374m of it shorts (coinglass). but spot btc etfs lost $281.6m on dec 16, the 5th straight outflow, ~$1.06b over five sessions (farside). bybit's vikas gupta: \"the broader weekly trend remains under pressure.\" bank of england held at 4% in a 5-4 vote; today the bank of japan decides, a hike to 1.5% is the consensus. fear & greed: 8. levels to watch: the ~$51,000 neckline above, $45,000 below. what are you watching? 👇 not financial advice.\n\n#bitcoin #crypto #cryptonews #dailybrief #trading",
+      "status": "draft",
+      "bufferUrl": ""
     }
   ]
 }

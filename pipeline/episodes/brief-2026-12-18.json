@@ -1,0 +1,138 @@
+{
+  "id": "brief-2026-12-18",
+  "series": "DAILY BRIEF",
+  "badge": "BREAKING",
+  "date": "DEC 18, 2026",
+  "src": "data as of Dec 17, 18:00 UTC · sources: CryptoTimes (CoinGecko, CoinGlass), The Block, PANews, Company Chronicle, Bloomingbit (Farside), Invezz, DailyCoin · not financial advice",
+  "tape": [
+    "BTC ~$46,297 ▲8.5%",
+    "ETH ~$1,444 ▲5.5%",
+    "SOL ~$57.06 ▲3.7%",
+    "LIQ 24H $503M",
+    "FEAR & GREED 8",
+    "BTC ETFS WED −$282M"
+  ],
+  "tapeColor": "teal",
+  "beats": [
+    {
+      "type": "hero",
+      "say": "Bitcoin just ripped back above forty-six thousand, up eight and a half percent in a day.",
+      "cap": "Bitcoin just ripped back above $46K, up 8.5% in a day.",
+      "k": "BITCOIN · THU DEC 17",
+      "from": 42516,
+      "to": 46297,
+      "dec": 0,
+      "prefix": "$",
+      "color": "green",
+      "sub": "▲8.5% · 24h · 18:00 UTC · CoinGecko"
+    },
+    {
+      "type": "cards",
+      "say": "Ether bounced five and a half percent, Solana almost four.",
+      "cap": "ETH bounced 5.5%, SOL almost 4%.",
+      "k": "MARKET · 24H",
+      "items": [
+        {
+          "k": "ETHEREUM",
+          "v": "$1,444",
+          "n": "▲5.5% · 24h · 13:07 UTC",
+          "color": "green"
+        },
+        {
+          "k": "SOLANA",
+          "v": "$57.06",
+          "n": "▲3.7% · 24h · 13:07 UTC",
+          "color": "green"
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "say": "A short squeeze: over five hundred million liquidated, three quarters of it shorts.",
+      "cap": "A short squeeze: over $500M liquidated, three-quarters of it shorts.",
+      "k": "LIQUIDATED · 24H",
+      "v": "$503M",
+      "items": [
+        {
+          "label": "SHORTS · $374M",
+          "pct": 74,
+          "color": "#14532D"
+        },
+        {
+          "label": "LONGS · $129M",
+          "pct": 26,
+          "color": "#B91C1C"
+        }
+      ],
+      "note": "CoinGlass via PANews, The Block · Dec 17"
+    },
+    {
+      "type": "cards",
+      "say": "But spot Bitcoin E T Fs lost two hundred eighty-two million Wednesday, over one billion in five sessions.",
+      "cap": "But spot BTC ETFs lost $282M Wednesday, over $1B in five sessions.",
+      "k": "ETF FLOWS",
+      "items": [
+        {
+          "k": "BTC ETFS · DEC 16",
+          "v": "−$281.6M",
+          "n": "5th straight outflow",
+          "color": "red"
+        },
+        {
+          "k": "5 SESSIONS",
+          "v": "−$1.06B",
+          "n": "Farside",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "say": "Bybit's Vikas Gupta: the broader weekly trend remains under pressure.",
+      "cap": "Bybit's Vikas Gupta: \"the broader weekly trend remains under pressure.\"",
+      "k": "THE READ",
+      "text": "The broader weekly trend remains under pressure.",
+      "who": "Vikas Gupta, Bybit · via CryptoTimes"
+    },
+    {
+      "type": "list",
+      "say": "The Bank of England held at four percent in a five-four vote. Today: the Bank of Japan, a hike to one point five expected.",
+      "cap": "The Bank of England held at 4% in a 5–4 vote. Today: the Bank of Japan, a hike to 1.5% expected.",
+      "k": "CENTRAL BANKS",
+      "items": [
+        {
+          "k": "THU · DEC 17",
+          "v": "BOE HELD 4% · 5–4"
+        },
+        {
+          "k": "FRI · DEC 18 · ~03:00 UTC",
+          "v": "BOJ DECISION"
+        },
+        {
+          "k": "CONSENSUS",
+          "v": "BOJ 1.25% → 1.50%"
+        }
+      ]
+    },
+    {
+      "type": "levels",
+      "say": "Levels to watch: the fifty-one thousand neckline above, forty-five thousand below.",
+      "cap": "Levels to watch: the $51,000 neckline above, $45,000 below.",
+      "k": "LEVELS TO WATCH · BTC",
+      "rows": [
+        {
+          "k": "NECKLINE",
+          "v": "~$51,000",
+          "color": "green"
+        },
+        {
+          "k": "SUPPORT",
+          "v": "$45,000",
+          "color": "red"
+        }
+      ]
+    }
+  ],
+  "title": "Bitcoin rips back above $46K as $374M in shorts get liquidated | Daily Brief",
+  "caption": "bitcoin bounced to $46,296.86, up 8.5% in 24h (coingecko, dec 17 18:00 utc) 📈 eth $1,444 (+5.5%) and sol $57.06 (+3.7%) followed (coinbase, 13:07 utc). ~$503m liquidated in 24h, $374m of it shorts (coinglass). but spot btc etfs lost $281.6m on dec 16, the 5th straight outflow, ~$1.06b over five sessions (farside). bybit's vikas gupta: \"the broader weekly trend remains under pressure.\" bank of england held at 4% in a 5-4 vote; today the bank of japan decides, a hike to 1.5% is the consensus. fear & greed: 8. levels to watch: the ~$51,000 neckline above, $45,000 below. what are you watching? 👇 not financial advice.\n\n#bitcoin #crypto #cryptonews #dailybrief #trading"
+}
