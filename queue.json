@@ -1,668 +1,676 @@
 {
-  "bufferChannel": "tiktok",
-  "posts": [
-    {
-      "id": "brief-2026-10-26",
-      "file": "videos/99X_tiktok_brief_2026-10-26.mp4",
-      "title": "Fed week: BTC stuck at $80K | Oct 26 brief",
-      "caption": "fed week 🏛️ btc stuck at $80K, fear & greed 50, oil above $117. fed wed, inflation thu, coinbase earnings next. watch $80K. your oct 26 brief\n\n#crypto #bitcoin #cryptonews #fed #trading #ai",
-      "status": "sent",
-      "bufferUrl": "https://tiktok.com/@agentictrading/video/7700838252294442261",
-      "bufferPostId": "6aded3fde4be8a4d86e3aa4d"
-    },
-    {
-      "id": "guess-liq-btc-50x",
-      "file": "videos/99X_tiktok_liq.mp4",
-      "title": "Guess the liquidation price: BTC 50x long",
-      "caption": "btc long at $80,000, 50x. where do you get liquidated? 👇 comment your guess before the reveal\n\n#crypto #bitcoin #leverage #trading #liquidation",
-      "status": "scheduled",
-      "bufferUrl": "",
-      "bufferPostId": "6adee152bd33ce99c3ada8df",
-      "dueAt": "2026-10-26T20:00:00+07:00"
-    },
-    {
-      "id": "same-move-different-leverage",
-      "file": "videos/99X_tiktok_lev.mp4",
-      "title": "Same 2.8% move, 4 different endings",
-      "caption": "btc fell 2.8% this weekend. same move, different leverage, different ending. which box are you? 👇\n\n#crypto #bitcoin #leverage #riskmanagement #trading",
-      "status": "scheduled",
-      "bufferUrl": "",
-      "bufferPostId": "6adee1550b5343d0700ef25a",
-      "dueAt": "2026-10-28T20:00:00+07:00"
-    },
-    {
-      "id": "pov-agent-3am",
-      "file": "videos/99X_tiktok_pov.mp4",
-      "title": "POV: your AI agent at 3AM",
-      "caption": "pov: you're asleep. your agent isn't 🌙 what rule would you give it? 👇\n\n#aitrading #ai #crypto #trading #bitcoin",
-      "status": "scheduled",
-      "bufferUrl": "",
-      "bufferPostId": "6adee157e4be8a4d86e67ba0",
-      "dueAt": "2026-10-27T20:00:00+07:00"
-    },
-    {
-      "id": "pov-fed-day",
-      "file": "videos/99X_tiktok_povfed.mp4",
-      "title": "POV: Fed day, your AI agent is on it",
-      "caption": "pov: it's fed day and you're stuck in meetings. your agent isn't 🏛️ what would your fed-day rule be? 👇\n\n#aitrading #fed #crypto #bitcoin #trading",
-      "status": "scheduled",
-      "bufferUrl": "",
-      "dueAt": "2026-10-29T20:00:00+07:00",
-      "bufferPostId": "6adf10b53163d936550ae951"
-    },
-    {
-      "id": "liq-ladder",
-      "file": "videos/liq-ladder.mp4",
-      "title": "How far is your liquidation? (save this)",
-      "caption": "how far can price move before you get liquidated? 5x → ~19.5%, 50x → ~1.5%, 100x → ~0.5%. save this 📌\n\n#crypto #trading #leverage #bitcoin #tradingtips",
-      "status": "scheduled",
-      "bufferUrl": "",
-      "dueAt": "2026-10-30T20:00:00+07:00",
-      "bufferPostId": "6adf10b8b5e7f93409218836"
-    },
-    {
-      "id": "pov-tilt",
-      "file": "videos/99X_tiktok_povtilt.mp4",
-      "title": "POV: 3 losses in a row. Just one more trade?",
-      "caption": "pov: 3 losses in a row and you want \"just one more trade\" 😤 what's your stop-trading rule? 👇\n\n#trading #crypto #tradingpsychology #aitrading #bitcoin",
-      "status": "scheduled",
-      "bufferUrl": "",
-      "dueAt": "2026-10-31T20:00:00+07:00",
-      "bufferPostId": "6adf10ba52312294267ebdb8"
-    },
-    {
-      "id": "agent-3-rules",
-      "file": "videos/agent-3-rules.mp4",
-      "title": "3 rules to give your AI trading agent",
-      "caption": "3 rules to give your AI agent before it trades a single dollar 🤖 what would your rule #4 be? 👇\n\n#aitrading #ai #crypto #trading #riskmanagement",
-      "status": "scheduled",
-      "bufferUrl": "",
-      "dueAt": "2026-11-01T20:00:00+07:00",
-      "bufferPostId": "6adf10bdc99de55ddb70a95b"
-    },
-    {
-      "id": "brief-2026-10-27",
-      "file": "videos/brief-2026-10-27.mp4",
-      "title": "Fed week: Bitcoin slips under $80K, $187M liquidated",
-      "caption": "fed week is here 🏛️ btc back under $80k, $187m liquidated (69% longs), etfs -$773m thu+fri but +$301m on the week. fed wed, gdp + pce thu, ~$11b options expiry fri. not financial advice.\n\n#bitcoin #crypto #fomc #cryptonews #trading",
-      "status": "scheduled",
-      "bufferUrl": "",
-      "dueAt": "2026-10-27T08:30:00+07:00",
-      "bufferPostId": "6adfe8be5837b0fb9bf8ed3e"
-    },
-    {
-      "id": "brief-2026-10-28",
-      "file": "videos/brief-2026-10-28.mp4",
-      "title": "Fed day: Bitcoin bounces back above $80K, $144M liquidated",
-      "caption": "fed decision day 🏛️ btc dipped under $80k then bounced to ~$80.6k, $144m liquidated (53% longs), btc etfs +$110m monday after ~$774m out. fed today 2pm et (hold odds 90.6%), gdp + pce thu, ~$11b options expiry fri. not financial advice.\n\n#bitcoin #crypto #fomc #cryptonews #trading",
-      "status": "scheduled",
-      "bufferUrl": "",
-      "dueAt": "2026-10-28T08:30:00+07:00",
-      "bufferPostId": "6ae13ab9b24fed5fb48f946b"
-    },
-    {
-      "id": "brief-2026-10-29",
-      "file": "videos/brief-2026-10-29.mp4",
-      "title": "Fed holds, but 2 officials wanted a hike: Bitcoin near $81K, $181M liquidated",
-      "caption": "fed holds at 3.75–4.00% in a 10–2 vote 🏛️ two dissenters wanted a hike. btc near $81.2k, $181m liquidated (76% shorts), btc etfs +$176m tue, eth etfs -$60m. gdp + pce today, ~$11b btc options expiry fri. not financial advice.\n\n#bitcoin #crypto #fomc #cryptonews #trading",
-      "status": "scheduled",
-      "bufferUrl": "",
-      "dueAt": "2026-10-29T08:30:00+07:00",
-      "bufferPostId": "6ae28bfacc91be5434b8b669"
-    },
-    {
-      "id": "insight-2026-10-29",
-      "file": "videos/insight-2026-10-29.mp4",
-      "title": "Robinhood crypto revenue -55%, Coinbase reports tonight: crypto earnings week",
-      "caption": "crypto earnings week 📉 robinhood's crypto revenue fell 55% vs a year ago, coinbase reports after the us close thursday, strategy paused btc buys (still 848,517 btc) and ripple got final occ approval for a national trust bank. what are you watching in coinbase's numbers? 👇 not financial advice.\n\n#crypto #bitcoin #coinbase #robinhood #cryptonews #trading",
-      "status": "scheduled",
-      "bufferUrl": "",
-      "bufferPostId": "6ae2eae62467e67f12831fd5",
-      "dueAt": "2026-10-29T20:00:00+07:00"
-    },
-    {
-      "id": "brief-2026-11-02",
-      "file": "videos/brief-2026-11-02.mp4",
-      "title": "Binance reopens withdrawals after $6.3B hack: Bitcoin near $78K, BTC ETFs -$643M",
-      "caption": "binance reopened btc withdrawals after the $6.3b hack and says ~95% of affected assets are replenished 🔓 btc near $77.9k, eth $2,264, sol $94. $56m liquidated in 24h (mostly longs). btc etfs -$643m friday, worst day since late june. this week: ism today, us midterms tue, jobs report fri. not financial advice.\n\n#bitcoin #crypto #binance #cryptonews #trading",
-      "status": "scheduled",
-      "bufferUrl": "",
-      "bufferPostId": "6ae7d3d0d016796999fa7f44",
-      "dueAt": "2026-11-02T08:30:00+07:00"
-    },
-    {
-      "id": "brief-2026-11-03",
-      "file": "videos/brief-2026-11-03.mp4",
-      "title": "$6B leaves Binance in a day: Bitcoin under $77K as AI selloff hits, midterms today",
-      "caption": "over $6b left binance in 24h after withdrawals reopened 🏦 btc down 1.3% near $76.75k as an ai stock selloff hit the nasdaq. eth ~$2,250, sol -2.1%. $105m liquidated in two hours monday, ~98% longs. eth etfs lost a record $1.61b in october. us midterms today, jobs report fri. not financial advice.\n\n#bitcoin #crypto #binance #cryptonews #trading",
-      "status": "scheduled",
-      "bufferUrl": "",
-      "bufferPostId": "6ae925a6e697cf47b841acca",
-      "dueAt": "2026-11-03T08:30:00+07:00"
-    },
-    {
-      "id": "insight-2026-11-03",
-      "file": "videos/insight-2026-11-03.mp4",
-      "title": "$3.64B left Binance in 10 hours. Strategy and Bitmine kept buying anyway",
-      "caption": "deal flow after the binance hack 🏦 $3.64b left binance in the first 9.5 hours after withdrawals reopened, binance says ~95% of stolen assets are refilled, strategy bought 811 btc and bitmine added 8,573 eth. block reports today, circle on wednesday. would you keep funds on an exchange right now? 👇 not financial advice.\n\n#crypto #bitcoin #binance #ethereum #cryptonews #trading",
-      "status": "scheduled",
-      "bufferUrl": "",
-      "bufferPostId": "6ae9a24c310a3657584cd2d6",
-      "dueAt": "2026-11-03T20:00:00+07:00"
-    },
-    {
-      "id": "brief-2026-11-05",
-      "file": "videos/brief-2026-11-05.mp4",
-      "title": "Democrats win Congress and Bitcoin rips back above $80K as $951M gets liquidated",
-      "caption": "democrats won both the house and senate and btc ripped back above $80k 🗳️ btc +4% near $80.4k, eth +6.3%, sol +3.8%. $951m liquidated in 24h, mostly shorts. trump token -17%. btc etfs -$116m tue, 3rd straight outflow day. boe today, us jobs report fri. not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #trading",
-      "status": "scheduled",
-      "bufferUrl": "",
-      "bufferPostId": "6aebc714ff03f6944a12805f",
-      "dueAt": "2026-11-05T08:30:00+07:00"
-    },
-    {
-      "id": "brief-2026-11-10",
-      "file": "videos/brief-2026-11-10.mp4",
-      "title": "Bitcoin loses its 50-week average as $1.15B gets liquidated, CPI today",
-      "caption": "btc lost its 50-week average and hit its lowest since august 📉 btc near $74.8k, eth -4.4%, sol -2.2%. $1.15b liquidated in 24h, ~90% longs. rubio says iran talks stalled. btc etfs -$1.28b last week, worst since june. us cpi today, ppi fri. not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #cpi #trading",
-      "status": "scheduled",
-      "bufferUrl": "",
-      "bufferPostId": "6af25ddde261c09acc8a857f",
-      "dueAt": "2026-11-10T08:30:00+07:00"
-    },
-    {
-      "id": "brief-2026-11-11",
-      "file": "videos/brief-2026-11-11.mp4",
-      "title": "Hot CPI knocks Bitcoin to $73K as $632M gets liquidated, PPI Friday",
-      "caption": "hotter october cpi knocked btc to ~$73.4k 📉 cpi +0.4% vs 0.3% expected, december hike odds 85%. eth -3.7%, sol -4%+. $632m liquidated in 24h, ~80% longs. btc etfs -$201m monday, 3rd straight outflow day. jobless claims thu, ppi fri. not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #cpi #trading",
-      "status": "scheduled",
-      "bufferUrl": "",
-      "bufferPostId": "6af3b0256be08f4f9c73f6ca",
-      "dueAt": "2026-11-11T08:30:00+07:00"
-    },
-    {
-      "id": "brief-2026-11-12",
-      "file": "videos/brief-2026-11-12.mp4",
-      "title": "Fed's Waller backs a December hike as BTC sits near $73.8K, $494M liquidated",
-      "caption": "btc pinned near $73.8k after a 3-month low 📉 fed's waller backs a december hike and floated 50bp, hike odds above 85%. eth ~$2,054, sol ~$83. $494m liquidated in 24h, ~74% longs. btc etfs -$95m tuesday, 4th straight outflow day. jobless claims thu, ppi fri. not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #fed #trading",
-      "status": "scheduled",
-      "bufferUrl": "",
-      "bufferPostId": "6af501598a1a2f52b50e957c",
-      "dueAt": "2026-11-12T08:30:00+07:00"
-    },
-    {
-      "id": "insight-2026-11-12",
-      "file": "videos/insight-2026-11-12.mp4",
-      "title": "MSCI kicks out Strategy, Bitmine's $6.3B loss, Deutsche Bank goes live in crypto",
-      "caption": "deal flow 🏦 msci drops strategy (mstr) from its usa index at the nov 30 close under a new non-operating issuer rule, metaplanet cut too. bitmine posts a $6.3b+ annual net loss, mostly unrealized, and holds 6.07m eth. deutsche bank's crypto custody goes live in europe. index funds sell the shares, strategy doesn't have to sell btc. not financial advice.\n\n#crypto #bitcoin #mstr #ethereum #cryptonews #trading",
-      "status": "scheduled",
-      "bufferUrl": "",
-      "bufferPostId": "6af57e7d33a016b1e3f491ce",
-      "dueAt": "2026-11-12T20:00:00+07:00"
-    },
-    {
-      "id": "brief-2026-11-13",
-      "file": "videos/brief-2026-11-13.mp4",
-      "title": "Bitcoin breaks below $72K, lowest since August, as $656M gets liquidated, PPI today",
-      "caption": "btc slipped below $72k, its lowest since august 📉 eth under $2,000, sol -3.8%. $656m liquidated in 24h, mostly longs. btc etfs -$300m wednesday, 5th straight outflow day, -$1.44b in five days. hot october inflation has december hike odds near 90%. us ppi today. not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #ppi #trading",
-      "status": "scheduled",
-      "bufferUrl": "",
-      "bufferPostId": "6af65297c1a0010a5be84a7c",
-      "dueAt": "2026-11-13T08:30:00+07:00"
-    },
-    {
-      "id": "coin-delta-2026-11-13",
-      "file": "videos/coin-delta-2026-11-13.mp4",
-      "title": "$DELTA +24% on Robinhood Chain: $4.3M mcap, $426K liquidity | Coin check",
-      "caption": "$delta +24% in a day on robinhood chain 📈 mcap $4.30m, liquidity $426k, 24h volume $269k (99x terminal, nov 13). liquidity is about 1/10 of mcap, so size matters. small tokens are high risk and can drop fast. would you check the pool before you buy? 👇 not financial advice.\n\n#robinhoodchain #crypto #defi #memecoin #trading #99x",
-      "status": "draft",
-      "bufferUrl": ""
-    },
-    {
-      "id": "coin-orbio-2026-11-13",
-      "file": "videos/coin-orbio-2026-11-13.mp4",
-      "title": "$ORBIO -20% but still one of the most traded pairs on Robinhood Chain | Coin check",
-      "caption": "$orbio -20% in a day, still one of the most traded pairs on robinhood chain 🔥 volume $589k vs liquidity $636k, mcap $21.95m (99x terminal, nov 13). hot doesn't mean up. small tokens are high risk. do you trade the volume or wait? 👇 not financial advice.\n\n#robinhoodchain #crypto #defi #altcoins #trading #99x",
-      "status": "draft",
-      "bufferUrl": ""
-    },
-    {
-      "id": "coin-pons-2026-11-13",
-      "file": "videos/coin-pons-2026-11-13.mp4",
-      "title": "$PONS: $97M mcap and the deepest pool on the Robinhood Chain trending list | Coin check",
-      "caption": "$pons had the deepest pool on robinhood chain's trending list 🌊 liquidity $1.70m, mcap $97.07m, 24h volume $553k, -1.39% on the day (99x terminal, nov 13). deeper pool, less slippage for the same order. still crypto, still risky. do you check pool depth first? 👇 not financial advice.\n\n#robinhoodchain #crypto #defi #altcoins #trading #99x",
-      "status": "draft",
-      "bufferUrl": ""
-    },
-    {
-      "id": "brief-2026-11-14",
-      "file": "videos/brief-2026-11-14.mp4",
-      "title": "Bitcoin slumps to $67,500, lowest since August, as $1.2B+ gets liquidated | Weekend Brief",
-      "caption": "btc briefly hit $67,500, its lowest since august 📉 eth ~$1,920, sol near $80. over $1.2b liquidated in a day, mostly longs. btc etfs: 6 straight outflow days, -$643m this week through thursday. cooler ppi gave only brief relief. next week: nvidia tuesday, fed minutes wednesday. which level are you watching? not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #weekend #trading",
-      "status": "scheduled",
-      "bufferUrl": "",
-      "bufferPostId": "6af7b1759257ce33981ffedc",
-      "dueAt": "2026-11-14T09:00:00+07:00"
-    },
-    {
-      "id": "recap-2026-11-15",
-      "file": "videos/recap-2026-11-15.mp4",
-      "title": "Bitcoin drops to ~$63,500, down ~16% on the week as Fed hike bets jump | Weekly Recap",
-      "caption": "the week in crypto 🗓️ btc dropped to ~$63,500, down ~16% on the week. eth fell 9% in a day to ~$1,745. traders now see an 88.5% chance of a december fed hike, ~$1b liquidated in a day. btc etfs -$1.07b (2nd straight $1b+ outflow week), eth etfs -$399m. strategy added 1,036 btc, now 850,364. next week: retail sales + nvidia tue, fed minutes wed, layerzero unlock fri. not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #weeklyrecap",
-      "status": "scheduled",
-      "bufferUrl": "",
-      "bufferPostId": "6af904a8c5b364e06227dd97",
-      "dueAt": "2026-11-15T09:00:00+07:00"
-    },
-    {
-      "id": "brief-2026-11-16",
-      "file": "videos/brief-2026-11-16.mp4",
-      "title": "Bitcoin crashes to ~$62K, lowest since July, as $1.7B gets liquidated | Daily Brief",
-      "caption": "btc crashed to ~$62k on sunday, its lowest since early july 📉 eth ~$1,800 (-5%), sol ~$70 (-6%). $1.7b liquidated in 24h, ~80% longs. btc etfs: 7 straight outflow days, -$1.91b since nov 5. the driver: traders price an 88.5% chance of a december fed hike. this week: retail sales + nvidia tue, fed minutes wed. which level are you watching? not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #dailybrief #trading",
-      "status": "scheduled",
-      "bufferUrl": "",
-      "bufferPostId": "6afa46f406e1675856b41c35",
-      "dueAt": "2026-11-16T08:30:00+07:00"
-    },
-    {
-      "id": "brief-2026-11-17",
-      "file": "videos/brief-2026-11-17.mp4",
-      "title": "Bitcoin back near $65K after $2B weekend flush; Nvidia + Fed minutes ahead | Daily Brief",
-      "caption": "btc back near $65k after a weekend flush to $62k 📉 $2.02b liquidated in the flush, $1.68b longs. eth ~$1,818, sol ~$71. etfs: btc funds -$1.07b last week, eth funds -$399m. the driver: 10-year yield above 5% feeding december fed hike bets. today: retail sales + nvidia earnings after the close. fed minutes wed. which level are you watching? not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #dailybrief #trading",
-      "status": "scheduled",
-      "bufferUrl": "",
-      "bufferPostId": "6afb9944df36f4d825578be8",
-      "dueAt": "2026-11-17T08:30:00+07:00"
-    },
-    {
-      "id": "insight-2026-11-17",
-      "file": "videos/insight-2026-11-17.mp4",
-      "title": "Strategy's $228M buyback beat its bitcoin buy, Bitmine adds ETH, Lighter drained",
-      "caption": "deal flow 🏦 strategy bought 485 btc (~$33.4m) last week but spent $228.1m buying back strc preferred shares, now holds 850,849 btc. bitmine added 7,653 eth to 6.08m eth, ~4.97% of supply. perp dex lighter paused withdrawals after ~$10.4m was drained via one trader's leaked api key. would you give an api key withdrawal rights? 👇 not financial advice.\n\n#crypto #bitcoin #mstr #ethereum #cryptonews #trading",
-      "status": "scheduled",
-      "bufferUrl": "",
-      "bufferPostId": "6afc161fdfcbde96ef70952e",
-      "dueAt": "2026-11-17T20:00:00+07:00"
-    },
-    {
-      "id": "brief-2026-11-18",
-      "file": "videos/brief-2026-11-18.mp4",
-      "title": "Nvidia beats with $115.8B, Bitcoin slips to $64K; Fed minutes today | Daily Brief",
-      "caption": "nvidia posted $115.8b in revenue and guided $130b, but btc still slipped to ~$64k 📉 eth slipped below $1,800, sol +2% to $73. $194m liquidated in 24h, both sides hit. btc etfs +$7.99m monday, ending a 7-day outflow run; eth funds -$8.31m. the driver: ~91% odds of a december fed hike. today: fomc minutes 2pm et. levels to watch: $62k support, $68k resistance. not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #dailybrief #trading",
-      "status": "scheduled",
-      "bufferUrl": "",
-      "bufferPostId": "6afcea1fbb12698d15836a43",
-      "dueAt": "2026-11-18T08:30:00+07:00"
-    },
-    {
-      "id": "brief-2026-11-19",
-      "file": "videos/brief-2026-11-19.mp4",
-      "title": "Fed minutes signal more hikes, Bitcoin slides to $62.4K; $446M liquidated | Daily Brief",
-      "caption": "fed minutes: almost all officials see further hikes as likely, and btc slid to ~$62.4k 📉 eth -3.8% to ~$1,753, sol -2.9% to ~$72.94. $446m liquidated in 24h, ~74% longs. btc etfs -$240m tuesday (ibit -$210m); eth etfs -$29m. december hike odds >95% (cme fedwatch). today: jobless claims + philly fed at 8:30 et, fed speakers jefferson and barr. levels to watch: $62k and $60k support, $65k resistance. not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #dailybrief #trading",
-      "status": "scheduled",
-      "bufferUrl": "",
-      "bufferPostId": "6afe3b8fc69bd1cb888fbc9a",
-      "dueAt": "2026-11-19T08:30:00+07:00"
-    },
-    {
-      "id": "insight-2026-11-19",
-      "file": "videos/insight-2026-11-19.mp4",
-      "title": "Variational valued at $1.5B, Kraken's parent buys Tribe Capital, Ark buys crypto stocks",
-      "caption": "deal flow 🏦 onchain derivatives platform variational raised $110m at a $1.5b valuation, led by bain capital crypto. its omni platform has done $475b+ in volume, over half from traditional markets. kraken parent payward agreed to buy tribe capital ($2.7b aum), closing expected q1 2027. ark bought block, circle and coinbase shares while selling ~$85m of nvidia. are stocks and crypto merging into one venue? 👇 not financial advice.\n\n#crypto #kraken #defi #perps #cryptonews #trading",
-      "status": "scheduled",
-      "bufferUrl": "",
-      "bufferPostId": "6afeb9094ad8a97b3a2c06e4",
-      "dueAt": "2026-11-19T20:00:00+07:00"
-    },
-    {
-      "id": "brief-2026-11-20",
-      "file": "videos/brief-2026-11-20.mp4",
-      "title": "Bitcoin hits lowest since July at $61.8K as the Dow sheds 1,000+ | Daily Brief",
-      "caption": "bitcoin sank to ~$61.8k, its lowest since early july 📉 anthropic's ipo popped (opened $111.50 vs $83), but fed hike talk and a wall street rout won. eth below $1,800, sol near $73, fear & greed 10. $324m liquidated in 24h, two thirds longs. btc etfs -$306m wednesday, eth etfs -$39.8m (3rd straight day). next week: pce + gdp wed, us markets closed thu. levels to watch: $60k support, $65k resistance. not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #dailybrief #trading",
-      "status": "scheduled",
-      "bufferUrl": "",
-      "bufferPostId": "6aff8d78d5f8acdd0d57a304",
-      "dueAt": "2026-11-20T08:30:00+07:00"
-    },
-    {
-      "id": "brief-2026-11-21",
-      "file": "videos/brief-2026-11-21.mp4",
-      "title": "Bitcoin breaks below $60K as AI stocks crash; $1.5B liquidated | Weekend Brief",
-      "caption": "bitcoin broke below $60k for the first time since july, now near $59k 📉 eth -8% to ~$1,620, sol ~$69. ~$1.5b liquidated in a day, over 90% longs. btc etfs -$582m thursday, with blackrock's ibit posting a record -$541m. the driver: an ai stock rout, the nasdaq fell 5%+ and erased its 2026 gains. next week: pce + gdp wed, us markets closed thu. levels to watch: $60k and $58k. how are you trading the weekend? not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #dailybrief #trading",
-      "status": "scheduled",
-      "bufferUrl": "",
-      "bufferPostId": "6b00ec1fd9cbb430a10bba02",
-      "dueAt": "2026-11-21T09:00:00+07:00"
-    },
-    {
-      "id": "recap-2026-11-22",
-      "file": "videos/recap-2026-11-22.mp4",
-      "title": "Bitcoin down ~10% on the week, ETH −17.8%, $1.25B leaves BTC ETFs | Weekly Recap",
-      "caption": "the week in crypto 🗓️ btc closed saturday near $57,900, down almost 10% on the week, after touching ~$55,600. eth fell 17.8% to ~$1,560. $2b+ liquidated in a day. btc etfs -$1.25b for the week (-$3.59b in november), blackrock's ibit posted a record -$541m day. eth etfs -$222m. strategy added 485 btc, now 850,849. next week: dell + hp tue, pce + gdp wed, us markets closed thu for thanksgiving. not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #weeklyrecap",
-      "status": "scheduled",
-      "bufferUrl": "",
-      "bufferPostId": "6b024031cc364169c1198271",
-      "dueAt": "2026-11-22T09:00:00+07:00"
-    },
-    {
-      "id": "brief-2026-11-23",
-      "file": "videos/brief-2026-11-23.mp4",
-      "title": "Bitcoin back above $60K after a two-year low; shorts take the hit | Daily Brief",
-      "caption": "bitcoin bounced back above $60k (~$60.8k) after a two-year low near $55.6k 📈 eth +2% to ~$1,720, sol flat near $70, btc still -22% in november. $233m liquidated in 24h, mostly shorts. btc etfs -$1.24b last week, eth etfs -$222m, sol etfs +$4.4m. driver: ai/tech risk-off and fed hike fears. this week: pce wed, us markets closed thu, $6.6b options expiry fri. levels to watch: $61.5k, $60k, $55.6k. not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #dailybrief #trading",
-      "status": "scheduled",
-      "bufferUrl": "",
-      "bufferPostId": "6b03815bc72676f5e96d82ad",
-      "dueAt": "2026-11-23T08:30:00+07:00"
-    },
-    {
-      "id": "brief-2026-11-24",
-      "file": "videos/brief-2026-11-24.mp4",
-      "title": "Nasdaq +6.5%, Bitcoin flat: $1.79B ETF exodus keeps crypto pinned | Daily Brief",
-      "caption": "wall street ripped (nasdaq +6.5%) but bitcoin sat it out near $61.2k 😐 eth flat at ~$1,719, sol +2.8% to ~$72.6. $638m liquidated in 24h, 80% shorts. btc etfs -$1.79b last week (ibit -$1.37b), eth etfs -$314m, sol etfs +$4.4m. fear & greed at 11. next: fed's williams today, pce + q3 gdp wed. levels to watch: $62k–$65k above, $55k–$56k below. not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #dailybrief #trading",
-      "status": "scheduled",
-      "bufferUrl": "",
-      "bufferPostId": "6b04d2fb6734c08a26974aad",
-      "dueAt": "2026-11-24T08:30:00+07:00"
-    },
-    {
-      "id": "insight-2026-11-24",
-      "file": "videos/insight-2026-11-24.mp4",
-      "title": "OKX + ICE put 113 stocks onchain 24/7, Strategy adds 457 BTC, Bitmine keeps buying ETH",
-      "caption": "deal flow 🏦 okxice, the okx x intercontinental exchange joint venture, launched 113 tokenized stocks and etfs trading 24/7 for eligible us customers, but 67 companies incl. apple, nvidia and tesla objected. strategy bought 457 btc for $29.6m (avg $64,898), now holds 851,305 btc, and bought back $211.8m of strc preferred. bitmine added 7,819 eth. would you trade stocks onchain at 3am? 👇 not financial advice.\n\n#crypto #bitcoin #tokenization #cryptonews #trading #ethereum",
-      "status": "scheduled",
-      "bufferUrl": "",
-      "bufferPostId": "6b05508ac2cc76a6ce679e35",
-      "dueAt": "2026-11-24T20:00:00+07:00"
-    },
-    {
-      "id": "brief-2026-11-25",
-      "file": "videos/brief-2026-11-25.mp4",
-      "title": "Bitcoin loses $60K again: $472M liquidated, record $4.7B ETF exodus | Daily Brief",
-      "caption": "bitcoin gave back the whole nvidia rally and slipped under $60k (~$59.7k, -2.4%) 📉 eth -2.1% to ~$1,674, sol -3.9% to ~$69.2. $472m liquidated in 24h, 84% longs. btc etfs -$570m monday (ibit -$509m), november outflows a record $4.71b. fear & greed at 9. next: pce + q3 gdp today, us markets shut thursday for thanksgiving. levels to watch: $64.5k (monday high), $58k (top deribit put). not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #dailybrief #trading",
-      "status": "scheduled",
-      "bufferUrl": "",
-      "bufferPostId": "6b062465a8becebb77454a53",
-      "dueAt": "2026-11-25T08:30:00+07:00"
-    },
-    {
-      "id": "brief-2026-11-26",
-      "file": "videos/brief-2026-11-26.mp4",
-      "title": "Bitcoin hits $57.2K on hot inflation + tariffs, $512M liquidated | Daily Brief",
-      "caption": "hot inflation + a new us tariff plan knocked bitcoin to an intraday low of $57,209 (-4.2%) 📉 eth -2.6% to ~$1,650, sol -3%+ to ~$68. $512m liquidated in 24h, $416m longs. btc etfs -$231m tuesday (6th straight outflow day, ibit -$175m), eth etfs -$64m. core pce 3.3% vs 3.2% expected, nasdaq -4.2%. coming up: options expiry friday, fed dec 8-9 with a hike priced in. levels to watch: $55k (saturday low), $65k. not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #dailybrief #trading",
-      "status": "scheduled",
-      "bufferUrl": "",
-      "bufferPostId": "6b07768807071a60673b13a4",
-      "dueAt": "2026-11-26T08:30:00+07:00"
-    },
-    {
-      "id": "insight-2026-11-26",
-      "file": "videos/insight-2026-11-26.mp4",
-      "title": "Fidelity files Chainlink ETF, Robinhood backs Rialto, CFTC lets crypto count as capital",
-      "caption": "deal flow 🏦 btc etfs bled nearly $5b in november, but the builders didn't stop. fidelity filed for a spot chainlink etf (flnk, planned for nasdaq, no staking), joining grayscale's glnk (~$112m) and bitwise's clnk (~$42m). robinhood co-led a $5m seed for onchain trading platform rialto ($600m+ spot volume since july). cftc staff now let derivatives venues count btc and eth (20% haircut) and stablecoins (2%) toward required capital. and galaxy withdrew its 'bear market ended in june' call. which matters most? 👇 not financial advice.\n\n#crypto #bitcoin #chainlink #cryptonews #etf #trading",
-      "status": "scheduled",
-      "bufferUrl": "",
-      "bufferPostId": "6b07f415f13f49a925a797cc",
-      "dueAt": "2026-11-26T20:00:00+07:00"
-    },
-    {
-      "id": "brief-2026-11-27",
-      "file": "videos/brief-2026-11-27.mp4",
-      "title": "Bitcoin rebounds above $60K, shorts lose $278M | Daily Brief",
-      "caption": "bitcoin bounced from a $57,208 low back to ~$60,734 (+4.7% in 24h) 📈 eth +4.5% to $1,704, sol +6.2% to $70.89. $368m liquidated in 24h, $278m of it shorts. but btc etfs lost $453m wednesday and $5.39b in november, a record month. fear & greed index at 11. today: ~$7b in btc options expire on deribit, us stocks close early, december fed hike expected. levels to watch: $61k-$62k, $57k-$58k. not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #dailybrief #trading",
-      "status": "scheduled",
-      "bufferUrl": "",
-      "bufferPostId": "6b08c8a770e2a88e2cde7538",
-      "dueAt": "2026-11-27T08:30:00+07:00"
-    },
-    {
-      "id": "brief-2026-11-28",
-      "file": "videos/brief-2026-11-28.mp4",
-      "title": "Bitcoin slips under $60K after $6.8B options expiry | Weekend Brief",
-      "caption": "bitcoin's thanksgiving bounce faded: from ~$62,200 back to ~$59,700, with a $58,750 low 📉 eth ~$1,664, sol ~$71.70. ~$458m liquidated in 24h, mostly longs. ~$6.8b in options expired friday and btc dropped at the wall street open. friday's etf flows aren't out yet; november outflows are a record $5.39b. next week: strategy leaves msci indexes mon, us jobs report fri, fed dec 9. levels to watch: $62k, $58.5k. not financial advice. what's your read for the weekend?\n\n#bitcoin #crypto #ethereum #cryptonews #weekendbrief #trading",
-      "status": "scheduled",
-      "bufferUrl": "",
-      "bufferPostId": "6b0a268f2a2e4f66cae8bb11",
-      "dueAt": "2026-11-28T09:00:00+07:00"
-    },
-    {
-      "id": "recap-2026-11-29",
-      "file": "videos/recap-2026-11-29.mp4",
-      "title": "Bitcoin flat on the week after a 20%+ November, ETFs bleed 8 days straight | Weekly Recap",
-      "caption": "the week in crypto 🗓️ btc ended the week +0.6% near $59,170 after friday's bounce to ~$62,100 faded. eth +1.7% to ~$1,646, sol +3.0%. btc is still down 20%+ in november. btc etfs lost $389m friday, 8 straight days of outflows; eth etfs -$69m, 10 straight. strategy added 457 btc, now 851,305. next week: 1b xrp escrow release tue, us jobs report fri, hype unlock sun, then the fed dec 9 (~98% hike odds priced). not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #weeklyrecap",
-      "status": "scheduled",
-      "bufferUrl": "",
-      "bufferPostId": "6b0b7a861a50ad405080bf48",
-      "dueAt": "2026-11-29T09:00:00+07:00"
-    },
-    {
-      "id": "brief-2026-11-30",
-      "file": "videos/brief-2026-11-30.mp4",
-      "title": "Bitcoin down 23% in 30 days as November ends, Fed hike 95% priced | Daily Brief",
-      "caption": "november closes today and bitcoin is down 23% in 30 days 📉 btc flat near $59,445, eth ~$1,639, sol ~$70. ~$154m liquidated in 24h, slightly more shorts. btc etfs lost $389m friday, $5.78b in november through friday. traders price a ~95% chance of a fed hike dec 9. coming up: strategy leaves msci indexes after today's close, fed dec 9, pce dec 23. levels to watch: $61k, $58k. not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #dailybrief #trading",
-      "status": "scheduled",
-      "bufferUrl": "",
-      "bufferPostId": "6b0cbc50fdca5b489415232b",
-      "dueAt": "2026-11-30T08:30:00+07:00"
-    },
-    {
-      "id": "brief-2026-12-01",
-      "file": "videos/brief-2026-12-01.mp4",
-      "title": "Bitcoin ends November down ~23%, worst month since 2022 | Daily Brief",
-      "caption": "bitcoin ends november down ~23%, on course for its worst month since june 2022 📉 today it's steadier: btc ~$59,700, eth ~$1,650, sol ~$71. ~$117m btc liquidated in 24h, 62% longs. btc etfs lost a record $5.78b in november through friday. the driver: a stronger dollar and ~96% odds of a fed hike. this week: ism manufacturing today, jobs report fri, fed dec 9. levels to watch: $61k–$62k, $58k–$59k. not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #dailybrief #trading",
-      "status": "scheduled",
-      "bufferUrl": "",
-      "bufferPostId": "6b0e0d83cc1c975dc36cad2b",
-      "dueAt": "2026-12-01T08:30:00+07:00"
-    },
-    {
-      "id": "insight-2026-12-01",
-      "file": "videos/insight-2026-12-01.mp4",
-      "title": "Record $6.2B bitcoin ETF exodus, Strategy buys anyway, Trump Media clears $883M debt",
-      "caption": "deal flow 🏦 us spot bitcoin etfs posted their worst month ever: ~$6.2b out in november, $5.24b from blackrock's ibit. strategy still added 1,195 btc for $71.5m (avg $59,842), mostly paid from cash as msci dropped it from its indexes. trump media repaid all $883.5m of its convertible notes, partly with a ~$450m bitcoin-backed loan. and a galaxy-led group is buying $103m of sky (~14% of supply) to refill sky's drained stusds lending pool. which one matters most? 👇 not financial advice.\n\n#crypto #bitcoin #cryptonews #etf #trading",
-      "status": "scheduled",
-      "bufferUrl": "",
-      "bufferPostId": "6b0e8b728fb9dd9ea6a9457e",
-      "dueAt": "2026-12-01T20:00:00+07:00"
-    },
-    {
-      "id": "brief-2026-12-02",
-      "file": "videos/brief-2026-12-02.mp4",
-      "title": "Bitcoin reclaims $60K after its worst month since 2022 | Daily Brief",
-      "caption": "bitcoin is back above $60k, a day after its worst month since june 2022 📈 eth ~$1,676, sol ~$73. ~$375m in futures liquidated in 24h, roughly two-thirds shorts. but btc etfs bled again: $423.5m out monday, 9th day in a row, $6.2b in november. the driver: leverage is back, futures oi +5.4% as $58k puts unwound. this week: jobs report fri, fed dec 9. levels to watch: $61,200 and $63,300 above, $59,300 below. not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #dailybrief #trading",
-      "status": "scheduled",
-      "bufferUrl": "",
-      "bufferPostId": "6b0f5ef3a547c92df823d523",
-      "dueAt": "2026-12-02T08:30:00+07:00"
-    },
-    {
-      "id": "brief-2026-12-03",
-      "file": "videos/brief-2026-12-03.mp4",
-      "title": "Bitcoin slips under $60K as Fed hike bets build, ETF outflows hit 10 days | Daily Brief",
-      "caption": "bitcoin slipped back under $60k as fed rate-hike bets grew 📉 btc ~$59,287, eth ~$1,661, sol ~$72. ~$279m liquidated in 24h, down 26%. btc etfs lost $314m tuesday, 10 days of outflows in a row (~$4.18b). the driver: strong job openings data and a 10-year yield above 5%. coming up: ism services today, jobs report fri, fed dec 9. levels to watch (bitfinex): $62,250, ~$60k, $57,336. not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #dailybrief #trading",
-      "status": "scheduled",
-      "bufferUrl": "",
-      "bufferPostId": "6b10b0475a3ee983ae298a50",
-      "dueAt": "2026-12-03T08:30:00+07:00"
-    },
-    {
-      "id": "insight-2026-12-03",
-      "file": "videos/insight-2026-12-03.mp4",
-      "title": "Hut 8 signs $7.2B AI lease, and B2C2 wins a New York BitLicense",
-      "caption": "deal flow 🏦 hut 8 signed an 18-year, $7.2b lease with an unnamed frontier ai developer for about 200 mw, completion expected q2 2027. the same day it agreed to pay up to $460m for stakes in four american bitcoin sites (377 mw). and liquidity provider b2c2's us arm won a new york bitlicense for otc spot trading with institutions. bitcoin power → ai, desks → licensed. which one matters most? 👇 not financial advice.\n\n#crypto #bitcoin #cryptonews #ai #trading",
-      "status": "scheduled",
-      "bufferUrl": "",
-      "bufferPostId": "6b112dfa41fe8be297a8a7ef",
-      "dueAt": "2026-12-03T20:00:00+07:00"
-    },
-    {
-      "id": "brief-2026-12-04",
-      "file": "videos/brief-2026-12-04.mp4",
-      "title": "Bitcoin crashes 11% to a two-year low on quantum fears, $2.5B liquidated | Daily Brief",
-      "caption": "bitcoin crashed ~11% to a two-year low as quantum security fears hit crypto 📉 btc ~$52,263, eth ~$1,610, sol ~$68. over $2.5b liquidated in 24h, ~$2.1b of it longs. the trigger: the nsa urged a faster move to quantum-safe encryption; no practical attack on bitcoin has been shown. btc etfs took in $190m wednesday, ending 10 days of outflows. coming up: jobs report today, fed dec 9, cpi dec 10. levels to watch: ~$55,250, ~$53k, $51k. not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #dailybrief #trading",
-      "status": "scheduled",
-      "bufferUrl": "",
-      "bufferPostId": "6b120215a1170022f5a0f794",
-      "dueAt": "2026-12-04T08:30:00+07:00"
-    },
-    {
-      "id": "brief-2026-12-05",
-      "file": "videos/brief-2026-12-05.mp4",
-      "title": "Bitcoin flash-crashes near $42K, $3.62B liquidated | Weekend Brief",
-      "caption": "bitcoin flash-crashed near $42k friday night, then clawed back to ~$45k 📉 eth ~$1,415, sol ~$57. $3.62b liquidated in 24h, almost 9 in 10 longs. drivers: quantum security fears, then a weak jobs report (payrolls −6,000). friday's etf flows aren't out yet; thursday saw −$716m. next week: fed dec 9, cpi dec 10. levels to watch: $50k above, ~$42k below. not financial advice. how are you handling this volatility?\n\n#bitcoin #crypto #ethereum #cryptonews #weekendbrief #trading",
-      "status": "scheduled",
-      "bufferUrl": "",
-      "bufferPostId": "6b13610d553e4aa09cd4838a",
-      "dueAt": "2026-12-05T09:00:00+07:00"
-    },
-    {
-      "id": "recap-2026-12-06",
-      "file": "videos/recap-2026-12-06.mp4",
-      "title": "Bitcoin loses a quarter in a week, $3.6B+ liquidated, ETFs −$1.8B | Weekly Recap",
-      "caption": "the week in crypto 🗓️ btc fell 24.75% on the week to ~$44,600 after a friday-night crash to $41,666, its lowest since january 2024. eth −16.4% to ~$1,357. over $3.6b liquidated in 24h, mostly longs. drivers: quantum security fears and weak jobs data. btc etfs lost $1.80b this week, eth etfs $365m. strategy added 1,195 btc, reaching 852,500. next week: fed dec 9 (~95% hike priced), cpi dec 10, pump unlock dec 11–12. not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #weeklyrecap",
-      "status": "scheduled",
-      "bufferUrl": "",
-      "bufferPostId": "6b14b48f917a597feb7559b0",
-      "dueAt": "2026-12-06T09:00:00+07:00"
-    },
-    {
-      "id": "brief-2026-12-07",
-      "file": "videos/brief-2026-12-07.mp4",
-      "title": "Bitcoin snaps back above $46K as shorts get squeezed | Daily Brief",
-      "caption": "bitcoin snapped back above $46k, up nearly 10% a day after crashing near $41k 📈 eth ~$1,440, sol ~$60.50. $641m liquidated in 24h, about two thirds shorts. the driver: a relief bounce after the quantum scare, but btc is still down nearly half this year. etfs kept selling: −$1.8b from btc funds and −$365m from eth funds last week. this week: fed dec 9 (hike 90%+ priced), cpi dec 10. levels to watch: $50k above, $45k support, ~$40.8k saturday low. not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #dailybrief #trading",
-      "status": "scheduled",
-      "bufferUrl": "",
-      "bufferPostId": "6b15f69ae154bdb5d431becf",
-      "dueAt": "2026-12-07T08:30:00+07:00"
-    },
-    {
-      "id": "brief-2026-12-08",
-      "file": "videos/brief-2026-12-08.mp4",
-      "title": "Bitcoin ties a 2022 record: 9 red weeks, then a bounce | Daily Brief",
-      "caption": "bitcoin just tied its 2022 record with 9 straight red weeks, then bounced to $48.6k on monday before cooling to ~$47.2k 📉📈 eth ~$1,484, sol ~$62. $532m liquidated in 24h, longs took the bigger hit. the driver: openai and anthropic said the encryption flaws they found aren't an immediate threat, but fear & greed sits at 6. btc etfs lost $1.8b last week, eth etfs $364.6m. this week: fed dec 9 (25bp hike ~95% priced), broadcom earnings dec 9, cpi dec 10. levels to watch: $50k above, $45k support, ~$40.8k weekend low. not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #dailybrief #trading",
-      "status": "scheduled",
-      "bufferUrl": "",
-      "bufferPostId": "6b1747f9966eb50a7a1f250a",
-      "dueAt": "2026-12-08T08:30:00+07:00"
-    },
-    {
-      "id": "insight-2026-12-08",
-      "file": "videos/insight-2026-12-08.mp4",
-      "title": "Strategy spends $293M on buybacks, Smarter Web sells 805 BTC, Chainalysis buys Gen Labs",
-      "caption": "deal flow 🏦 strategy raised $319.7m from stock sales last week but put only $24.1m into bitcoin (500 btc, now 853,000 btc). $292.7m went to buying back its strc preferred shares. uk-based smarter web plc sold 805 btc for £27.5m to fully repay its coinbase credit facility, leaving 2,100 btc. and chainalysis bought ai-agent payments startup gen labs (calcalist estimates ~$100m in shares). treasuries are de-risking — what's your read? 👇 not financial advice.\n\n#crypto #bitcoin #cryptonews #bitcointreasury #trading",
-      "status": "scheduled",
-      "bufferUrl": "",
-      "bufferPostId": "6b17c5f6cdd08555a8e00349",
-      "dueAt": "2026-12-08T20:00:00+07:00"
-    },
-    {
-      "id": "brief-2026-12-09",
-      "file": "videos/brief-2026-12-09.mp4",
-      "title": "Fed day: hike ~97% priced, bitcoin slips to $46K | Daily Brief",
-      "caption": "fed day: markets price a 25bp hike at ~97% (polymarket) and bitcoin slipped to ~$46.3k after a ~$48.7k monday high 📉 eth ~$1,412, sol ~$59. $266m liquidated in 24h, longs took the bigger hit. but etf money came back: +$214m into spot btc etfs on dec 7, fidelity's fbtc +$340.4m while ibit saw −$119.6m. fear & greed at 7. coming up: fed decision 2pm et, warsh presser 2:30pm et, cpi thursday dec 10. levels to watch: ~$48.7k monday high, ~$46.4k weekly close, ~$40.8k weekend low. not financial advice.\n\n#bitcoin #crypto #fed #cryptonews #dailybrief #trading",
-      "status": "draft",
-      "bufferUrl": "",
-      "bufferPostId": "6b1899b9c3b2b8bca200e3d7",
-      "dueAt": "",
-      "note": "Buffer upload_asset failed (connector needs reconnect with more permissions); draft has caption/title but NO video attached"
-    },
-    {
-      "id": "brief-2026-12-10",
-      "file": "videos/brief-2026-12-10.mp4",
-      "title": "Fed hikes, bitcoin jumps 6% back to $50K anyway | Daily Brief",
-      "caption": "the fed hiked 25bp to 4–4.25% (12–0, two more hikes pencilled in for 2027) and bitcoin still jumped ~6.2% to ~$50.2k 📈 eth ~$1,510 (+5.7%), sol ~$61.9 (+3.8%). shorts got squeezed: $471m+ liquidated in 24h, $318m of it shorts. etf money is back: +$418.1m into spot btc etfs on dec 8, the biggest day in over a month, led by fidelity's fbtc (+$298.2m). coming up: november cpi today, options expiry friday, fomc minutes dec 30. levels to watch: ~$50,990 pre-fed peak, ~$48k support (21shares), ~$46,850 24h low. not financial advice.\n\n#bitcoin #crypto #fed #cryptonews #dailybrief #trading",
-      "status": "draft",
-      "bufferUrl": "",
-      "bufferPostId": "6b19eae1ffb6fd582ec53248",
-      "dueAt": "",
-      "note": "Buffer upload_asset failed (connector needs reconnect with more permissions); draft has caption/title but NO video attached. Fact check passed; intended dueAt 2026-12-10T08:30:00+07:00"
-    },
-    {
-      "id": "insight-2026-12-10",
-      "file": "videos/insight-2026-12-10.mp4",
-      "title": "GameStop empties its bitcoin treasury, Robinhood launches US perps, Tether backs Ethena",
-      "caption": "deal flow 🏦 gamestop emptied its bitcoin treasury: it sold ~3,858 btc for $328.7m (~$85,200 each), nearly 20% below its 2025 purchase price, and its filing says no digital assets remained at oct 31. same day, robinhood opened crypto perpetual futures to eligible us customers: 8 coins, up to 10x, 24/7, routed to bitstamp. its app crypto volume fell 51% yoy in october. and tether plans a strategic investment in ethena labs, with an option on up to 3% of ena supply (terms undisclosed). what's your read? 👇 not financial advice.\n\n#crypto #bitcoin #cryptonews #gamestop #robinhood #trading",
-      "status": "draft",
-      "bufferUrl": "",
-      "bufferPostId": "6b1a69609e60d6d5f691d9ba",
-      "dueAt": "",
-      "note": "Buffer upload_asset failed (connector needs reconnect with more permissions); draft has caption/title but NO video attached. Fact check passed; intended dueAt 2026-12-10T20:00:00+07:00"
-    },
-    {
-      "id": "brief-2026-12-11",
-      "file": "videos/brief-2026-12-11.mp4",
-      "title": "Bitcoin gives back its Fed rally, slides 6.5% to $47.5K | Daily Brief",
-      "caption": "bitcoin gave back its whole fed rally: down ~6.5% in 24h to ~$47.5k after topping ~$51k on wednesday 📉 eth ~$1,468. the driver: a hawkish 25bp fed hike to 4–4.25%, then november cpi at 3.7% y/y with core at 2.9%, highest in over a year (headline in line with forecasts). longs got hit: $531m+ liquidated in 24h, $375m of it longs (coinglass). etf buyers kept coming: +$177.1m into spot btc etfs on dec 9, +$809m over three days, led by fidelity's fbtc. fear & greed: 5. coming up: btc options expiry today 08:00 utc, the month's biggest expiry dec 25. levels to watch: ~$51k wed high, ~$46k buyer interest (coinglass), ~$44,400 key level (bitfinex). not financial advice.\n\n#bitcoin #crypto #cpi #cryptonews #dailybrief #trading",
-      "status": "draft",
-      "bufferUrl": "",
-      "bufferPostId": "6b1b3ca65731822981856590",
-      "dueAt": "",
-      "note": "Buffer upload_asset failed (connector needs reconnect with more permissions); draft has caption/title but NO video attached. Fact check passed; intended dueAt 2026-12-11T08:30:00+07:00"
-    },
-    {
-      "id": "brief-2026-12-12",
-      "file": "videos/brief-2026-12-12.mp4",
-      "title": "Bitcoin starts the weekend under $47K as AI fears hit tech | Weekend Brief",
-      "caption": "bitcoin starts the weekend under $47k, ~$46.9k and more than $4k below wednesday's ~$51k high 📉 eth ~$1,450, sol ~$57. the driver: ai funding fears sank tech stocks and btc dropped nearly 5% to ~$46.7k. longs got hit: $380m+ liquidated in 24h, 70%+ of it longs (coinglass). etf buyers paused: -$41.05m from spot btc etfs on thursday (sosovalue), ending a 3-day $809m inflow run; ibit still took +$40.8m. next week: ecb + bank of england decide thursday, bank of japan friday. levels to watch: ~$51k wed high, ~$46.7k thu low. what's your weekend plan? 👇 not financial advice.\n\n#bitcoin #crypto #cryptonews #weekendbrief #trading",
-      "status": "draft",
-      "bufferUrl": "",
-      "bufferPostId": "6b1c9bbabc9ba00e323b9318",
-      "dueAt": "",
-      "note": "Buffer upload_asset failed (connector needs reconnect with more permissions); draft has caption/title but NO video attached. Fact check passed; intended dueAt 2026-12-12T09:00:00+07:00. Friday Dec 11 ETF flows not yet published, used Dec 10."
-    },
-    {
-      "id": "recap-2026-12-13",
-      "file": "videos/recap-2026-12-13.mp4",
-      "title": "Bitcoin's 9th straight losing week: −7.5% after the Fed hike | Weekly Recap",
-      "caption": "the week in crypto 🗓️ btc fell ~7.5% on the week to ~$47,649, its 9th straight weekly loss (coinglass). the big story: the fed hiked 25bp to 4–4.25% on dec 9; btc touched ~$51,100 that day, then sold off. us inflation 3.7% y/y in november. spot btc etfs still took in +$571.3m for dec 7–11, led by fidelity's fbtc (+$606.1m). strategy added 500 btc for $24.1m, reaching 853,000 btc. next week: us ppi tue dec 15, retail sales wed dec 16, ecb + bank of england + micron earnings thu dec 17, bank of japan fri dec 18, layerzero (zro) unlock dec 20. not financial advice.\n\n#bitcoin #crypto #cryptonews #weeklyrecap #fed",
-      "status": "draft",
-      "bufferUrl": "",
-      "bufferPostId": "6b1deefabee0e9daaeb05ecd",
-      "dueAt": "",
-      "note": "Buffer upload_asset failed (connector needs reconnect with more permissions); draft has caption/title but NO video attached. Fact check passed; intended dueAt 2026-12-13T09:00:00+07:00"
-    },
-    {
-      "id": "brief-2026-12-14",
-      "file": "videos/brief-2026-12-14.mp4",
-      "title": "Bitcoin bounces back above $48K as shorts get squeezed | Daily Brief",
-      "caption": "bitcoin bounced back above $48k: ~$48,361, up ~1.74% in 24h on dec 13 📈 eth ~$1,486 (+1.78%), sol ~$58.31 (+0.52%). the driver: a market-wide relief rally with no clear btc-specific catalyst, while whales sold or redistributed ~40,000 btc in a week. shorts got squeezed: $151m liquidated in 24h, ~$91.9m of it shorts (coinglass). spot btc etfs took in $570.9m last week (sosovalue), ending a 6-week outflow streak, despite a -$197.2m friday. this week: us ppi tue, ecb + bank of england thu, bank of japan fri. levels to watch: ~$50,955 above, ~$45,963 below. what are you watching this week? 👇 not financial advice.\n\n#bitcoin #crypto #cryptonews #dailybrief #trading",
-      "status": "draft",
-      "bufferUrl": "",
-      "bufferPostId": "6b1f315b5764005428aa97dd",
-      "dueAt": "",
-      "note": "Buffer upload_asset failed (connector needs reconnect with more permissions); draft has caption/title but NO video attached. Fact check passed; intended dueAt 2026-12-14T08:30:00+07:00. 99x.exchange/en/news not reachable from this run (network allowlist)."
-    },
-    {
-      "id": "brief-2026-12-15",
-      "file": "videos/brief-2026-12-15.mp4",
-      "title": "Bitcoin slides 3% to $46K as Wall Street sells off | Daily Brief",
-      "caption": "bitcoin slid ~3.2% in 24h to ~$46,409 (coingecko, dec 14 21:21 utc) 📉 eth ~$1,424 (-3.7%), sol ~$56.41 (-2.7%). the driver: wall street sold off on rate worries after the dec 9 fed hike, s&p 500 -1.15%, vix 24.91. no crypto-specific trigger. ~$177m liquidated in 24h, ~$120m of it longs (coinglass). fear & greed at 6, extreme fear, even after spot btc etfs took in $570.9m last week (sosovalue). today: us ppi + trump–xi meeting; ecb thu, bank of japan fri. levels to watch: $50,000 above, the dec 11 low ~$45,646 below. what are you watching today? 👇 not financial advice.\n\n#bitcoin #crypto #cryptonews #dailybrief #trading",
-      "status": "draft",
-      "bufferUrl": "",
-      "bufferPostId": "6b20829cac21d036a8c76c24",
-      "dueAt": "",
-      "note": "Buffer upload_asset failed (connector needs reconnect with more permissions); draft has caption/title but NO video attached. Fact check passed; intended dueAt 2026-12-15T08:30:00+07:00. 99x.exchange/en/news not fetched (permission prompt timed out)."
-    },
-    {
-      "id": "insight-2026-12-15",
-      "file": "videos/insight-2026-12-15.mp4",
-      "title": "Strategy's buyback dwarfs its bitcoin buy, BitMine nears 5% of ETH, Kraken lends on BTC",
-      "caption": "deal flow 🏦 strategy spent $307.2m buying back strc preferred last week, ~13x the $23.8m it spent on 500 btc (avg $47,590). it now holds 853,500 btc at a $75,392 average cost and raised its buyback program from $4b to $5b (sec 8-k). bitmine bought 7,578 eth, now ~6.11m eth (~4.99% of supply, ~86% staked), and repurchased ~$121m of its stock. and kraken launched onchain borrow: usdc loans against btc on kraken pro, from 6.5%, no fixed repayment, liquidation risk applies. what's your read? 👇 not financial advice.\n\n#crypto #bitcoin #ethereum #cryptonews #kraken #trading",
-      "status": "draft",
-      "bufferUrl": "",
-      "bufferPostId": "6b2100a18c694ca8126fa7f1",
-      "dueAt": "",
-      "note": "Buffer upload_asset failed (connector needs reconnect with more permissions); draft has caption/title but NO video attached. Fact check passed; intended dueAt 2026-12-15T20:00:00+07:00. 99x.exchange/en/news and Kraken's official blog not fetched (permission prompt timed out)."
-    },
-    {
-      "id": "brief-2026-12-16",
-      "file": "videos/brief-2026-12-16.mp4",
-      "title": "Bitcoin dips to $43.6K, $797M liquidated as core PPI runs hot | Daily Brief",
-      "caption": "bitcoin hit $43,628.88 at 1:54 a.m. et tuesday, then bounced back toward ~$45,800 (bitcoin magazine) 📉 at 13:50 utc: btc $45,760 (-2.4%), eth $1,397.70 (-3.7%) (coingecko); sol $55.58 (-3.1%, 10:24 utc). ~$797m liquidated in 24h, $618.6m of it longs (coinglass). the driver: a strong dollar (dxy 105.92, ~21-month high) and rate-hike fears; us core ppi +0.4% m/m, double the 0.2% expected. spot btc etfs -$289.0m on dec 14 (farside), eth etfs -$46.5m (sosovalue). fear & greed: 5. this week: us retail sales wed, ecb thu, bank of japan fri. levels to watch: dec 9 high ~$51,000 above, tuesday's low $43,629 below. what are you watching? 👇 not financial advice.\n\n#bitcoin #crypto #cryptonews #dailybrief #trading",
-      "status": "draft",
-      "bufferUrl": "",
-      "bufferPostId": "6b21d4dccb7ccd9377a0eb19",
-      "dueAt": "",
-      "note": "Buffer upload_asset failed again (connector needs reconnect with more permissions); draft has caption/title but NO video attached. Fact check passed; intended dueAt 2026-12-16T08:30:00+07:00. 99x.exchange/en/news not fetched (permission prompt timed out)."
-    }
-  ]
+ "bufferChannel": "tiktok",
+ "posts": [
+  {
+   "id": "brief-2026-10-26",
+   "file": "videos/99X_tiktok_brief_2026-10-26.mp4",
+   "title": "Fed week: BTC stuck at $80K | Oct 26 brief",
+   "caption": "fed week 🏛️ btc stuck at $80K, fear & greed 50, oil above $117. fed wed, inflation thu, coinbase earnings next. watch $80K. your oct 26 brief\n\n#crypto #bitcoin #cryptonews #fed #trading #ai",
+   "status": "sent",
+   "bufferUrl": "https://tiktok.com/@agentictrading/video/7700838252294442261",
+   "bufferPostId": "6aded3fde4be8a4d86e3aa4d"
+  },
+  {
+   "id": "guess-liq-btc-50x",
+   "file": "videos/99X_tiktok_liq.mp4",
+   "title": "Guess the liquidation price: BTC 50x long",
+   "caption": "btc long at $80,000, 50x. where do you get liquidated? 👇 comment your guess before the reveal\n\n#crypto #bitcoin #leverage #trading #liquidation",
+   "status": "scheduled",
+   "bufferUrl": "",
+   "bufferPostId": "6adee152bd33ce99c3ada8df",
+   "dueAt": "2026-10-26T20:00:00+07:00"
+  },
+  {
+   "id": "same-move-different-leverage",
+   "file": "videos/99X_tiktok_lev.mp4",
+   "title": "Same 2.8% move, 4 different endings",
+   "caption": "btc fell 2.8% this weekend. same move, different leverage, different ending. which box are you? 👇\n\n#crypto #bitcoin #leverage #riskmanagement #trading",
+   "status": "scheduled",
+   "bufferUrl": "",
+   "bufferPostId": "6adee1550b5343d0700ef25a",
+   "dueAt": "2026-10-28T20:00:00+07:00"
+  },
+  {
+   "id": "pov-agent-3am",
+   "file": "videos/99X_tiktok_pov.mp4",
+   "title": "POV: your AI agent at 3AM",
+   "caption": "pov: you're asleep. your agent isn't 🌙 what rule would you give it? 👇\n\n#aitrading #ai #crypto #trading #bitcoin",
+   "status": "scheduled",
+   "bufferUrl": "",
+   "bufferPostId": "6adee157e4be8a4d86e67ba0",
+   "dueAt": "2026-10-27T20:00:00+07:00"
+  },
+  {
+   "id": "pov-fed-day",
+   "file": "videos/99X_tiktok_povfed.mp4",
+   "title": "POV: Fed day, your AI agent is on it",
+   "caption": "pov: it's fed day and you're stuck in meetings. your agent isn't 🏛️ what would your fed-day rule be? 👇\n\n#aitrading #fed #crypto #bitcoin #trading",
+   "status": "scheduled",
+   "bufferUrl": "",
+   "dueAt": "2026-10-29T20:00:00+07:00",
+   "bufferPostId": "6adf10b53163d936550ae951"
+  },
+  {
+   "id": "liq-ladder",
+   "file": "videos/liq-ladder.mp4",
+   "title": "How far is your liquidation? (save this)",
+   "caption": "how far can price move before you get liquidated? 5x → ~19.5%, 50x → ~1.5%, 100x → ~0.5%. save this 📌\n\n#crypto #trading #leverage #bitcoin #tradingtips",
+   "status": "scheduled",
+   "bufferUrl": "",
+   "dueAt": "2026-10-30T20:00:00+07:00",
+   "bufferPostId": "6adf10b8b5e7f93409218836"
+  },
+  {
+   "id": "pov-tilt",
+   "file": "videos/99X_tiktok_povtilt.mp4",
+   "title": "POV: 3 losses in a row. Just one more trade?",
+   "caption": "pov: 3 losses in a row and you want \"just one more trade\" 😤 what's your stop-trading rule? 👇\n\n#trading #crypto #tradingpsychology #aitrading #bitcoin",
+   "status": "scheduled",
+   "bufferUrl": "",
+   "dueAt": "2026-10-31T20:00:00+07:00",
+   "bufferPostId": "6adf10ba52312294267ebdb8"
+  },
+  {
+   "id": "agent-3-rules",
+   "file": "videos/agent-3-rules.mp4",
+   "title": "3 rules to give your AI trading agent",
+   "caption": "3 rules to give your AI agent before it trades a single dollar 🤖 what would your rule #4 be? 👇\n\n#aitrading #ai #crypto #trading #riskmanagement",
+   "status": "scheduled",
+   "bufferUrl": "",
+   "dueAt": "2026-11-01T20:00:00+07:00",
+   "bufferPostId": "6adf10bdc99de55ddb70a95b"
+  },
+  {
+   "id": "brief-2026-10-27",
+   "file": "videos/brief-2026-10-27.mp4",
+   "title": "Fed week: Bitcoin slips under $80K, $187M liquidated",
+   "caption": "fed week is here 🏛️ btc back under $80k, $187m liquidated (69% longs), etfs -$773m thu+fri but +$301m on the week. fed wed, gdp + pce thu, ~$11b options expiry fri. not financial advice.\n\n#bitcoin #crypto #fomc #cryptonews #trading",
+   "status": "scheduled",
+   "bufferUrl": "",
+   "dueAt": "2026-10-27T08:30:00+07:00",
+   "bufferPostId": "6adfe8be5837b0fb9bf8ed3e"
+  },
+  {
+   "id": "brief-2026-10-28",
+   "file": "videos/brief-2026-10-28.mp4",
+   "title": "Fed day: Bitcoin bounces back above $80K, $144M liquidated",
+   "caption": "fed decision day 🏛️ btc dipped under $80k then bounced to ~$80.6k, $144m liquidated (53% longs), btc etfs +$110m monday after ~$774m out. fed today 2pm et (hold odds 90.6%), gdp + pce thu, ~$11b options expiry fri. not financial advice.\n\n#bitcoin #crypto #fomc #cryptonews #trading",
+   "status": "scheduled",
+   "bufferUrl": "",
+   "dueAt": "2026-10-28T08:30:00+07:00",
+   "bufferPostId": "6ae13ab9b24fed5fb48f946b"
+  },
+  {
+   "id": "brief-2026-10-29",
+   "file": "videos/brief-2026-10-29.mp4",
+   "title": "Fed holds, but 2 officials wanted a hike: Bitcoin near $81K, $181M liquidated",
+   "caption": "fed holds at 3.75–4.00% in a 10–2 vote 🏛️ two dissenters wanted a hike. btc near $81.2k, $181m liquidated (76% shorts), btc etfs +$176m tue, eth etfs -$60m. gdp + pce today, ~$11b btc options expiry fri. not financial advice.\n\n#bitcoin #crypto #fomc #cryptonews #trading",
+   "status": "scheduled",
+   "bufferUrl": "",
+   "dueAt": "2026-10-29T08:30:00+07:00",
+   "bufferPostId": "6ae28bfacc91be5434b8b669"
+  },
+  {
+   "id": "insight-2026-10-29",
+   "file": "videos/insight-2026-10-29.mp4",
+   "title": "Robinhood crypto revenue -55%, Coinbase reports tonight: crypto earnings week",
+   "caption": "crypto earnings week 📉 robinhood's crypto revenue fell 55% vs a year ago, coinbase reports after the us close thursday, strategy paused btc buys (still 848,517 btc) and ripple got final occ approval for a national trust bank. what are you watching in coinbase's numbers? 👇 not financial advice.\n\n#crypto #bitcoin #coinbase #robinhood #cryptonews #trading",
+   "status": "scheduled",
+   "bufferUrl": "",
+   "bufferPostId": "6ae2eae62467e67f12831fd5",
+   "dueAt": "2026-10-29T20:00:00+07:00"
+  },
+  {
+   "id": "brief-2026-11-02",
+   "file": "videos/brief-2026-11-02.mp4",
+   "title": "Binance reopens withdrawals after $6.3B hack: Bitcoin near $78K, BTC ETFs -$643M",
+   "caption": "binance reopened btc withdrawals after the $6.3b hack and says ~95% of affected assets are replenished 🔓 btc near $77.9k, eth $2,264, sol $94. $56m liquidated in 24h (mostly longs). btc etfs -$643m friday, worst day since late june. this week: ism today, us midterms tue, jobs report fri. not financial advice.\n\n#bitcoin #crypto #binance #cryptonews #trading",
+   "status": "scheduled",
+   "bufferUrl": "",
+   "bufferPostId": "6ae7d3d0d016796999fa7f44",
+   "dueAt": "2026-11-02T08:30:00+07:00"
+  },
+  {
+   "id": "brief-2026-11-03",
+   "file": "videos/brief-2026-11-03.mp4",
+   "title": "$6B leaves Binance in a day: Bitcoin under $77K as AI selloff hits, midterms today",
+   "caption": "over $6b left binance in 24h after withdrawals reopened 🏦 btc down 1.3% near $76.75k as an ai stock selloff hit the nasdaq. eth ~$2,250, sol -2.1%. $105m liquidated in two hours monday, ~98% longs. eth etfs lost a record $1.61b in october. us midterms today, jobs report fri. not financial advice.\n\n#bitcoin #crypto #binance #cryptonews #trading",
+   "status": "scheduled",
+   "bufferUrl": "",
+   "bufferPostId": "6ae925a6e697cf47b841acca",
+   "dueAt": "2026-11-03T08:30:00+07:00"
+  },
+  {
+   "id": "insight-2026-11-03",
+   "file": "videos/insight-2026-11-03.mp4",
+   "title": "$3.64B left Binance in 10 hours. Strategy and Bitmine kept buying anyway",
+   "caption": "deal flow after the binance hack 🏦 $3.64b left binance in the first 9.5 hours after withdrawals reopened, binance says ~95% of stolen assets are refilled, strategy bought 811 btc and bitmine added 8,573 eth. block reports today, circle on wednesday. would you keep funds on an exchange right now? 👇 not financial advice.\n\n#crypto #bitcoin #binance #ethereum #cryptonews #trading",
+   "status": "scheduled",
+   "bufferUrl": "",
+   "bufferPostId": "6ae9a24c310a3657584cd2d6",
+   "dueAt": "2026-11-03T20:00:00+07:00"
+  },
+  {
+   "id": "brief-2026-11-05",
+   "file": "videos/brief-2026-11-05.mp4",
+   "title": "Democrats win Congress and Bitcoin rips back above $80K as $951M gets liquidated",
+   "caption": "democrats won both the house and senate and btc ripped back above $80k 🗳️ btc +4% near $80.4k, eth +6.3%, sol +3.8%. $951m liquidated in 24h, mostly shorts. trump token -17%. btc etfs -$116m tue, 3rd straight outflow day. boe today, us jobs report fri. not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #trading",
+   "status": "scheduled",
+   "bufferUrl": "",
+   "bufferPostId": "6aebc714ff03f6944a12805f",
+   "dueAt": "2026-11-05T08:30:00+07:00"
+  },
+  {
+   "id": "brief-2026-11-10",
+   "file": "videos/brief-2026-11-10.mp4",
+   "title": "Bitcoin loses its 50-week average as $1.15B gets liquidated, CPI today",
+   "caption": "btc lost its 50-week average and hit its lowest since august 📉 btc near $74.8k, eth -4.4%, sol -2.2%. $1.15b liquidated in 24h, ~90% longs. rubio says iran talks stalled. btc etfs -$1.28b last week, worst since june. us cpi today, ppi fri. not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #cpi #trading",
+   "status": "scheduled",
+   "bufferUrl": "",
+   "bufferPostId": "6af25ddde261c09acc8a857f",
+   "dueAt": "2026-11-10T08:30:00+07:00"
+  },
+  {
+   "id": "brief-2026-11-11",
+   "file": "videos/brief-2026-11-11.mp4",
+   "title": "Hot CPI knocks Bitcoin to $73K as $632M gets liquidated, PPI Friday",
+   "caption": "hotter october cpi knocked btc to ~$73.4k 📉 cpi +0.4% vs 0.3% expected, december hike odds 85%. eth -3.7%, sol -4%+. $632m liquidated in 24h, ~80% longs. btc etfs -$201m monday, 3rd straight outflow day. jobless claims thu, ppi fri. not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #cpi #trading",
+   "status": "scheduled",
+   "bufferUrl": "",
+   "bufferPostId": "6af3b0256be08f4f9c73f6ca",
+   "dueAt": "2026-11-11T08:30:00+07:00"
+  },
+  {
+   "id": "brief-2026-11-12",
+   "file": "videos/brief-2026-11-12.mp4",
+   "title": "Fed's Waller backs a December hike as BTC sits near $73.8K, $494M liquidated",
+   "caption": "btc pinned near $73.8k after a 3-month low 📉 fed's waller backs a december hike and floated 50bp, hike odds above 85%. eth ~$2,054, sol ~$83. $494m liquidated in 24h, ~74% longs. btc etfs -$95m tuesday, 4th straight outflow day. jobless claims thu, ppi fri. not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #fed #trading",
+   "status": "scheduled",
+   "bufferUrl": "",
+   "bufferPostId": "6af501598a1a2f52b50e957c",
+   "dueAt": "2026-11-12T08:30:00+07:00"
+  },
+  {
+   "id": "insight-2026-11-12",
+   "file": "videos/insight-2026-11-12.mp4",
+   "title": "MSCI kicks out Strategy, Bitmine's $6.3B loss, Deutsche Bank goes live in crypto",
+   "caption": "deal flow 🏦 msci drops strategy (mstr) from its usa index at the nov 30 close under a new non-operating issuer rule, metaplanet cut too. bitmine posts a $6.3b+ annual net loss, mostly unrealized, and holds 6.07m eth. deutsche bank's crypto custody goes live in europe. index funds sell the shares, strategy doesn't have to sell btc. not financial advice.\n\n#crypto #bitcoin #mstr #ethereum #cryptonews #trading",
+   "status": "scheduled",
+   "bufferUrl": "",
+   "bufferPostId": "6af57e7d33a016b1e3f491ce",
+   "dueAt": "2026-11-12T20:00:00+07:00"
+  },
+  {
+   "id": "brief-2026-11-13",
+   "file": "videos/brief-2026-11-13.mp4",
+   "title": "Bitcoin breaks below $72K, lowest since August, as $656M gets liquidated, PPI today",
+   "caption": "btc slipped below $72k, its lowest since august 📉 eth under $2,000, sol -3.8%. $656m liquidated in 24h, mostly longs. btc etfs -$300m wednesday, 5th straight outflow day, -$1.44b in five days. hot october inflation has december hike odds near 90%. us ppi today. not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #ppi #trading",
+   "status": "scheduled",
+   "bufferUrl": "",
+   "bufferPostId": "6af65297c1a0010a5be84a7c",
+   "dueAt": "2026-11-13T08:30:00+07:00"
+  },
+  {
+   "id": "coin-delta-2026-11-13",
+   "file": "videos/coin-delta-2026-11-13.mp4",
+   "title": "$DELTA +24% on Robinhood Chain: $4.3M mcap, $426K liquidity | Coin check",
+   "caption": "$delta +24% in a day on robinhood chain 📈 mcap $4.30m, liquidity $426k, 24h volume $269k (99x terminal, nov 13). liquidity is about 1/10 of mcap, so size matters. small tokens are high risk and can drop fast. would you check the pool before you buy? 👇 not financial advice.\n\n#robinhoodchain #crypto #defi #memecoin #trading #99x",
+   "status": "draft",
+   "bufferUrl": ""
+  },
+  {
+   "id": "coin-orbio-2026-11-13",
+   "file": "videos/coin-orbio-2026-11-13.mp4",
+   "title": "$ORBIO -20% but still one of the most traded pairs on Robinhood Chain | Coin check",
+   "caption": "$orbio -20% in a day, still one of the most traded pairs on robinhood chain 🔥 volume $589k vs liquidity $636k, mcap $21.95m (99x terminal, nov 13). hot doesn't mean up. small tokens are high risk. do you trade the volume or wait? 👇 not financial advice.\n\n#robinhoodchain #crypto #defi #altcoins #trading #99x",
+   "status": "draft",
+   "bufferUrl": ""
+  },
+  {
+   "id": "coin-pons-2026-11-13",
+   "file": "videos/coin-pons-2026-11-13.mp4",
+   "title": "$PONS: $97M mcap and the deepest pool on the Robinhood Chain trending list | Coin check",
+   "caption": "$pons had the deepest pool on robinhood chain's trending list 🌊 liquidity $1.70m, mcap $97.07m, 24h volume $553k, -1.39% on the day (99x terminal, nov 13). deeper pool, less slippage for the same order. still crypto, still risky. do you check pool depth first? 👇 not financial advice.\n\n#robinhoodchain #crypto #defi #altcoins #trading #99x",
+   "status": "draft",
+   "bufferUrl": ""
+  },
+  {
+   "id": "brief-2026-11-14",
+   "file": "videos/brief-2026-11-14.mp4",
+   "title": "Bitcoin slumps to $67,500, lowest since August, as $1.2B+ gets liquidated | Weekend Brief",
+   "caption": "btc briefly hit $67,500, its lowest since august 📉 eth ~$1,920, sol near $80. over $1.2b liquidated in a day, mostly longs. btc etfs: 6 straight outflow days, -$643m this week through thursday. cooler ppi gave only brief relief. next week: nvidia tuesday, fed minutes wednesday. which level are you watching? not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #weekend #trading",
+   "status": "scheduled",
+   "bufferUrl": "",
+   "bufferPostId": "6af7b1759257ce33981ffedc",
+   "dueAt": "2026-11-14T09:00:00+07:00"
+  },
+  {
+   "id": "recap-2026-11-15",
+   "file": "videos/recap-2026-11-15.mp4",
+   "title": "Bitcoin drops to ~$63,500, down ~16% on the week as Fed hike bets jump | Weekly Recap",
+   "caption": "the week in crypto 🗓️ btc dropped to ~$63,500, down ~16% on the week. eth fell 9% in a day to ~$1,745. traders now see an 88.5% chance of a december fed hike, ~$1b liquidated in a day. btc etfs -$1.07b (2nd straight $1b+ outflow week), eth etfs -$399m. strategy added 1,036 btc, now 850,364. next week: retail sales + nvidia tue, fed minutes wed, layerzero unlock fri. not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #weeklyrecap",
+   "status": "scheduled",
+   "bufferUrl": "",
+   "bufferPostId": "6af904a8c5b364e06227dd97",
+   "dueAt": "2026-11-15T09:00:00+07:00"
+  },
+  {
+   "id": "brief-2026-11-16",
+   "file": "videos/brief-2026-11-16.mp4",
+   "title": "Bitcoin crashes to ~$62K, lowest since July, as $1.7B gets liquidated | Daily Brief",
+   "caption": "btc crashed to ~$62k on sunday, its lowest since early july 📉 eth ~$1,800 (-5%), sol ~$70 (-6%). $1.7b liquidated in 24h, ~80% longs. btc etfs: 7 straight outflow days, -$1.91b since nov 5. the driver: traders price an 88.5% chance of a december fed hike. this week: retail sales + nvidia tue, fed minutes wed. which level are you watching? not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #dailybrief #trading",
+   "status": "scheduled",
+   "bufferUrl": "",
+   "bufferPostId": "6afa46f406e1675856b41c35",
+   "dueAt": "2026-11-16T08:30:00+07:00"
+  },
+  {
+   "id": "brief-2026-11-17",
+   "file": "videos/brief-2026-11-17.mp4",
+   "title": "Bitcoin back near $65K after $2B weekend flush; Nvidia + Fed minutes ahead | Daily Brief",
+   "caption": "btc back near $65k after a weekend flush to $62k 📉 $2.02b liquidated in the flush, $1.68b longs. eth ~$1,818, sol ~$71. etfs: btc funds -$1.07b last week, eth funds -$399m. the driver: 10-year yield above 5% feeding december fed hike bets. today: retail sales + nvidia earnings after the close. fed minutes wed. which level are you watching? not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #dailybrief #trading",
+   "status": "scheduled",
+   "bufferUrl": "",
+   "bufferPostId": "6afb9944df36f4d825578be8",
+   "dueAt": "2026-11-17T08:30:00+07:00"
+  },
+  {
+   "id": "insight-2026-11-17",
+   "file": "videos/insight-2026-11-17.mp4",
+   "title": "Strategy's $228M buyback beat its bitcoin buy, Bitmine adds ETH, Lighter drained",
+   "caption": "deal flow 🏦 strategy bought 485 btc (~$33.4m) last week but spent $228.1m buying back strc preferred shares, now holds 850,849 btc. bitmine added 7,653 eth to 6.08m eth, ~4.97% of supply. perp dex lighter paused withdrawals after ~$10.4m was drained via one trader's leaked api key. would you give an api key withdrawal rights? 👇 not financial advice.\n\n#crypto #bitcoin #mstr #ethereum #cryptonews #trading",
+   "status": "scheduled",
+   "bufferUrl": "",
+   "bufferPostId": "6afc161fdfcbde96ef70952e",
+   "dueAt": "2026-11-17T20:00:00+07:00"
+  },
+  {
+   "id": "brief-2026-11-18",
+   "file": "videos/brief-2026-11-18.mp4",
+   "title": "Nvidia beats with $115.8B, Bitcoin slips to $64K; Fed minutes today | Daily Brief",
+   "caption": "nvidia posted $115.8b in revenue and guided $130b, but btc still slipped to ~$64k 📉 eth slipped below $1,800, sol +2% to $73. $194m liquidated in 24h, both sides hit. btc etfs +$7.99m monday, ending a 7-day outflow run; eth funds -$8.31m. the driver: ~91% odds of a december fed hike. today: fomc minutes 2pm et. levels to watch: $62k support, $68k resistance. not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #dailybrief #trading",
+   "status": "scheduled",
+   "bufferUrl": "",
+   "bufferPostId": "6afcea1fbb12698d15836a43",
+   "dueAt": "2026-11-18T08:30:00+07:00"
+  },
+  {
+   "id": "brief-2026-11-19",
+   "file": "videos/brief-2026-11-19.mp4",
+   "title": "Fed minutes signal more hikes, Bitcoin slides to $62.4K; $446M liquidated | Daily Brief",
+   "caption": "fed minutes: almost all officials see further hikes as likely, and btc slid to ~$62.4k 📉 eth -3.8% to ~$1,753, sol -2.9% to ~$72.94. $446m liquidated in 24h, ~74% longs. btc etfs -$240m tuesday (ibit -$210m); eth etfs -$29m. december hike odds >95% (cme fedwatch). today: jobless claims + philly fed at 8:30 et, fed speakers jefferson and barr. levels to watch: $62k and $60k support, $65k resistance. not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #dailybrief #trading",
+   "status": "scheduled",
+   "bufferUrl": "",
+   "bufferPostId": "6afe3b8fc69bd1cb888fbc9a",
+   "dueAt": "2026-11-19T08:30:00+07:00"
+  },
+  {
+   "id": "insight-2026-11-19",
+   "file": "videos/insight-2026-11-19.mp4",
+   "title": "Variational valued at $1.5B, Kraken's parent buys Tribe Capital, Ark buys crypto stocks",
+   "caption": "deal flow 🏦 onchain derivatives platform variational raised $110m at a $1.5b valuation, led by bain capital crypto. its omni platform has done $475b+ in volume, over half from traditional markets. kraken parent payward agreed to buy tribe capital ($2.7b aum), closing expected q1 2027. ark bought block, circle and coinbase shares while selling ~$85m of nvidia. are stocks and crypto merging into one venue? 👇 not financial advice.\n\n#crypto #kraken #defi #perps #cryptonews #trading",
+   "status": "scheduled",
+   "bufferUrl": "",
+   "bufferPostId": "6afeb9094ad8a97b3a2c06e4",
+   "dueAt": "2026-11-19T20:00:00+07:00"
+  },
+  {
+   "id": "brief-2026-11-20",
+   "file": "videos/brief-2026-11-20.mp4",
+   "title": "Bitcoin hits lowest since July at $61.8K as the Dow sheds 1,000+ | Daily Brief",
+   "caption": "bitcoin sank to ~$61.8k, its lowest since early july 📉 anthropic's ipo popped (opened $111.50 vs $83), but fed hike talk and a wall street rout won. eth below $1,800, sol near $73, fear & greed 10. $324m liquidated in 24h, two thirds longs. btc etfs -$306m wednesday, eth etfs -$39.8m (3rd straight day). next week: pce + gdp wed, us markets closed thu. levels to watch: $60k support, $65k resistance. not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #dailybrief #trading",
+   "status": "scheduled",
+   "bufferUrl": "",
+   "bufferPostId": "6aff8d78d5f8acdd0d57a304",
+   "dueAt": "2026-11-20T08:30:00+07:00"
+  },
+  {
+   "id": "brief-2026-11-21",
+   "file": "videos/brief-2026-11-21.mp4",
+   "title": "Bitcoin breaks below $60K as AI stocks crash; $1.5B liquidated | Weekend Brief",
+   "caption": "bitcoin broke below $60k for the first time since july, now near $59k 📉 eth -8% to ~$1,620, sol ~$69. ~$1.5b liquidated in a day, over 90% longs. btc etfs -$582m thursday, with blackrock's ibit posting a record -$541m. the driver: an ai stock rout, the nasdaq fell 5%+ and erased its 2026 gains. next week: pce + gdp wed, us markets closed thu. levels to watch: $60k and $58k. how are you trading the weekend? not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #dailybrief #trading",
+   "status": "scheduled",
+   "bufferUrl": "",
+   "bufferPostId": "6b00ec1fd9cbb430a10bba02",
+   "dueAt": "2026-11-21T09:00:00+07:00"
+  },
+  {
+   "id": "recap-2026-11-22",
+   "file": "videos/recap-2026-11-22.mp4",
+   "title": "Bitcoin down ~10% on the week, ETH −17.8%, $1.25B leaves BTC ETFs | Weekly Recap",
+   "caption": "the week in crypto 🗓️ btc closed saturday near $57,900, down almost 10% on the week, after touching ~$55,600. eth fell 17.8% to ~$1,560. $2b+ liquidated in a day. btc etfs -$1.25b for the week (-$3.59b in november), blackrock's ibit posted a record -$541m day. eth etfs -$222m. strategy added 485 btc, now 850,849. next week: dell + hp tue, pce + gdp wed, us markets closed thu for thanksgiving. not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #weeklyrecap",
+   "status": "scheduled",
+   "bufferUrl": "",
+   "bufferPostId": "6b024031cc364169c1198271",
+   "dueAt": "2026-11-22T09:00:00+07:00"
+  },
+  {
+   "id": "brief-2026-11-23",
+   "file": "videos/brief-2026-11-23.mp4",
+   "title": "Bitcoin back above $60K after a two-year low; shorts take the hit | Daily Brief",
+   "caption": "bitcoin bounced back above $60k (~$60.8k) after a two-year low near $55.6k 📈 eth +2% to ~$1,720, sol flat near $70, btc still -22% in november. $233m liquidated in 24h, mostly shorts. btc etfs -$1.24b last week, eth etfs -$222m, sol etfs +$4.4m. driver: ai/tech risk-off and fed hike fears. this week: pce wed, us markets closed thu, $6.6b options expiry fri. levels to watch: $61.5k, $60k, $55.6k. not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #dailybrief #trading",
+   "status": "scheduled",
+   "bufferUrl": "",
+   "bufferPostId": "6b03815bc72676f5e96d82ad",
+   "dueAt": "2026-11-23T08:30:00+07:00"
+  },
+  {
+   "id": "brief-2026-11-24",
+   "file": "videos/brief-2026-11-24.mp4",
+   "title": "Nasdaq +6.5%, Bitcoin flat: $1.79B ETF exodus keeps crypto pinned | Daily Brief",
+   "caption": "wall street ripped (nasdaq +6.5%) but bitcoin sat it out near $61.2k 😐 eth flat at ~$1,719, sol +2.8% to ~$72.6. $638m liquidated in 24h, 80% shorts. btc etfs -$1.79b last week (ibit -$1.37b), eth etfs -$314m, sol etfs +$4.4m. fear & greed at 11. next: fed's williams today, pce + q3 gdp wed. levels to watch: $62k–$65k above, $55k–$56k below. not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #dailybrief #trading",
+   "status": "scheduled",
+   "bufferUrl": "",
+   "bufferPostId": "6b04d2fb6734c08a26974aad",
+   "dueAt": "2026-11-24T08:30:00+07:00"
+  },
+  {
+   "id": "insight-2026-11-24",
+   "file": "videos/insight-2026-11-24.mp4",
+   "title": "OKX + ICE put 113 stocks onchain 24/7, Strategy adds 457 BTC, Bitmine keeps buying ETH",
+   "caption": "deal flow 🏦 okxice, the okx x intercontinental exchange joint venture, launched 113 tokenized stocks and etfs trading 24/7 for eligible us customers, but 67 companies incl. apple, nvidia and tesla objected. strategy bought 457 btc for $29.6m (avg $64,898), now holds 851,305 btc, and bought back $211.8m of strc preferred. bitmine added 7,819 eth. would you trade stocks onchain at 3am? 👇 not financial advice.\n\n#crypto #bitcoin #tokenization #cryptonews #trading #ethereum",
+   "status": "scheduled",
+   "bufferUrl": "",
+   "bufferPostId": "6b05508ac2cc76a6ce679e35",
+   "dueAt": "2026-11-24T20:00:00+07:00"
+  },
+  {
+   "id": "brief-2026-11-25",
+   "file": "videos/brief-2026-11-25.mp4",
+   "title": "Bitcoin loses $60K again: $472M liquidated, record $4.7B ETF exodus | Daily Brief",
+   "caption": "bitcoin gave back the whole nvidia rally and slipped under $60k (~$59.7k, -2.4%) 📉 eth -2.1% to ~$1,674, sol -3.9% to ~$69.2. $472m liquidated in 24h, 84% longs. btc etfs -$570m monday (ibit -$509m), november outflows a record $4.71b. fear & greed at 9. next: pce + q3 gdp today, us markets shut thursday for thanksgiving. levels to watch: $64.5k (monday high), $58k (top deribit put). not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #dailybrief #trading",
+   "status": "scheduled",
+   "bufferUrl": "",
+   "bufferPostId": "6b062465a8becebb77454a53",
+   "dueAt": "2026-11-25T08:30:00+07:00"
+  },
+  {
+   "id": "brief-2026-11-26",
+   "file": "videos/brief-2026-11-26.mp4",
+   "title": "Bitcoin hits $57.2K on hot inflation + tariffs, $512M liquidated | Daily Brief",
+   "caption": "hot inflation + a new us tariff plan knocked bitcoin to an intraday low of $57,209 (-4.2%) 📉 eth -2.6% to ~$1,650, sol -3%+ to ~$68. $512m liquidated in 24h, $416m longs. btc etfs -$231m tuesday (6th straight outflow day, ibit -$175m), eth etfs -$64m. core pce 3.3% vs 3.2% expected, nasdaq -4.2%. coming up: options expiry friday, fed dec 8-9 with a hike priced in. levels to watch: $55k (saturday low), $65k. not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #dailybrief #trading",
+   "status": "scheduled",
+   "bufferUrl": "",
+   "bufferPostId": "6b07768807071a60673b13a4",
+   "dueAt": "2026-11-26T08:30:00+07:00"
+  },
+  {
+   "id": "insight-2026-11-26",
+   "file": "videos/insight-2026-11-26.mp4",
+   "title": "Fidelity files Chainlink ETF, Robinhood backs Rialto, CFTC lets crypto count as capital",
+   "caption": "deal flow 🏦 btc etfs bled nearly $5b in november, but the builders didn't stop. fidelity filed for a spot chainlink etf (flnk, planned for nasdaq, no staking), joining grayscale's glnk (~$112m) and bitwise's clnk (~$42m). robinhood co-led a $5m seed for onchain trading platform rialto ($600m+ spot volume since july). cftc staff now let derivatives venues count btc and eth (20% haircut) and stablecoins (2%) toward required capital. and galaxy withdrew its 'bear market ended in june' call. which matters most? 👇 not financial advice.\n\n#crypto #bitcoin #chainlink #cryptonews #etf #trading",
+   "status": "scheduled",
+   "bufferUrl": "",
+   "bufferPostId": "6b07f415f13f49a925a797cc",
+   "dueAt": "2026-11-26T20:00:00+07:00"
+  },
+  {
+   "id": "brief-2026-11-27",
+   "file": "videos/brief-2026-11-27.mp4",
+   "title": "Bitcoin rebounds above $60K, shorts lose $278M | Daily Brief",
+   "caption": "bitcoin bounced from a $57,208 low back to ~$60,734 (+4.7% in 24h) 📈 eth +4.5% to $1,704, sol +6.2% to $70.89. $368m liquidated in 24h, $278m of it shorts. but btc etfs lost $453m wednesday and $5.39b in november, a record month. fear & greed index at 11. today: ~$7b in btc options expire on deribit, us stocks close early, december fed hike expected. levels to watch: $61k-$62k, $57k-$58k. not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #dailybrief #trading",
+   "status": "scheduled",
+   "bufferUrl": "",
+   "bufferPostId": "6b08c8a770e2a88e2cde7538",
+   "dueAt": "2026-11-27T08:30:00+07:00"
+  },
+  {
+   "id": "brief-2026-11-28",
+   "file": "videos/brief-2026-11-28.mp4",
+   "title": "Bitcoin slips under $60K after $6.8B options expiry | Weekend Brief",
+   "caption": "bitcoin's thanksgiving bounce faded: from ~$62,200 back to ~$59,700, with a $58,750 low 📉 eth ~$1,664, sol ~$71.70. ~$458m liquidated in 24h, mostly longs. ~$6.8b in options expired friday and btc dropped at the wall street open. friday's etf flows aren't out yet; november outflows are a record $5.39b. next week: strategy leaves msci indexes mon, us jobs report fri, fed dec 9. levels to watch: $62k, $58.5k. not financial advice. what's your read for the weekend?\n\n#bitcoin #crypto #ethereum #cryptonews #weekendbrief #trading",
+   "status": "scheduled",
+   "bufferUrl": "",
+   "bufferPostId": "6b0a268f2a2e4f66cae8bb11",
+   "dueAt": "2026-11-28T09:00:00+07:00"
+  },
+  {
+   "id": "recap-2026-11-29",
+   "file": "videos/recap-2026-11-29.mp4",
+   "title": "Bitcoin flat on the week after a 20%+ November, ETFs bleed 8 days straight | Weekly Recap",
+   "caption": "the week in crypto 🗓️ btc ended the week +0.6% near $59,170 after friday's bounce to ~$62,100 faded. eth +1.7% to ~$1,646, sol +3.0%. btc is still down 20%+ in november. btc etfs lost $389m friday, 8 straight days of outflows; eth etfs -$69m, 10 straight. strategy added 457 btc, now 851,305. next week: 1b xrp escrow release tue, us jobs report fri, hype unlock sun, then the fed dec 9 (~98% hike odds priced). not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #weeklyrecap",
+   "status": "scheduled",
+   "bufferUrl": "",
+   "bufferPostId": "6b0b7a861a50ad405080bf48",
+   "dueAt": "2026-11-29T09:00:00+07:00"
+  },
+  {
+   "id": "brief-2026-11-30",
+   "file": "videos/brief-2026-11-30.mp4",
+   "title": "Bitcoin down 23% in 30 days as November ends, Fed hike 95% priced | Daily Brief",
+   "caption": "november closes today and bitcoin is down 23% in 30 days 📉 btc flat near $59,445, eth ~$1,639, sol ~$70. ~$154m liquidated in 24h, slightly more shorts. btc etfs lost $389m friday, $5.78b in november through friday. traders price a ~95% chance of a fed hike dec 9. coming up: strategy leaves msci indexes after today's close, fed dec 9, pce dec 23. levels to watch: $61k, $58k. not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #dailybrief #trading",
+   "status": "scheduled",
+   "bufferUrl": "",
+   "bufferPostId": "6b0cbc50fdca5b489415232b",
+   "dueAt": "2026-11-30T08:30:00+07:00"
+  },
+  {
+   "id": "brief-2026-12-01",
+   "file": "videos/brief-2026-12-01.mp4",
+   "title": "Bitcoin ends November down ~23%, worst month since 2022 | Daily Brief",
+   "caption": "bitcoin ends november down ~23%, on course for its worst month since june 2022 📉 today it's steadier: btc ~$59,700, eth ~$1,650, sol ~$71. ~$117m btc liquidated in 24h, 62% longs. btc etfs lost a record $5.78b in november through friday. the driver: a stronger dollar and ~96% odds of a fed hike. this week: ism manufacturing today, jobs report fri, fed dec 9. levels to watch: $61k–$62k, $58k–$59k. not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #dailybrief #trading",
+   "status": "scheduled",
+   "bufferUrl": "",
+   "bufferPostId": "6b0e0d83cc1c975dc36cad2b",
+   "dueAt": "2026-12-01T08:30:00+07:00"
+  },
+  {
+   "id": "insight-2026-12-01",
+   "file": "videos/insight-2026-12-01.mp4",
+   "title": "Record $6.2B bitcoin ETF exodus, Strategy buys anyway, Trump Media clears $883M debt",
+   "caption": "deal flow 🏦 us spot bitcoin etfs posted their worst month ever: ~$6.2b out in november, $5.24b from blackrock's ibit. strategy still added 1,195 btc for $71.5m (avg $59,842), mostly paid from cash as msci dropped it from its indexes. trump media repaid all $883.5m of its convertible notes, partly with a ~$450m bitcoin-backed loan. and a galaxy-led group is buying $103m of sky (~14% of supply) to refill sky's drained stusds lending pool. which one matters most? 👇 not financial advice.\n\n#crypto #bitcoin #cryptonews #etf #trading",
+   "status": "scheduled",
+   "bufferUrl": "",
+   "bufferPostId": "6b0e8b728fb9dd9ea6a9457e",
+   "dueAt": "2026-12-01T20:00:00+07:00"
+  },
+  {
+   "id": "brief-2026-12-02",
+   "file": "videos/brief-2026-12-02.mp4",
+   "title": "Bitcoin reclaims $60K after its worst month since 2022 | Daily Brief",
+   "caption": "bitcoin is back above $60k, a day after its worst month since june 2022 📈 eth ~$1,676, sol ~$73. ~$375m in futures liquidated in 24h, roughly two-thirds shorts. but btc etfs bled again: $423.5m out monday, 9th day in a row, $6.2b in november. the driver: leverage is back, futures oi +5.4% as $58k puts unwound. this week: jobs report fri, fed dec 9. levels to watch: $61,200 and $63,300 above, $59,300 below. not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #dailybrief #trading",
+   "status": "scheduled",
+   "bufferUrl": "",
+   "bufferPostId": "6b0f5ef3a547c92df823d523",
+   "dueAt": "2026-12-02T08:30:00+07:00"
+  },
+  {
+   "id": "brief-2026-12-03",
+   "file": "videos/brief-2026-12-03.mp4",
+   "title": "Bitcoin slips under $60K as Fed hike bets build, ETF outflows hit 10 days | Daily Brief",
+   "caption": "bitcoin slipped back under $60k as fed rate-hike bets grew 📉 btc ~$59,287, eth ~$1,661, sol ~$72. ~$279m liquidated in 24h, down 26%. btc etfs lost $314m tuesday, 10 days of outflows in a row (~$4.18b). the driver: strong job openings data and a 10-year yield above 5%. coming up: ism services today, jobs report fri, fed dec 9. levels to watch (bitfinex): $62,250, ~$60k, $57,336. not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #dailybrief #trading",
+   "status": "scheduled",
+   "bufferUrl": "",
+   "bufferPostId": "6b10b0475a3ee983ae298a50",
+   "dueAt": "2026-12-03T08:30:00+07:00"
+  },
+  {
+   "id": "insight-2026-12-03",
+   "file": "videos/insight-2026-12-03.mp4",
+   "title": "Hut 8 signs $7.2B AI lease, and B2C2 wins a New York BitLicense",
+   "caption": "deal flow 🏦 hut 8 signed an 18-year, $7.2b lease with an unnamed frontier ai developer for about 200 mw, completion expected q2 2027. the same day it agreed to pay up to $460m for stakes in four american bitcoin sites (377 mw). and liquidity provider b2c2's us arm won a new york bitlicense for otc spot trading with institutions. bitcoin power → ai, desks → licensed. which one matters most? 👇 not financial advice.\n\n#crypto #bitcoin #cryptonews #ai #trading",
+   "status": "scheduled",
+   "bufferUrl": "",
+   "bufferPostId": "6b112dfa41fe8be297a8a7ef",
+   "dueAt": "2026-12-03T20:00:00+07:00"
+  },
+  {
+   "id": "brief-2026-12-04",
+   "file": "videos/brief-2026-12-04.mp4",
+   "title": "Bitcoin crashes 11% to a two-year low on quantum fears, $2.5B liquidated | Daily Brief",
+   "caption": "bitcoin crashed ~11% to a two-year low as quantum security fears hit crypto 📉 btc ~$52,263, eth ~$1,610, sol ~$68. over $2.5b liquidated in 24h, ~$2.1b of it longs. the trigger: the nsa urged a faster move to quantum-safe encryption; no practical attack on bitcoin has been shown. btc etfs took in $190m wednesday, ending 10 days of outflows. coming up: jobs report today, fed dec 9, cpi dec 10. levels to watch: ~$55,250, ~$53k, $51k. not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #dailybrief #trading",
+   "status": "scheduled",
+   "bufferUrl": "",
+   "bufferPostId": "6b120215a1170022f5a0f794",
+   "dueAt": "2026-12-04T08:30:00+07:00"
+  },
+  {
+   "id": "brief-2026-12-05",
+   "file": "videos/brief-2026-12-05.mp4",
+   "title": "Bitcoin flash-crashes near $42K, $3.62B liquidated | Weekend Brief",
+   "caption": "bitcoin flash-crashed near $42k friday night, then clawed back to ~$45k 📉 eth ~$1,415, sol ~$57. $3.62b liquidated in 24h, almost 9 in 10 longs. drivers: quantum security fears, then a weak jobs report (payrolls −6,000). friday's etf flows aren't out yet; thursday saw −$716m. next week: fed dec 9, cpi dec 10. levels to watch: $50k above, ~$42k below. not financial advice. how are you handling this volatility?\n\n#bitcoin #crypto #ethereum #cryptonews #weekendbrief #trading",
+   "status": "scheduled",
+   "bufferUrl": "",
+   "bufferPostId": "6b13610d553e4aa09cd4838a",
+   "dueAt": "2026-12-05T09:00:00+07:00"
+  },
+  {
+   "id": "recap-2026-12-06",
+   "file": "videos/recap-2026-12-06.mp4",
+   "title": "Bitcoin loses a quarter in a week, $3.6B+ liquidated, ETFs −$1.8B | Weekly Recap",
+   "caption": "the week in crypto 🗓️ btc fell 24.75% on the week to ~$44,600 after a friday-night crash to $41,666, its lowest since january 2024. eth −16.4% to ~$1,357. over $3.6b liquidated in 24h, mostly longs. drivers: quantum security fears and weak jobs data. btc etfs lost $1.80b this week, eth etfs $365m. strategy added 1,195 btc, reaching 852,500. next week: fed dec 9 (~95% hike priced), cpi dec 10, pump unlock dec 11–12. not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #weeklyrecap",
+   "status": "scheduled",
+   "bufferUrl": "",
+   "bufferPostId": "6b14b48f917a597feb7559b0",
+   "dueAt": "2026-12-06T09:00:00+07:00"
+  },
+  {
+   "id": "brief-2026-12-07",
+   "file": "videos/brief-2026-12-07.mp4",
+   "title": "Bitcoin snaps back above $46K as shorts get squeezed | Daily Brief",
+   "caption": "bitcoin snapped back above $46k, up nearly 10% a day after crashing near $41k 📈 eth ~$1,440, sol ~$60.50. $641m liquidated in 24h, about two thirds shorts. the driver: a relief bounce after the quantum scare, but btc is still down nearly half this year. etfs kept selling: −$1.8b from btc funds and −$365m from eth funds last week. this week: fed dec 9 (hike 90%+ priced), cpi dec 10. levels to watch: $50k above, $45k support, ~$40.8k saturday low. not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #dailybrief #trading",
+   "status": "scheduled",
+   "bufferUrl": "",
+   "bufferPostId": "6b15f69ae154bdb5d431becf",
+   "dueAt": "2026-12-07T08:30:00+07:00"
+  },
+  {
+   "id": "brief-2026-12-08",
+   "file": "videos/brief-2026-12-08.mp4",
+   "title": "Bitcoin ties a 2022 record: 9 red weeks, then a bounce | Daily Brief",
+   "caption": "bitcoin just tied its 2022 record with 9 straight red weeks, then bounced to $48.6k on monday before cooling to ~$47.2k 📉📈 eth ~$1,484, sol ~$62. $532m liquidated in 24h, longs took the bigger hit. the driver: openai and anthropic said the encryption flaws they found aren't an immediate threat, but fear & greed sits at 6. btc etfs lost $1.8b last week, eth etfs $364.6m. this week: fed dec 9 (25bp hike ~95% priced), broadcom earnings dec 9, cpi dec 10. levels to watch: $50k above, $45k support, ~$40.8k weekend low. not financial advice.\n\n#bitcoin #crypto #ethereum #cryptonews #dailybrief #trading",
+   "status": "scheduled",
+   "bufferUrl": "",
+   "bufferPostId": "6b1747f9966eb50a7a1f250a",
+   "dueAt": "2026-12-08T08:30:00+07:00"
+  },
+  {
+   "id": "insight-2026-12-08",
+   "file": "videos/insight-2026-12-08.mp4",
+   "title": "Strategy spends $293M on buybacks, Smarter Web sells 805 BTC, Chainalysis buys Gen Labs",
+   "caption": "deal flow 🏦 strategy raised $319.7m from stock sales last week but put only $24.1m into bitcoin (500 btc, now 853,000 btc). $292.7m went to buying back its strc preferred shares. uk-based smarter web plc sold 805 btc for £27.5m to fully repay its coinbase credit facility, leaving 2,100 btc. and chainalysis bought ai-agent payments startup gen labs (calcalist estimates ~$100m in shares). treasuries are de-risking — what's your read? 👇 not financial advice.\n\n#crypto #bitcoin #cryptonews #bitcointreasury #trading",
+   "status": "scheduled",
+   "bufferUrl": "",
+   "bufferPostId": "6b17c5f6cdd08555a8e00349",
+   "dueAt": "2026-12-08T20:00:00+07:00"
+  },
+  {
+   "id": "brief-2026-12-09",
+   "file": "videos/brief-2026-12-09.mp4",
+   "title": "Fed day: hike ~97% priced, bitcoin slips to $46K | Daily Brief",
+   "caption": "fed day: markets price a 25bp hike at ~97% (polymarket) and bitcoin slipped to ~$46.3k after a ~$48.7k monday high 📉 eth ~$1,412, sol ~$59. $266m liquidated in 24h, longs took the bigger hit. but etf money came back: +$214m into spot btc etfs on dec 7, fidelity's fbtc +$340.4m while ibit saw −$119.6m. fear & greed at 7. coming up: fed decision 2pm et, warsh presser 2:30pm et, cpi thursday dec 10. levels to watch: ~$48.7k monday high, ~$46.4k weekly close, ~$40.8k weekend low. not financial advice.\n\n#bitcoin #crypto #fed #cryptonews #dailybrief #trading",
+   "status": "draft",
+   "bufferUrl": "",
+   "bufferPostId": "6b1899b9c3b2b8bca200e3d7",
+   "dueAt": "",
+   "note": "Buffer upload_asset failed (connector needs reconnect with more permissions); draft has caption/title but NO video attached"
+  },
+  {
+   "id": "brief-2026-12-10",
+   "file": "videos/brief-2026-12-10.mp4",
+   "title": "Fed hikes, bitcoin jumps 6% back to $50K anyway | Daily Brief",
+   "caption": "the fed hiked 25bp to 4–4.25% (12–0, two more hikes pencilled in for 2027) and bitcoin still jumped ~6.2% to ~$50.2k 📈 eth ~$1,510 (+5.7%), sol ~$61.9 (+3.8%). shorts got squeezed: $471m+ liquidated in 24h, $318m of it shorts. etf money is back: +$418.1m into spot btc etfs on dec 8, the biggest day in over a month, led by fidelity's fbtc (+$298.2m). coming up: november cpi today, options expiry friday, fomc minutes dec 30. levels to watch: ~$50,990 pre-fed peak, ~$48k support (21shares), ~$46,850 24h low. not financial advice.\n\n#bitcoin #crypto #fed #cryptonews #dailybrief #trading",
+   "status": "draft",
+   "bufferUrl": "",
+   "bufferPostId": "6b19eae1ffb6fd582ec53248",
+   "dueAt": "",
+   "note": "Buffer upload_asset failed (connector needs reconnect with more permissions); draft has caption/title but NO video attached. Fact check passed; intended dueAt 2026-12-10T08:30:00+07:00"
+  },
+  {
+   "id": "insight-2026-12-10",
+   "file": "videos/insight-2026-12-10.mp4",
+   "title": "GameStop empties its bitcoin treasury, Robinhood launches US perps, Tether backs Ethena",
+   "caption": "deal flow 🏦 gamestop emptied its bitcoin treasury: it sold ~3,858 btc for $328.7m (~$85,200 each), nearly 20% below its 2025 purchase price, and its filing says no digital assets remained at oct 31. same day, robinhood opened crypto perpetual futures to eligible us customers: 8 coins, up to 10x, 24/7, routed to bitstamp. its app crypto volume fell 51% yoy in october. and tether plans a strategic investment in ethena labs, with an option on up to 3% of ena supply (terms undisclosed). what's your read? 👇 not financial advice.\n\n#crypto #bitcoin #cryptonews #gamestop #robinhood #trading",
+   "status": "draft",
+   "bufferUrl": "",
+   "bufferPostId": "6b1a69609e60d6d5f691d9ba",
+   "dueAt": "",
+   "note": "Buffer upload_asset failed (connector needs reconnect with more permissions); draft has caption/title but NO video attached. Fact check passed; intended dueAt 2026-12-10T20:00:00+07:00"
+  },
+  {
+   "id": "brief-2026-12-11",
+   "file": "videos/brief-2026-12-11.mp4",
+   "title": "Bitcoin gives back its Fed rally, slides 6.5% to $47.5K | Daily Brief",
+   "caption": "bitcoin gave back its whole fed rally: down ~6.5% in 24h to ~$47.5k after topping ~$51k on wednesday 📉 eth ~$1,468. the driver: a hawkish 25bp fed hike to 4–4.25%, then november cpi at 3.7% y/y with core at 2.9%, highest in over a year (headline in line with forecasts). longs got hit: $531m+ liquidated in 24h, $375m of it longs (coinglass). etf buyers kept coming: +$177.1m into spot btc etfs on dec 9, +$809m over three days, led by fidelity's fbtc. fear & greed: 5. coming up: btc options expiry today 08:00 utc, the month's biggest expiry dec 25. levels to watch: ~$51k wed high, ~$46k buyer interest (coinglass), ~$44,400 key level (bitfinex). not financial advice.\n\n#bitcoin #crypto #cpi #cryptonews #dailybrief #trading",
+   "status": "draft",
+   "bufferUrl": "",
+   "bufferPostId": "6b1b3ca65731822981856590",
+   "dueAt": "",
+   "note": "Buffer upload_asset failed (connector needs reconnect with more permissions); draft has caption/title but NO video attached. Fact check passed; intended dueAt 2026-12-11T08:30:00+07:00"
+  },
+  {
+   "id": "brief-2026-12-12",
+   "file": "videos/brief-2026-12-12.mp4",
+   "title": "Bitcoin starts the weekend under $47K as AI fears hit tech | Weekend Brief",
+   "caption": "bitcoin starts the weekend under $47k, ~$46.9k and more than $4k below wednesday's ~$51k high 📉 eth ~$1,450, sol ~$57. the driver: ai funding fears sank tech stocks and btc dropped nearly 5% to ~$46.7k. longs got hit: $380m+ liquidated in 24h, 70%+ of it longs (coinglass). etf buyers paused: -$41.05m from spot btc etfs on thursday (sosovalue), ending a 3-day $809m inflow run; ibit still took +$40.8m. next week: ecb + bank of england decide thursday, bank of japan friday. levels to watch: ~$51k wed high, ~$46.7k thu low. what's your weekend plan? 👇 not financial advice.\n\n#bitcoin #crypto #cryptonews #weekendbrief #trading",
+   "status": "draft",
+   "bufferUrl": "",
+   "bufferPostId": "6b1c9bbabc9ba00e323b9318",
+   "dueAt": "",
+   "note": "Buffer upload_asset failed (connector needs reconnect with more permissions); draft has caption/title but NO video attached. Fact check passed; intended dueAt 2026-12-12T09:00:00+07:00. Friday Dec 11 ETF flows not yet published, used Dec 10."
+  },
+  {
+   "id": "recap-2026-12-13",
+   "file": "videos/recap-2026-12-13.mp4",
+   "title": "Bitcoin's 9th straight losing week: −7.5% after the Fed hike | Weekly Recap",
+   "caption": "the week in crypto 🗓️ btc fell ~7.5% on the week to ~$47,649, its 9th straight weekly loss (coinglass). the big story: the fed hiked 25bp to 4–4.25% on dec 9; btc touched ~$51,100 that day, then sold off. us inflation 3.7% y/y in november. spot btc etfs still took in +$571.3m for dec 7–11, led by fidelity's fbtc (+$606.1m). strategy added 500 btc for $24.1m, reaching 853,000 btc. next week: us ppi tue dec 15, retail sales wed dec 16, ecb + bank of england + micron earnings thu dec 17, bank of japan fri dec 18, layerzero (zro) unlock dec 20. not financial advice.\n\n#bitcoin #crypto #cryptonews #weeklyrecap #fed",
+   "status": "draft",
+   "bufferUrl": "",
+   "bufferPostId": "6b1deefabee0e9daaeb05ecd",
+   "dueAt": "",
+   "note": "Buffer upload_asset failed (connector needs reconnect with more permissions); draft has caption/title but NO video attached. Fact check passed; intended dueAt 2026-12-13T09:00:00+07:00"
+  },
+  {
+   "id": "brief-2026-12-14",
+   "file": "videos/brief-2026-12-14.mp4",
+   "title": "Bitcoin bounces back above $48K as shorts get squeezed | Daily Brief",
+   "caption": "bitcoin bounced back above $48k: ~$48,361, up ~1.74% in 24h on dec 13 📈 eth ~$1,486 (+1.78%), sol ~$58.31 (+0.52%). the driver: a market-wide relief rally with no clear btc-specific catalyst, while whales sold or redistributed ~40,000 btc in a week. shorts got squeezed: $151m liquidated in 24h, ~$91.9m of it shorts (coinglass). spot btc etfs took in $570.9m last week (sosovalue), ending a 6-week outflow streak, despite a -$197.2m friday. this week: us ppi tue, ecb + bank of england thu, bank of japan fri. levels to watch: ~$50,955 above, ~$45,963 below. what are you watching this week? 👇 not financial advice.\n\n#bitcoin #crypto #cryptonews #dailybrief #trading",
+   "status": "draft",
+   "bufferUrl": "",
+   "bufferPostId": "6b1f315b5764005428aa97dd",
+   "dueAt": "",
+   "note": "Buffer upload_asset failed (connector needs reconnect with more permissions); draft has caption/title but NO video attached. Fact check passed; intended dueAt 2026-12-14T08:30:00+07:00. 99x.exchange/en/news not reachable from this run (network allowlist)."
+  },
+  {
+   "id": "brief-2026-12-15",
+   "file": "videos/brief-2026-12-15.mp4",
+   "title": "Bitcoin slides 3% to $46K as Wall Street sells off | Daily Brief",
+   "caption": "bitcoin slid ~3.2% in 24h to ~$46,409 (coingecko, dec 14 21:21 utc) 📉 eth ~$1,424 (-3.7%), sol ~$56.41 (-2.7%). the driver: wall street sold off on rate worries after the dec 9 fed hike, s&p 500 -1.15%, vix 24.91. no crypto-specific trigger. ~$177m liquidated in 24h, ~$120m of it longs (coinglass). fear & greed at 6, extreme fear, even after spot btc etfs took in $570.9m last week (sosovalue). today: us ppi + trump–xi meeting; ecb thu, bank of japan fri. levels to watch: $50,000 above, the dec 11 low ~$45,646 below. what are you watching today? 👇 not financial advice.\n\n#bitcoin #crypto #cryptonews #dailybrief #trading",
+   "status": "draft",
+   "bufferUrl": "",
+   "bufferPostId": "6b20829cac21d036a8c76c24",
+   "dueAt": "",
+   "note": "Buffer upload_asset failed (connector needs reconnect with more permissions); draft has caption/title but NO video attached. Fact check passed; intended dueAt 2026-12-15T08:30:00+07:00. 99x.exchange/en/news not fetched (permission prompt timed out)."
+  },
+  {
+   "id": "insight-2026-12-15",
+   "file": "videos/insight-2026-12-15.mp4",
+   "title": "Strategy's buyback dwarfs its bitcoin buy, BitMine nears 5% of ETH, Kraken lends on BTC",
+   "caption": "deal flow 🏦 strategy spent $307.2m buying back strc preferred last week, ~13x the $23.8m it spent on 500 btc (avg $47,590). it now holds 853,500 btc at a $75,392 average cost and raised its buyback program from $4b to $5b (sec 8-k). bitmine bought 7,578 eth, now ~6.11m eth (~4.99% of supply, ~86% staked), and repurchased ~$121m of its stock. and kraken launched onchain borrow: usdc loans against btc on kraken pro, from 6.5%, no fixed repayment, liquidation risk applies. what's your read? 👇 not financial advice.\n\n#crypto #bitcoin #ethereum #cryptonews #kraken #trading",
+   "status": "draft",
+   "bufferUrl": "",
+   "bufferPostId": "6b2100a18c694ca8126fa7f1",
+   "dueAt": "",
+   "note": "Buffer upload_asset failed (connector needs reconnect with more permissions); draft has caption/title but NO video attached. Fact check passed; intended dueAt 2026-12-15T20:00:00+07:00. 99x.exchange/en/news and Kraken's official blog not fetched (permission prompt timed out)."
+  },
+  {
+   "id": "brief-2026-12-16",
+   "file": "videos/brief-2026-12-16.mp4",
+   "title": "Bitcoin dips to $43.6K, $797M liquidated as core PPI runs hot | Daily Brief",
+   "caption": "bitcoin hit $43,628.88 at 1:54 a.m. et tuesday, then bounced back toward ~$45,800 (bitcoin magazine) 📉 at 13:50 utc: btc $45,760 (-2.4%), eth $1,397.70 (-3.7%) (coingecko); sol $55.58 (-3.1%, 10:24 utc). ~$797m liquidated in 24h, $618.6m of it longs (coinglass). the driver: a strong dollar (dxy 105.92, ~21-month high) and rate-hike fears; us core ppi +0.4% m/m, double the 0.2% expected. spot btc etfs -$289.0m on dec 14 (farside), eth etfs -$46.5m (sosovalue). fear & greed: 5. this week: us retail sales wed, ecb thu, bank of japan fri. levels to watch: dec 9 high ~$51,000 above, tuesday's low $43,629 below. what are you watching? 👇 not financial advice.\n\n#bitcoin #crypto #cryptonews #dailybrief #trading",
+   "status": "draft",
+   "bufferUrl": "",
+   "bufferPostId": "6b21d4dccb7ccd9377a0eb19",
+   "dueAt": "",
+   "note": "Buffer upload_asset failed again (connector needs reconnect with more permissions); draft has caption/title but NO video attached. Fact check passed; intended dueAt 2026-12-16T08:30:00+07:00. 99x.exchange/en/news not fetched (permission prompt timed out)."
+  },
+  {
+   "id": "brief-2026-12-17",
+   "file": "videos/brief-2026-12-17.mp4",
+   "title": "Bitcoin slips under $43K as ETF outflows hit $778M in 4 days | Daily Brief",
+   "caption": "bitcoin slipped to $42,942, down 4.4% in 24h (coingecko, dec 16 15:48 utc) 📉 eth $1,367.84 (-0.4%) and sol $55.24 (-0.5%) held up better (09:52 utc). ~$202m of btc positions liquidated in 24h, $156.3m of it longs (coinglass). spot btc etfs -$250.8m on dec 15, the 4th straight outflow, -$777.8m over four sessions (farside). us retail sales flat in november, in line; rate tools see ~80% odds of a january fed hike. fear & greed: 6. today: ecb + bank of england rate decisions; friday: bank of japan. levels to watch: $45,000 above, the dec 5 low near $40,800 below. what are you watching? 👇 not financial advice.\n\n#bitcoin #crypto #cryptonews #dailybrief #trading",
+   "status": "draft",
+   "bufferUrl": ""
+  }
+ ]
 }

@@ -1,0 +1,151 @@
+{
+  "id": "brief-2026-12-17",
+  "series": "DAILY BRIEF",
+  "badge": "BREAKING",
+  "date": "DEC 17, 2026",
+  "src": "data as of Dec 16, 15:48 UTC · sources: CryptoTimes (CoinGecko, CoinGlass), CryptoTicker, Farside via BigGo, FXBrokerTrust, KuCoin, The Coin Republic · not financial advice",
+  "tape": [
+    "BTC ~$42,942 ▼4.4%",
+    "ETH ~$1,368 ▼0.4%",
+    "SOL ~$55.24 ▼0.5%",
+    "BTC LIQ $202M",
+    "FEAR & GREED 6",
+    "BTC ETFS TUE −$251M"
+  ],
+  "tapeColor": "red",
+  "beats": [
+    {
+      "type": "hero",
+      "say": "Bitcoin just slipped under forty-three thousand, down four point four percent in a day.",
+      "cap": "Bitcoin just slipped under $43K, down 4.4% in a day.",
+      "k": "BITCOIN · WED DEC 16",
+      "from": 45723,
+      "to": 42942,
+      "dec": 0,
+      "prefix": "$",
+      "color": "red",
+      "sub": "▼4.4% · 24h · 15:48 UTC · CoinGecko"
+    },
+    {
+      "type": "cards",
+      "say": "Ether and Solana held up better, both down under one percent.",
+      "cap": "ETH and SOL held up better, both down under 1%.",
+      "k": "MARKET · 24H",
+      "items": [
+        {
+          "k": "ETHEREUM",
+          "v": "$1,367.84",
+          "n": "▼0.4% · 24h · 09:52 UTC",
+          "color": "red"
+        },
+        {
+          "k": "SOLANA",
+          "v": "$55.24",
+          "n": "▼0.5% · 24h · 09:52 UTC",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "say": "Two hundred million in Bitcoin positions liquidated, three quarters of it longs.",
+      "cap": "$200M in BTC positions liquidated, three-quarters of it longs.",
+      "k": "BTC LIQUIDATED · 24H",
+      "v": "$202M",
+      "items": [
+        {
+          "label": "LONGS · $156.3M",
+          "pct": 77,
+          "color": "#B91C1C"
+        },
+        {
+          "label": "SHORTS · $45.8M",
+          "pct": 23,
+          "color": "#14532D"
+        }
+      ],
+      "note": "CoinGlass via CryptoTimes · 15:48 UTC"
+    },
+    {
+      "type": "cards",
+      "say": "Spot Bitcoin E T Fs lost two hundred fifty-one million Tuesday, seven seventy-eight million in four days.",
+      "cap": "Spot BTC ETFs lost $251M Tuesday, $778M in four days.",
+      "k": "ETF FLOWS",
+      "items": [
+        {
+          "k": "BTC ETFS · DEC 15",
+          "v": "−$250.8M",
+          "n": "4th straight outflow",
+          "color": "red"
+        },
+        {
+          "k": "4 SESSIONS",
+          "v": "−$777.8M",
+          "n": "Farside",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "type": "headline",
+      "say": "The backdrop: retail sales came in flat, and markets see about eighty percent odds of a January hike.",
+      "cap": "The backdrop: retail sales came in flat, and markets see ~80% odds of a January hike.",
+      "k": "THE DRIVER",
+      "text": "Flat retail sales keep Fed hike bets alive",
+      "items": [
+        {
+          "k": "RETAIL SALES · NOV",
+          "v": "0.0% m/m",
+          "n": "in line with forecasts",
+          "color": "amber"
+        },
+        {
+          "k": "JANUARY HIKE ODDS",
+          "v": "~80%",
+          "n": "per rate tools",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "say": "Today: the E C B and the Bank of England decide on rates. Friday: the Bank of Japan.",
+      "cap": "Today: the ECB and the Bank of England decide on rates. Friday: the Bank of Japan.",
+      "k": "THIS WEEK",
+      "items": [
+        {
+          "k": "THU · DEC 17 · 13:15 UTC",
+          "v": "ECB DECISION"
+        },
+        {
+          "k": "THU · DEC 17",
+          "v": "BOE DECISION"
+        },
+        {
+          "k": "FRI · DEC 18",
+          "v": "BOJ DECISION"
+        }
+      ]
+    },
+    {
+      "type": "levels",
+      "say": "Levels to watch: forty-five thousand above, the December fifth low near forty thousand eight hundred below.",
+      "cap": "Levels to watch: $45,000 above, the Dec 5 low near $40,800 below.",
+      "k": "LEVELS TO WATCH · BTC",
+      "rows": [
+        {
+          "k": "RESISTANCE",
+          "v": "$45,000",
+          "color": "green"
+        },
+        {
+          "k": "DEC 5 LOW",
+          "v": "~$40,800",
+          "color": "red"
+        }
+      ]
+    }
+  ],
+  "title": "Bitcoin slips under $43K as ETF outflows hit $778M in 4 days | Daily Brief",
+  "caption": "bitcoin slipped to $42,942, down 4.4% in 24h (coingecko, dec 16 15:48 utc) 📉 eth $1,367.84 (-0.4%) and sol $55.24 (-0.5%) held up better (09:52 utc). ~$202m of btc positions liquidated in 24h, $156.3m of it longs (coinglass). spot btc etfs -$250.8m on dec 15, the 4th straight outflow, -$777.8m over four sessions (farside). us retail sales flat in november, in line; rate tools see ~80% odds of a january fed hike. fear & greed: 6. today: ecb + bank of england rate decisions; friday: bank of japan. levels to watch: $45,000 above, the dec 5 low near $40,800 below. what are you watching? 👇 not financial advice.\n\n#bitcoin #crypto #cryptonews #dailybrief #trading"
+}
