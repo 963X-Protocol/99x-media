@@ -1,0 +1,121 @@
+{
+  "id": "insight-2026-12-17",
+  "series": "INSIGHT",
+  "badge": "DEAL FLOW",
+  "badgeColor": "purple",
+  "date": "DEC 17, 2026",
+  "src": "data as of Dec 17, 2026 · sources: The Block, CoinDesk, Bitcoin Magazine, Crypto Briefing, The Crypto Basic · not financial advice",
+  "tape": [
+    "COINBASE US STOCK PERPS: 57",
+    "+50 MORE SELF-CERTIFIED",
+    "11 ISHARES ETF TOKENS ON BASE",
+    "IBITc · NON-US ONLY",
+    "HOOD OCC TRUST CHARTER",
+    "HOOD CUSTODY $37.9B"
+  ],
+  "tapeColor": "purple",
+  "follow": "FOLLOW FOR DAILY INSIGHT",
+  "followSay": "Follow for more insight.",
+  "followCap": "Follow for more insight.",
+  "beats": [
+    {
+      "type": "hero",
+      "say": "Coinbase just opened perpetual futures on fifty-seven U S stocks and E T Fs to American traders.",
+      "cap": "Coinbase just opened perpetual futures on 57 US stocks and ETFs to American traders.",
+      "k": "COINBASE DERIVATIVES · DEC 15",
+      "to": 57,
+      "from": 0,
+      "dec": 0,
+      "color": "purple",
+      "sub": "US stock & ETF perps now live"
+    },
+    {
+      "type": "headline",
+      "say": "Each contract is one percent of the share price, with funding paid twice a day. Fifty more are already filed.",
+      "cap": "Each contract is 1% of the share price, with funding paid twice a day. 50 more are already filed.",
+      "k": "EXCHANGES · COINBASE",
+      "text": "Stock perps: Tesla, JPMorgan, Visa, SPY, QQQ",
+      "items": [
+        {
+          "k": "CONTRACT SIZE",
+          "v": "1% OF PRICE",
+          "color": "white"
+        },
+        {
+          "k": "SELF-CERTIFIED",
+          "v": "+50 MORE",
+          "color": "amber"
+        }
+      ]
+    },
+    {
+      "type": "headline",
+      "say": "A day later, Coinbase launched tokens tracking eleven BlackRock iShares E T Fs on Base, including I BIT.",
+      "cap": "A day later, Coinbase launched tokens tracking 11 BlackRock iShares ETFs on Base, including IBIT.",
+      "k": "TOKENIZATION · COINBASE × BLACKROCK",
+      "text": "11 iShares ETF tokens go live on Base",
+      "items": [
+        {
+          "k": "INCLUDES",
+          "v": "IBIT · IVV · IAU",
+          "color": "purple"
+        },
+        {
+          "k": "ACCESS",
+          "v": "NON-US ONLY",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "say": "Coinbase issues them, backed by real E T F shares. BlackRock's Elise Terry welcomed it.",
+      "cap": "Coinbase issues them, backed by real ETF shares. BlackRock's Elise Terry welcomed it.",
+      "k": "BLACKROCK · VIA COINDESK",
+      "text": "We're excited to see Coinbase extend that innovation to digital-native investors",
+      "who": "Elise Terry, BlackRock iShares, via CoinDesk"
+    },
+    {
+      "type": "headline",
+      "say": "And Robinhood applied for a national trust bank charter. Its crypto custody arm holds thirty-seven point nine billion for customers.",
+      "cap": "And Robinhood applied for a national trust bank charter. Its crypto custody arm holds $37.9B for customers.",
+      "k": "CUSTODY · ROBINHOOD",
+      "text": "Robinhood seeks an OCC national trust charter",
+      "items": [
+        {
+          "k": "CUSTODY (SEP 30)",
+          "v": "$37.9B",
+          "color": "teal"
+        },
+        {
+          "k": "COMMENTS UNTIL",
+          "v": "JAN 7, 2027",
+          "color": "amber"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "say": "Why it matters: stocks now trade like crypto, with perps and funding, and the big brokers want bank-grade custody.",
+      "cap": "Why it matters: stocks now trade like crypto, with perps and funding, and the big brokers want bank-grade custody.",
+      "k": "WHAT TO WATCH",
+      "items": [
+        {
+          "k": "STOCK PERPS",
+          "v": "FUNDING 2X DAILY"
+        },
+        {
+          "k": "ETF TOKENS",
+          "v": "24/7 ON BASE"
+        },
+        {
+          "k": "CUSTODY",
+          "v": "BANK CHARTERS"
+        }
+      ]
+    }
+  ],
+  "title": "Coinbase lists US stock perps and BlackRock ETF tokens; Robinhood seeks a bank charter",
+  "caption": "deal flow 🏦 coinbase opened perpetual futures on 57 us stocks and etfs (incl. tesla, jpmorgan, visa, spy, qqq) to american traders on dec 15. each contract is 1% of the share price, funding is paid twice a day, and 50 more were self-certified in a dec 11 cftc filing (the block). a day later it launched tokens tracking 11 blackrock ishares etfs on base, including ibit, issued by coinbase and backed by etf shares, for eligible non-us investors only (coindesk, bitcoin magazine). and robinhood applied to the occ for a national trust bank charter; its crypto custody business held $37.9b in customer digital assets as of sep 30, incl. staked assets (the crypto basic). what's your read? 👇 not financial advice.\n\n#crypto #coinbase #robinhood #blackrock #cryptonews #trading",
+  "speed": 1.1
+}
