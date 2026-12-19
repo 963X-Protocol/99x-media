@@ -1,0 +1,97 @@
+{
+  "id": "brief-2026-12-19",
+  "series": "DAILY BRIEF",
+  "badge": "WEEKEND",
+  "date": "DEC 19, 2026",
+  "src": "data as of Dec 18–19 · sources: Coinbase, CoinGecko, Fortune, Company Chronicle, PANews & Lookonchain (CoinGlass), KuCoin & CryptoSlate (Farside), CoinDesk, CryptoSlate, FXStreet, Newsquawk · not financial advice",
+  "tape": [
+    "BTC ~$45,600 ▼~1%",
+    "ETH ~$1,450",
+    "SOL ~$56",
+    "LIQ 24H ~$473M",
+    "BOJ 1.50%",
+    "BTC ETFS THU −$89M"
+  ],
+  "tapeColor": "red",
+  "beats": [
+    {
+      "type": "hero",
+      "say": "Japan just hiked to its highest rate since nineteen ninety-five, and Bitcoin barely blinked.",
+      "cap": "Japan hiked to its highest rate since 1995. Bitcoin barely blinked.",
+      "k": "BITCOIN · DEC 18–19",
+      "from": 46297,
+      "to": 45629,
+      "dec": 0,
+      "prefix": "$",
+      "color": "red",
+      "sub": "▼~1% · 24h · Coinbase, CoinGecko"
+    },
+    {
+      "type": "headline",
+      "say": "The Bank of Japan raised rates to one and a half percent, in a seven to two vote.",
+      "cap": "The Bank of Japan raised rates to 1.5%, in a 7–2 vote.",
+      "k": "THE DRIVER",
+      "text": "Bank of Japan hikes to 1.5%",
+      "sub": "highest since 1995 · CoinDesk, CryptoSlate",
+      "items": [
+        {"k": "VOTE", "v": "7–2", "n": "Dec 18", "color": "amber"},
+        {"k": "NEW RATE", "v": "1.25% → 1.50%", "n": "from Dec 21", "color": "amber"}
+      ]
+    },
+    {
+      "type": "cards",
+      "say": "Bitcoin holds near forty-five six. Ether near fourteen fifty, Solana near fifty-six.",
+      "cap": "BTC holds near $45.6K. ETH near $1,450, SOL near $56.",
+      "k": "MARKET · FRI DEC 18",
+      "items": [
+        {"k": "ETHEREUM", "v": "~$1,450", "n": "Fortune, Company Chronicle", "color": "teal"},
+        {"k": "SOLANA", "v": "~$56", "n": "Fortune, Company Chronicle", "color": "teal"}
+      ]
+    },
+    {
+      "type": "bars",
+      "say": "About four hundred seventy million liquidated in a day, split almost evenly.",
+      "cap": "About $470M liquidated in a day, split almost evenly.",
+      "k": "LIQUIDATED · 24H",
+      "v": "~$473M",
+      "items": [
+        {"label": "LONGS · ~$243M", "pct": 51, "color": "#B91C1C"},
+        {"label": "SHORTS · ~$230M", "pct": 49, "color": "#14532D"}
+      ],
+      "note": "CoinGlass via PANews, Lookonchain · Dec 18"
+    },
+    {
+      "type": "cards",
+      "say": "Spot Bitcoin E T Fs lost eighty-nine million Thursday, a sixth straight outflow. Ether funds took in forty-nine million.",
+      "cap": "BTC ETFs lost $89M Thursday, a 6th straight outflow. ETH funds took in $49M.",
+      "k": "ETF FLOWS · THU DEC 17",
+      "items": [
+        {"k": "BTC ETFS", "v": "−$89.4M", "n": "6 days: −$1.15B", "color": "red"},
+        {"k": "ETH ETFS", "v": "+$49.2M", "n": "Farside", "color": "green"}
+      ]
+    },
+    {
+      "type": "list",
+      "say": "Next week: core P C E and final G D P on Wednesday, then thin Christmas trading.",
+      "cap": "Next week: core PCE and final GDP Wednesday, then thin Christmas trading.",
+      "k": "NEXT WEEK",
+      "items": [
+        {"k": "WED · DEC 23", "v": "CORE PCE · Q3 GDP"},
+        {"k": "THU · DEC 24", "v": "US EARLY CLOSE"},
+        {"k": "FRI · DEC 25", "v": "US MARKETS CLOSED"}
+      ]
+    },
+    {
+      "type": "levels",
+      "say": "Levels to watch: forty-six thousand above, this week's forty-two five low below.",
+      "cap": "Levels to watch: $46,000 above, this week's $42,500 low below.",
+      "k": "LEVELS TO WATCH · BTC",
+      "rows": [
+        {"k": "THU HIGH", "v": "~$46,000", "color": "green"},
+        {"k": "WEEK LOW", "v": "~$42,500", "color": "red"}
+      ]
+    }
+  ],
+  "title": "Japan hikes to a 31-year high, Bitcoin barely blinks near $45.6K | Weekend Brief",
+  "caption": "japan hiked to 1.5%, its highest since 1995, and bitcoin barely blinked 🇯🇵 btc ~$45.6k, down ~1% in 24h (coinbase, coingecko). eth ~$1,450, sol ~$56. ~$473m liquidated in 24h, split almost evenly between longs and shorts (coinglass). spot btc etfs lost $89.4m on thursday, a 6th straight outflow, ~$1.15b since dec 10; eth etfs took in $49.2m (farside). next week: core pce + final q3 gdp wednesday, then thin christmas trading. levels to watch: ~$46k above, ~$42.5k week low below. what's your weekend plan? 👇 not financial advice.\n\n#bitcoin #crypto #cryptonews #weekendbrief #trading"
+}
