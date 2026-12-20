@@ -1,0 +1,135 @@
+{
+  "id": "recap-2026-12-20",
+  "series": "WEEKLY RECAP",
+  "badge": "THIS WEEK",
+  "date": "DEC 20, 2026",
+  "src": "data as of Dec 19 · sources: Que.com & Bitbase (Farside), TechBullion (CoinGecko), CryptoTicker, The Block, Coinidol · not financial advice",
+  "tape": [
+    "BTC ~$47,057",
+    "ETH ~$1,567",
+    "BTC ETFS −$902M WK",
+    "ETH ETFS +$47.7M WK",
+    "PCE · GDP DEC 23",
+    "US MARKETS SHUT DEC 25"
+  ],
+  "tapeColor": "teal",
+  "follow": "FOLLOW FOR THE WEEKLY RECAP",
+  "followSay": "Follow for the weekly recap.",
+  "beats": [
+    {
+      "type": "hero",
+      "say": "Bitcoin round-tripped this week: down to forty-four thousand midweek, back near forty-seven thousand.",
+      "cap": "Bitcoin round-tripped this week: down to ~$44K midweek, back near ~$47K.",
+      "k": "BITCOIN · DEC 19",
+      "to": 47057,
+      "from": 43998,
+      "prefix": "$",
+      "dec": 0,
+      "color": "white",
+      "sub": "Dec 19, 06:00 UTC · low $43,998 Dec 17"
+    },
+    {
+      "type": "headline",
+      "say": "The big story: Ether led the rebound, up eleven percent in two days, back above fifteen hundred.",
+      "cap": "The big story: Ether led the rebound, +11.4% in two days, back above $1,500.",
+      "k": "THE WEEK'S BIGGEST STORY",
+      "text": "Ether leads the crypto rebound",
+      "items": [
+        {
+          "k": "ETH · DEC 17–19",
+          "v": "+11.4%",
+          "n": "CoinGecko",
+          "color": "green"
+        },
+        {
+          "k": "ETH · DEC 19",
+          "v": "$1,567",
+          "n": "+9.5% in 24h",
+          "color": "green"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "say": "Spot Bitcoin E T Fs lost nine hundred two million this week. Ether E T Fs took in forty-seven million.",
+      "cap": "Spot BTC ETFs lost $902.4M this week. ETH ETFs took in $47.7M.",
+      "k": "SPOT ETF FLOWS · DEC 14–18",
+      "items": [
+        {
+          "k": "BTC ETFS · WEEK",
+          "v": "−$902.4M",
+          "n": "Fri: +$12.6M",
+          "color": "red"
+        },
+        {
+          "k": "ETH ETFS · WEEK",
+          "v": "+$47.7M",
+          "n": "via Farside",
+          "color": "green"
+        }
+      ]
+    },
+    {
+      "type": "headline",
+      "say": "Strategy bought five hundred more Bitcoin for twenty-three point eight million. It now holds eight hundred fifty-three thousand five hundred.",
+      "cap": "Strategy bought 500 more BTC for $23.8M. It now holds 853,500 BTC.",
+      "k": "INSTITUTIONS · FILED DEC 14",
+      "text": "Strategy adds 500 BTC for $23.8M",
+      "items": [
+        {
+          "k": "PAID PER BTC",
+          "v": "$47,590",
+          "color": "teal"
+        },
+        {
+          "k": "TOTAL HOLDINGS",
+          "v": "853,500 BTC",
+          "color": "teal"
+        }
+      ]
+    },
+    {
+      "type": "headline",
+      "say": "Bullish and Equiniti unveiled a tokenized-stock bridge after an S E C no-action letter.",
+      "cap": "Bullish and Equiniti unveiled a tokenized-stock bridge after an SEC no-action letter.",
+      "k": "TOKENIZATION · DEC 18",
+      "text": "Bullish × Equiniti: Digital Share Bridge",
+      "items": [
+        {
+          "k": "SEC STAFF",
+          "v": "NO-ACTION",
+          "n": "letter, Dec 18",
+          "color": "purple"
+        },
+        {
+          "k": "LIVE",
+          "v": "EARLY 2027",
+          "n": "expected",
+          "color": "purple"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "say": "Next week: U S P C E inflation and final G D P Wednesday, early closes Thursday, markets shut Christmas Day.",
+      "cap": "Next week: US PCE inflation & final GDP Wed, early closes Thu, markets shut Christmas Day.",
+      "k": "NEXT WEEK",
+      "items": [
+        {
+          "k": "WED · DEC 23",
+          "v": "US PCE · Q3 GDP"
+        },
+        {
+          "k": "THU · DEC 24",
+          "v": "EARLY CLOSE"
+        },
+        {
+          "k": "FRI · DEC 25",
+          "v": "SHUT · XPL UNLOCK"
+        }
+      ]
+    }
+  ],
+  "title": "Bitcoin ETFs bleed $902M, but Ether leads the rebound | Weekly Recap",
+  "caption": "the week in crypto 🗓️ bitcoin round-tripped: from $43,998 on dec 17 back to ~$47,057 on dec 19 (coingecko). the big story: ether led the rebound, +11.4% in two days to ~$1,567. spot btc etfs lost $902.4m for dec 14–18 (ibit −$433.2m), though friday's +$12.6m ended a six-session outflow run; eth etfs took in +$47.7m (farside). strategy added 500 btc for $23.8m, reaching 853,500 btc. bullish and equiniti unveiled a digital share bridge for tokenized stocks after an sec no-action letter. next week: us pce inflation + final q3 gdp wed dec 23, early closes thu, us markets shut fri dec 25, plasma (xpl) unlock dec 25. not financial advice.\n\n#bitcoin #crypto #cryptonews #weeklyrecap #ethereum"
+}

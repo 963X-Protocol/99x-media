@@ -707,6 +707,14 @@
       "bufferPostId": "6b25d66447b676a5063e8e1e",
       "dueAt": "",
       "note": "Buffer upload_asset blocked (connector needs reconnect); draft has caption, no video"
+    },
+    {
+      "id": "recap-2026-12-20",
+      "file": "videos/recap-2026-12-20.mp4",
+      "title": "Bitcoin ETFs bleed $902M, but Ether leads the rebound | Weekly Recap",
+      "caption": "the week in crypto 🗓️ bitcoin round-tripped: from $43,998 on dec 17 back to ~$47,057 on dec 19 (coingecko). the big story: ether led the rebound, +11.4% in two days to ~$1,567. spot btc etfs lost $902.4m for dec 14–18 (ibit −$433.2m), though friday's +$12.6m ended a six-session outflow run; eth etfs took in +$47.7m (farside). strategy added 500 btc for $23.8m, reaching 853,500 btc. bullish and equiniti unveiled a digital share bridge for tokenized stocks after an sec no-action letter. next week: us pce inflation + final q3 gdp wed dec 23, early closes thu, us markets shut fri dec 25, plasma (xpl) unlock dec 25. not financial advice.\n\n#bitcoin #crypto #cryptonews #weeklyrecap #ethereum",
+      "status": "draft",
+      "bufferUrl": ""
     }
   ]
 }
