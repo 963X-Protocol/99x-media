@@ -725,7 +725,10 @@
       "title": "Bitcoin slips under $45K as longs take the hit | Daily Brief",
       "caption": "bitcoin slipped back under $45k and leveraged longs paid for it 📉 btc ~$44,976, down 2.9% in 24h (bitcoin.com, coingecko). eth ~$1,484 (-3.5%), sol ~$57.9 (-2.4%). ~$263m in futures liquidated in 24h, ~78% longs (coinglass). glassnode flags year-end risk: ~$1b left spot btc etfs last week, fear & greed at 20 (extreme fear), yet btc options open interest hit a record 656,700 btc. this week: pce inflation + final q3 gdp wed dec 23, us early close thu, markets shut fri dec 25. levels to watch: ~$47k above, ~$42.5k 7-day low below. not financial advice.\n\n#bitcoin #crypto #cryptonews #dailybrief #trading",
       "status": "draft",
-      "bufferUrl": ""
+      "bufferUrl": "",
+      "bufferPostId": "6b29bd528ce2727aa10770be",
+      "dueAt": "",
+      "note": "Buffer upload_asset failed (connector needs reconnect with more permissions); draft has caption/title but NO video attached. Fact check passed (22/22 claims confirmed); intended dueAt 2026-12-22T08:30:00+07:00. 99x.exchange/en/news not fetched (permission prompt not answered)."
     }
   ]
 }
