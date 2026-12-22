@@ -1,0 +1,137 @@
+{
+  "id": "insight-2026-12-22",
+  "series": "INSIGHT",
+  "badge": "DEAL FLOW",
+  "badgeColor": "purple",
+  "date": "DEC 22, 2026",
+  "src": "data as of Dec 22, ~09:00 UTC · sources: The Block, Crypto Briefing, CoinMarketCap · not financial advice",
+  "tape": [
+    "MSTR +1,500 BTC",
+    "MSTR 855,000 BTC",
+    "STRC BUYBACK $328M",
+    "ASST 44,350 BTC",
+    "BITMINE 5% OF ETH",
+    "ARCH × VELOX $35M"
+  ],
+  "tapeColor": "purple",
+  "follow": "FOLLOW FOR DAILY INSIGHT",
+  "followSay": "Follow for more insight.",
+  "followCap": "Follow for more insight.",
+  "beats": [
+    {
+      "type": "hero",
+      "say": "Strategy just tripled its weekly bitcoin buy: fifteen hundred coins in one week.",
+      "cap": "Strategy just tripled its weekly BTC buy: 1,500 coins in one week.",
+      "k": "STRATEGY · BTC BOUGHT · DEC 14–20",
+      "from": 0,
+      "to": 1500,
+      "suffix": " BTC",
+      "color": "teal",
+      "sub": "3× the prior week's 500 BTC"
+    },
+    {
+      "type": "headline",
+      "say": "About forty-five thousand five hundred each. It now holds eight hundred fifty-five thousand bitcoin.",
+      "cap": "~$45,551 each. It now holds 855,000 BTC.",
+      "k": "TREASURIES · 8-K DEC 21",
+      "text": "Strategy now holds 855,000 BTC",
+      "items": [
+        {
+          "k": "SPENT",
+          "v": "$68.3M",
+          "color": "teal"
+        },
+        {
+          "k": "AVG PRICE",
+          "v": "$45,551",
+          "color": "amber"
+        }
+      ]
+    },
+    {
+      "type": "headline",
+      "say": "It sold about six hundred thirty million in stock. Over half went to buying back STRC preferred.",
+      "cap": "It sold $629.5M in stock. Over half went to buying back STRC preferred.",
+      "k": "WHERE THE CASH WENT",
+      "text": "$629.5M raised from MSTR share sales",
+      "items": [
+        {
+          "k": "STRC BUYBACK",
+          "v": "$328.3M",
+          "color": "purple"
+        },
+        {
+          "k": "KEPT AS CASH",
+          "v": "$232.9M",
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "type": "headline",
+      "say": "Strive added forty bitcoin. BitMine now holds five percent of all ether.",
+      "cap": "Strive added 40 BTC. BitMine now holds 5% of all ETH.",
+      "k": "MORE TREASURIES",
+      "text": "Strive adds BTC, BitMine hits 5% of ETH",
+      "items": [
+        {
+          "k": "STRIVE TOTAL",
+          "v": "44,350 BTC",
+          "color": "teal"
+        },
+        {
+          "k": "BITMINE LAST WK",
+          "v": "+6,548 ETH",
+          "color": "purple"
+        }
+      ]
+    },
+    {
+      "type": "headline",
+      "say": "And Arch Network bought quant trading firm Velox for thirty-five million.",
+      "cap": "And Arch Network bought quant trading firm Velox for $35M.",
+      "k": "M&A · DEC 21",
+      "text": "Arch Network buys quant firm Velox",
+      "items": [
+        {
+          "k": "DEAL",
+          "v": "$35M",
+          "color": "teal"
+        },
+        {
+          "k": "ARCH VALUED AT",
+          "v": "$200M",
+          "color": "amber"
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "say": "Arch first hired Velox to build its liquidation engine. CEO Matt Mudano: you can't run a brokerage without a trading desk.",
+      "cap": "Arch first hired Velox to build its liquidation engine. CEO Matt Mudano: \"You can't run a brokerage without a trading desk.\"",
+      "k": "WHY BUY A TRADING FIRM",
+      "text": "You can't run a brokerage without a trading desk.",
+      "who": "Matt Mudano, CEO, Arch Network · via The Block"
+    },
+    {
+      "type": "cards",
+      "say": "Why it matters: treasuries keep buying the drop, and crypto firms are bringing trading in-house.",
+      "cap": "Why it matters: treasuries keep buying the drop, and crypto firms are bringing trading in-house.",
+      "k": "WHY IT MATTERS FOR TRADERS",
+      "items": [
+        {
+          "k": "TREASURY BIDS",
+          "v": "STILL BUYING",
+          "color": "teal"
+        },
+        {
+          "k": "TRADING DESKS",
+          "v": "IN-HOUSE",
+          "color": "purple"
+        }
+      ]
+    }
+  ],
+  "title": "Strategy triples its bitcoin buy to 1,500 BTC + Arch buys quant firm Velox for $35M",
+  "caption": "deal flow 💼 strategy bought 1,500 btc last week (3x the week before) and now holds 855,000 btc, funded by $629.5m in stock sales. strive added 40 btc, bitmine hit 5% of all eth, and arch network bought quant trading firm velox for $35m. are treasuries still the biggest bid? 👇 not financial advice.\n\n#crypto #bitcoin #microstrategy #ethereum #cryptonews #trading"
+}
