@@ -747,7 +747,10 @@
       "title": "Bitcoin rips back above $48K as shorts get squeezed | Daily Brief",
       "caption": "bitcoin ripped back above $48k as shorts got squeezed 📈 btc ~$48,286, up 7.35% in 24h (coinglass), its highest since dec 13 (bitcoin magazine). eth ~$1,561 (+5.6%), sol ~$61.5 (+6.5%). $88m in short liquidations in one hour (coinglass). the jump came as anthropic published notes on bitcoin cryptography upgrades; anthropic hasn't linked the two (coindesk, bitcoin magazine). still: btc etfs saw net outflows again on mon dec 21, fear & greed 12. today: pce inflation + q3 gdp. fri dec 25: christmas + btc options expiry. levels to watch: $49k above, $45k below. not financial advice.\n\n#bitcoin #crypto #cryptonews #dailybrief #trading",
       "status": "draft",
-      "bufferUrl": ""
+      "bufferUrl": "",
+      "bufferPostId": "6b2b0f8726d3a0dbe54dc1d2",
+      "dueAt": "",
+      "note": "Buffer upload_asset failed again (connector needs reconnect with more permissions); draft has caption/title but NO video attached, so it could not be scheduled. Fact check passed (all claims re-confirmed; ETF $ figure dropped because trackers disagreed). Intended dueAt 2026-12-23T08:30:00+07:00. 99x.exchange/en/news not fetched (permission prompt not answered)."
     }
   ]
 }
