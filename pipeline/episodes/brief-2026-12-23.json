@@ -1,0 +1,128 @@
+{
+  "id": "brief-2026-12-23",
+  "series": "DAILY BRIEF",
+  "badge": "BREAKING",
+  "date": "DEC 23, 2026",
+  "src": "data as of Dec 22, ~23:30 UTC · sources: CoinGlass via CoinTurk, CoinDesk, Bitcoin Magazine, Farside via CoinReporter, FXStreet, Alternative.me via FinanceFeeds · not financial advice",
+  "tape": [
+    "BTC ~$48,286 ▲7.4%",
+    "ETH ~$1,561 ▲5.6%",
+    "SOL ~$61.5 ▲6.5%",
+    "SHORTS LIQ 1H $88M",
+    "FEAR & GREED 12",
+    "PCE + GDP TODAY"
+  ],
+  "tapeColor": "teal",
+  "beats": [
+    {
+      "type": "hero",
+      "say": "Bitcoin just ripped back above forty-eight thousand. Up seven percent in a day.",
+      "cap": "Bitcoin just ripped back above $48K. Up 7% in a day.",
+      "k": "BITCOIN · DEC 22",
+      "from": 44996,
+      "to": 48286,
+      "dec": 0,
+      "prefix": "$",
+      "color": "green",
+      "sub": "▲7.35% · 24h · CoinGlass"
+    },
+    {
+      "type": "cards",
+      "say": "That's its highest since December thirteenth. Ether and Solana followed, up five to six percent.",
+      "cap": "Highest since Dec 13. ETH and SOL followed, up 5–6%.",
+      "k": "24H MOVE",
+      "items": [
+        {
+          "k": "ETHEREUM",
+          "v": "$1,561 ▲5.6%",
+          "color": "green"
+        },
+        {
+          "k": "SOLANA",
+          "v": "$61.54 ▲6.5%",
+          "color": "green"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "say": "Shorts got squeezed. Eighty-eight million dollars in short liquidations in a single hour.",
+      "cap": "Shorts got squeezed: $88M in short liquidations in one hour.",
+      "k": "SHORT SQUEEZE · CoinGlass",
+      "items": [
+        {
+          "k": "SHORTS LIQ · 1H · TOP COINS",
+          "v": "$88M",
+          "color": "red"
+        },
+        {
+          "k": "OF WHICH BITCOIN",
+          "v": "$54.3M",
+          "color": "amber"
+        }
+      ]
+    },
+    {
+      "type": "headline",
+      "say": "The jump came as Anthropic published notes on Bitcoin cryptography upgrades. Anthropic hasn't linked the two.",
+      "cap": "The jump came as Anthropic published notes on Bitcoin crypto upgrades. Anthropic hasn't linked the two.",
+      "k": "THE DRIVER",
+      "text": "Anthropic publishes Claude's Bitcoin crypto notes",
+      "sub": "traders pointed to it · link unproven"
+    },
+    {
+      "type": "cards",
+      "say": "But the fear hasn't gone. Bitcoin E T Fs saw outflows again on Monday. Fear and greed: twelve.",
+      "cap": "But fear hasn't gone. BTC ETFs saw outflows again Monday. Fear & Greed: 12.",
+      "k": "SENTIMENT",
+      "items": [
+        {
+          "k": "BTC ETFs · MON DEC 21",
+          "v": "NET OUTFLOWS",
+          "color": "red"
+        },
+        {
+          "k": "FEAR & GREED",
+          "v": "12 · EXTREME",
+          "color": "amber"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "say": "Today: P C E inflation and G D P. Friday: Christmas, and a big Bitcoin options expiry.",
+      "cap": "Today: PCE inflation + GDP. Friday: Christmas + big BTC options expiry.",
+      "k": "THIS WEEK",
+      "items": [
+        {
+          "k": "TODAY · WED DEC 23",
+          "v": "PCE + Q3 GDP"
+        },
+        {
+          "k": "FRI · DEC 25",
+          "v": "BTC OPTIONS EXPIRY"
+        }
+      ]
+    },
+    {
+      "type": "levels",
+      "say": "Levels to watch: forty-nine thousand above. Forty-five thousand below.",
+      "cap": "Levels to watch: $49K above. $45K below.",
+      "k": "LEVELS TO WATCH",
+      "rows": [
+        {
+          "k": "ABOVE",
+          "v": "$49,000",
+          "color": "green"
+        },
+        {
+          "k": "BELOW",
+          "v": "$45,000",
+          "color": "amber"
+        }
+      ]
+    }
+  ],
+  "title": "Bitcoin rips back above $48K as shorts get squeezed | Daily Brief",
+  "caption": "bitcoin ripped back above $48k as shorts got squeezed 📈 btc ~$48,286, up 7.35% in 24h (coinglass), its highest since dec 13 (bitcoin magazine). eth ~$1,561 (+5.6%), sol ~$61.5 (+6.5%). $88m in short liquidations in one hour (coinglass). the jump came as anthropic published notes on bitcoin cryptography upgrades; anthropic hasn't linked the two (coindesk, bitcoin magazine). still: btc etfs saw net outflows again on mon dec 21, fear & greed 12. today: pce inflation + q3 gdp. fri dec 25: christmas + btc options expiry. levels to watch: $49k above, $45k below. not financial advice.\n\n#bitcoin #crypto #cryptonews #dailybrief #trading"
+}
