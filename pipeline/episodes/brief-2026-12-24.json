@@ -1,0 +1,84 @@
+{
+  "id": "brief-2026-12-24",
+  "series": "DAILY BRIEF",
+  "badge": "BREAKING",
+  "date": "DEC 24, 2026",
+  "src": "data as of Dec 23, ~18:00 UTC · sources: Binance & Farside via crypto.news, CoinGlass via Bitcoin.com, The Coin Republic, The Crypto Basic, DigitalToday, Coinpedia · not financial advice",
+  "tape": [
+    "BTC ~$46,870",
+    "ETH ~$1,509",
+    "SOL ~$58.6",
+    "LIQ 24H $611M · 64% SHORTS",
+    "CORE PCE 3.4%",
+    "FRI: $9.4B+ BTC OPTIONS EXPIRE"
+  ],
+  "tapeColor": "red",
+  "beats": [
+    {
+      "type": "hero",
+      "say": "Bitcoin came within four hundred and twelve dollars of fifty thousand. Then it got knocked back.",
+      "cap": "Bitcoin came within $412 of $50K. Then it got knocked back.",
+      "k": "BITCOIN · DEC 23",
+      "from": 49588,
+      "to": 46870,
+      "dec": 0,
+      "prefix": "$",
+      "color": "red",
+      "sub": "high $49,588 on Binance · crypto.news"
+    },
+    {
+      "type": "bars",
+      "say": "Six hundred eleven million dollars got liquidated in a day. Sixty-four percent were shorts.",
+      "cap": "$611M liquidated in a day. 64% were shorts.",
+      "k": "LIQUIDATED · 24H",
+      "v": "$611M",
+      "items": [
+        {"label": "SHORTS · 64%", "pct": 64, "color": "#14532D"},
+        {"label": "LONGS · 36%", "pct": 36, "color": "#B91C1C"}
+      ],
+      "note": "CoinGlass via Bitcoin.com"
+    },
+    {
+      "type": "cards",
+      "say": "The brake was inflation. Core P C E hit three point four percent. Headline, three point eight.",
+      "cap": "The brake: inflation. Core PCE hit 3.4%. Headline: 3.8%.",
+      "k": "THE DRIVER · US PCE · NOV",
+      "items": [
+        {"k": "CORE PCE · YoY", "v": "3.4%", "color": "red"},
+        {"k": "HEADLINE PCE · YoY", "v": "3.8%", "color": "amber"}
+      ]
+    },
+    {
+      "type": "cards",
+      "say": "And the funds kept leaving. Bitcoin E T Fs lost two hundred ninety-four million on Monday and Tuesday.",
+      "cap": "And the funds kept leaving. BTC ETFs lost $294M Mon + Tue.",
+      "k": "SPOT BTC ETFs · Farside",
+      "items": [
+        {"k": "MON · DEC 21", "v": "−$216.6M", "color": "red"},
+        {"k": "TUE · DEC 22", "v": "−$77.3M", "color": "red"}
+      ]
+    },
+    {
+      "type": "list",
+      "say": "Today: U S jobless claims. Christmas Day: over nine billion dollars of Bitcoin options expire on Deribit.",
+      "cap": "Today: US jobless claims. Christmas Day: $9B+ in BTC options expire on Deribit.",
+      "k": "THIS WEEK",
+      "items": [
+        {"k": "TODAY · THU DEC 24", "v": "US JOBLESS CLAIMS"},
+        {"k": "FRI · DEC 25 · DERIBIT", "v": "$9.4B+ BTC OPTIONS"}
+      ]
+    },
+    {
+      "type": "levels",
+      "say": "Levels to watch: fifty thousand above. The twenty-day average, near forty-six thousand four hundred, below.",
+      "cap": "Levels to watch: $50K above. The 20-day average, ~$46.4K, below.",
+      "k": "LEVELS TO WATCH",
+      "rows": [
+        {"k": "ABOVE", "v": "$50,000", "color": "green"},
+        {"k": "20D AVG", "v": "$46,372", "color": "amber"}
+      ]
+    }
+  ],
+  "title": "Bitcoin came $412 short of $50K, then hot inflation hit | Daily Brief",
+  "caption": "bitcoin came within $412 of $50k, then got knocked back 📉 btc hit $49,588 on binance before sliding to ~$46,870 (crypto.news). eth ~$1,509, sol ~$58.6 (the coin republic). $611m liquidated in 24h, ~64% shorts (coinglass via bitcoin.com). the brake: november core pce at 3.4%, headline 3.8% (the coin republic, the crypto basic). spot btc etfs lost $216.6m mon + $77.3m tue (farside). today: us jobless claims. christmas day: $9.4b+ in btc options expire on deribit (digitaltoday, crypto.news). levels to watch: $50k above, 20-day average ~$46.4k below. not financial advice.\n\n#bitcoin #crypto #cryptonews #dailybrief #trading"
+}

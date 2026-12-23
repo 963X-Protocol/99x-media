@@ -751,6 +751,14 @@
       "bufferPostId": "6b2b0f8726d3a0dbe54dc1d2",
       "dueAt": "",
       "note": "Buffer upload_asset failed again (connector needs reconnect with more permissions); draft has caption/title but NO video attached, so it could not be scheduled. Fact check passed (all claims re-confirmed; ETF $ figure dropped because trackers disagreed). Intended dueAt 2026-12-23T08:30:00+07:00. 99x.exchange/en/news not fetched (permission prompt not answered)."
+    },
+    {
+      "id": "brief-2026-12-24",
+      "file": "videos/brief-2026-12-24.mp4",
+      "title": "Bitcoin came $412 short of $50K, then hot inflation hit | Daily Brief",
+      "caption": "bitcoin came within $412 of $50k, then got knocked back 📉 btc hit $49,588 on binance before sliding to ~$46,870 (crypto.news). eth ~$1,509, sol ~$58.6 (the coin republic). $611m liquidated in 24h, ~64% shorts (coinglass via bitcoin.com). the brake: november core pce at 3.4%, headline 3.8% (the coin republic, the crypto basic). spot btc etfs lost $216.6m mon + $77.3m tue (farside). today: us jobless claims. christmas day: $9.4b+ in btc options expire on deribit (digitaltoday, crypto.news). levels to watch: $50k above, 20-day average ~$46.4k below. not financial advice.\n\n#bitcoin #crypto #cryptonews #dailybrief #trading",
+      "status": "draft",
+      "bufferUrl": ""
     }
   ]
 }
