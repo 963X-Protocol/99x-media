@@ -1,0 +1,84 @@
+{
+  "id": "brief-2026-12-25",
+  "series": "DAILY BRIEF",
+  "badge": "BREAKING",
+  "date": "DEC 25, 2026",
+  "src": "data as of Dec 24, ~22:40 UTC · sources: Motley Fool via Yahoo Finance, CoinGlass via The Circuitry, SoSoValue via CoinMarketCap, CryptoTicker · not financial advice",
+  "tape": [
+    "BTC ~$48,447 ▲3.1%",
+    "ETH ~$1,545 ▲1.4%",
+    "SOL ~$60.14 ▲1.7%",
+    "LIQ 24H ~$300M",
+    "BTC ETFs +$19.8M WED",
+    "TODAY: ~$9.3B BTC OPTIONS EXPIRE"
+  ],
+  "tapeColor": "teal",
+  "beats": [
+    {
+      "type": "hero",
+      "say": "Bitcoin got a Christmas Eve bounce. Up three percent, to forty-eight thousand four hundred.",
+      "cap": "Bitcoin got a Christmas Eve bounce. Up 3%, to $48.4K.",
+      "k": "BITCOIN · DEC 24",
+      "from": 47000,
+      "to": 48447,
+      "dec": 0,
+      "prefix": "$",
+      "color": "green",
+      "sub": "+3.1% in 24h · Motley Fool via Yahoo Finance"
+    },
+    {
+      "type": "cards",
+      "say": "Ether rose to fifteen hundred forty-five dollars. Solana climbed to sixty.",
+      "cap": "Ether rose to $1,545. Solana climbed to $60.",
+      "k": "ALTS · 24H",
+      "items": [
+        {"k": "ETH", "v": "$1,545", "n": "+1.4%", "color": "green"},
+        {"k": "SOL", "v": "$60.14", "n": "+1.7%", "color": "green"}
+      ]
+    },
+    {
+      "type": "cards",
+      "say": "About three hundred million dollars got liquidated in a day. Ninety million in shorts went in one hour.",
+      "cap": "~$300M liquidated in a day. $90M in shorts went in one hour.",
+      "k": "LIQUIDATED · CoinGlass",
+      "items": [
+        {"k": "24H TOTAL", "v": "~$300M", "color": "amber"},
+        {"k": "SHORTS · 1 HOUR", "v": "~$90M", "color": "red"}
+      ]
+    },
+    {
+      "type": "headline",
+      "say": "The driver: a six-month extension of the U S China trade truce. And Bitcoin E T Fs finally took in money.",
+      "cap": "The driver: a 6-month US-China trade truce extension. And BTC ETFs finally took in money.",
+      "k": "THE DRIVER",
+      "text": "US-China trade truce extended six months",
+      "sub": "Motley Fool via Yahoo Finance · SoSoValue via CoinMarketCap",
+      "items": [
+        {"k": "BTC ETFs · WED", "v": "+$19.8M", "color": "green"},
+        {"k": "MON + TUE", "v": "−$294.1M", "color": "red"}
+      ]
+    },
+    {
+      "type": "list",
+      "say": "Today at eight A M U T C, about nine point three billion dollars of Bitcoin options expire on Deribit. U S markets are closed.",
+      "cap": "Today, 08:00 UTC: ~$9.3B in BTC options expire on Deribit. US markets are closed.",
+      "k": "TODAY · CHRISTMAS DAY",
+      "items": [
+        {"k": "08:00 UTC · DERIBIT", "v": "~$9.3B BTC OPTIONS"},
+        {"k": "FRI · DEC 25", "v": "US MARKETS CLOSED"}
+      ]
+    },
+    {
+      "type": "levels",
+      "say": "Levels to watch: fifty thousand above. Forty-six thousand, Wednesday's low area, below.",
+      "cap": "Levels to watch: $50K above. $46K, Wednesday's low area, below.",
+      "k": "LEVELS TO WATCH",
+      "rows": [
+        {"k": "ABOVE", "v": "$50,000", "color": "green"},
+        {"k": "BELOW", "v": "$46,000", "color": "amber"}
+      ]
+    }
+  ],
+  "title": "Bitcoin's Christmas Eve bounce + $9.3B in options expire today | Daily Brief",
+  "caption": "bitcoin got a christmas eve bounce 🎄 btc ~$48,447, up 3.1% in 24h; eth ~$1,545 (+1.4%), sol ~$60.14 (+1.7%) (motley fool via yahoo finance). ~$300m liquidated in 24h, ~$90m of shorts in a single hour (coinglass via the circuitry). the driver: a six-month extension of the us-china trade truce, and spot btc etfs took in $19.8m wed after losing $294.1m mon + tue (sosovalue via coinmarketcap). today, 08:00 utc: ~$9.3b in btc options expire on deribit (cryptoticker); us markets closed. levels to watch: $50k above, $46k below. not financial advice.\n\n#bitcoin #crypto #cryptonews #dailybrief #trading"
+}

@@ -773,6 +773,14 @@
       "bufferPostId": "6b2cddf4f4651c6202e6f8fb",
       "dueAt": "",
       "note": "Buffer upload_asset failed again (connector needs reconnect with more permissions); draft has caption/title but NO video attached, so it could not be scheduled. Fact check passed (13/14 claims confirmed; the unconfirmed one was a label, fixed). Intended dueAt 2026-12-24T20:00:00+07:00. 99x.exchange/en/news not fetched (permission prompt not answered)."
+    },
+    {
+      "id": "brief-2026-12-25",
+      "file": "videos/brief-2026-12-25.mp4",
+      "title": "Bitcoin's Christmas Eve bounce + $9.3B in options expire today | Daily Brief",
+      "caption": "bitcoin got a christmas eve bounce 🎄 btc ~$48,447, up 3.1% in 24h; eth ~$1,545 (+1.4%), sol ~$60.14 (+1.7%) (motley fool via yahoo finance). ~$300m liquidated in 24h, ~$90m of shorts in a single hour (coinglass via the circuitry). the driver: a six-month extension of the us-china trade truce, and spot btc etfs took in $19.8m wed after losing $294.1m mon + tue (sosovalue via coinmarketcap). today, 08:00 utc: ~$9.3b in btc options expire on deribit (cryptoticker); us markets closed. levels to watch: $50k above, $46k below. not financial advice.\n\n#bitcoin #crypto #cryptonews #dailybrief #trading",
+      "status": "draft",
+      "bufferUrl": ""
     }
   ]
 }
