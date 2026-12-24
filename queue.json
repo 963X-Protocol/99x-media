@@ -769,7 +769,10 @@
       "title": "A Solana treasury sold 35% of its SOL to pay debt + BitMine's quantum alliance with BNY",
       "caption": "deal flow 💼 sol strategies (stke) sold 162,037 sol in december (~$9.5m) to repay debt, cutting its stack from 464,635 to ~302,000 sol. as of dec 18 it still owed $7.4m on a kamino loan. bitmine formed a post-quantum ethereum alliance with bny, coinbase, kraken and anchorage, and bitget launched omnibus custody with copper. are debt-heavy treasuries the weak link? 👇 not financial advice.\n\n#crypto #solana #ethereum #bitcoin #cryptonews #trading",
       "status": "draft",
-      "bufferUrl": ""
+      "bufferUrl": "",
+      "bufferPostId": "6b2cddf4f4651c6202e6f8fb",
+      "dueAt": "",
+      "note": "Buffer upload_asset failed again (connector needs reconnect with more permissions); draft has caption/title but NO video attached, so it could not be scheduled. Fact check passed (13/14 claims confirmed; the unconfirmed one was a label, fixed). Intended dueAt 2026-12-24T20:00:00+07:00. 99x.exchange/en/news not fetched (permission prompt not answered)."
     }
   ]
 }
