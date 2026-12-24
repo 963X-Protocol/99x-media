@@ -1,0 +1,133 @@
+{
+  "id": "insight-2026-12-24",
+  "series": "INSIGHT",
+  "badge": "DEAL FLOW",
+  "badgeColor": "purple",
+  "date": "DEC 24, 2026",
+  "src": "data as of Dec 24, ~08:00 UTC · sources: crypto.news, Kalkine, Bitcoin.com, PR Newswire, BeInCrypto · not financial advice",
+  "tape": [
+    "STKE SOLD 162,037 SOL",
+    "STKE ~302K SOL LEFT",
+    "KAMINO LOAN $7.4M",
+    "BMNR 6.1M ETH",
+    "BMNR ~85% STAKED",
+    "BITGET × COPPER"
+  ],
+  "tapeColor": "purple",
+  "follow": "FOLLOW FOR DAILY INSIGHT",
+  "followSay": "Follow for more insight.",
+  "followCap": "Follow for more insight.",
+  "beats": [
+    {
+      "type": "hero",
+      "say": "A Nasdaq-listed Solana treasury just cut its coin stack thirty-five percent to pay debts.",
+      "cap": "A Nasdaq-listed Solana treasury just cut its coin stack 35% to pay debts.",
+      "k": "SOL STRATEGIES · SOL HELD SINCE SEPT 30",
+      "from": 0,
+      "to": 35,
+      "prefix": "−",
+      "suffix": "%",
+      "color": "red",
+      "sub": "464,635 → ~302,000 SOL"
+    },
+    {
+      "type": "headline",
+      "say": "SOL Strategies sold a hundred sixty-two thousand SOL in December, nearly nine and a half million dollars.",
+      "cap": "SOL Strategies sold 162,037 SOL in December, nearly $9.5M.",
+      "k": "TREASURIES · DECEMBER SALES",
+      "text": "SOL Strategies sells 162,037 SOL to repay debt",
+      "items": [
+        {
+          "k": "RAISED",
+          "v": "~$9.5M",
+          "color": "red"
+        },
+        {
+          "k": "SOL LEFT",
+          "v": "~302,000",
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "type": "headline",
+      "say": "As of December eighteenth, it still owed seven point four million on a DeFi loan.",
+      "cap": "As of Dec 18, it still owed $7.4M on a DeFi loan.",
+      "k": "KAMINO LOAN · AS OF DEC 18",
+      "text": "$7.4M Kamino loan still open",
+      "items": [
+        {
+          "k": "COLLATERAL",
+          "v": "~208,000 SOL",
+          "color": "amber"
+        }
+      ]
+    },
+    {
+      "type": "headline",
+      "say": "Meanwhile BitMine formed a post-quantum ether alliance with BNY, Coinbase and Kraken.",
+      "cap": "Meanwhile BitMine formed a post-quantum ETH alliance with BNY, Coinbase and Kraken.",
+      "k": "CUSTODY · DEC 22",
+      "text": "BitMine forms post-quantum Ethereum alliance",
+      "items": [
+        {
+          "k": "MEMBERS",
+          "v": "9 firms",
+          "color": "purple"
+        },
+        {
+          "k": "ETH STAKED",
+          "v": "5,227,037",
+          "color": "teal"
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "say": "Tom Lee: we expect Ethereum to be quantum-hardened well ahead of Q-day.",
+      "cap": "Tom Lee: \"We expect Ethereum to be quantum-hardened well ahead of Q-day.\"",
+      "k": "THE GOAL",
+      "text": "We expect Ethereum to be quantum-hardened well ahead of Q-day.",
+      "who": "Tom Lee, Executive Chairman, BitMine · via PR Newswire"
+    },
+    {
+      "type": "headline",
+      "say": "And Bitget now lets clients keep coins in Copper cold storage while trading on Bitget.",
+      "cap": "And Bitget now lets clients keep coins in Copper cold storage while trading on Bitget.",
+      "k": "EXCHANGES · DEC 22",
+      "text": "Bitget launches omnibus custody with Copper",
+      "items": [
+        {
+          "k": "COINS HELD AT",
+          "v": "COPPER COLD",
+          "color": "teal"
+        },
+        {
+          "k": "AT LAUNCH",
+          "v": "BTC ETH USDT +2",
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "say": "Why it matters: indebted treasuries are selling, while big players build safer rails for institutions.",
+      "cap": "Why it matters: indebted treasuries are selling, while big players build safer rails for institutions.",
+      "k": "WHY IT MATTERS FOR TRADERS",
+      "items": [
+        {
+          "k": "DEBT-HEAVY TREASURIES",
+          "v": "SELLING",
+          "color": "red"
+        },
+        {
+          "k": "INSTITUTIONAL RAILS",
+          "v": "BUILDING",
+          "color": "teal"
+        }
+      ]
+    }
+  ],
+  "title": "A Solana treasury sold 35% of its SOL to pay debt + BitMine's quantum alliance with BNY",
+  "caption": "deal flow 💼 sol strategies (stke) sold 162,037 sol in december (~$9.5m) to repay debt, cutting its stack from 464,635 to ~302,000 sol. as of dec 18 it still owed $7.4m on a kamino loan. bitmine formed a post-quantum ethereum alliance with bny, coinbase, kraken and anchorage, and bitget launched omnibus custody with copper. are debt-heavy treasuries the weak link? 👇 not financial advice.\n\n#crypto #solana #ethereum #bitcoin #cryptonews #trading"
+}
