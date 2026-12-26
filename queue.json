@@ -784,6 +784,14 @@
       "bufferPostId": "6b2db1991190b2fe845f624c",
       "dueAt": "",
       "note": "Buffer upload_asset failed again (connector needs reconnect with more permissions); draft has caption/title but NO video attached, so it could not be scheduled. Fact check passed (15/15 claims re-checked; $50K kept as a level to watch, not resistance). Intended dueAt 2026-12-25T08:30:00+07:00. 99x.exchange/en/news not fetched (permission prompt not answered)."
+    },
+    {
+      "id": "brief-2026-12-26",
+      "file": "videos/brief-2026-12-26.mp4",
+      "title": "Bitcoin taps $50K on Christmas, shorts squeezed, ETFs +$282M | Weekend Brief",
+      "caption": "bitcoin tapped $50k on christmas day, then slipped back 🎄 btc ~$49.4k (coinmarketcap, binance), high ~$50.2k. eth ~$1,580, sol ~$61. over $300m liquidated in 24h, mostly shorts; btc shorts ~$119m vs longs ~$44m (coinglass). the driver: a short squeeze plus a six-month us–china trade truce extension. spot btc etfs took in $281.7m on christmas eve, eth etfs $36.4m (sosovalue, farside). next week: fomc minutes wed, jobless claims thu, us markets closed new year's day. levels to watch: ~$50.2k above, ~$47.5k below. how are you trading the holiday week? 👇 not financial advice.\n\n#bitcoin #crypto #cryptonews #weekendbrief #trading",
+      "status": "draft",
+      "bufferUrl": ""
     }
   ]
 }

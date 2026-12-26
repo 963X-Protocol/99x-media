@@ -1,0 +1,97 @@
+{
+  "id": "brief-2026-12-26",
+  "series": "DAILY BRIEF",
+  "badge": "WEEKEND",
+  "date": "DEC 26, 2026",
+  "src": "data as of Dec 25–26 · sources: CoinMarketCap, Binance, OKX, crypto.news, Cointelegraph, BeInCrypto, KuCoin & Lookonchain (CoinGlass), CryptoDaily, SoSoValue & Farside, Federal Reserve, NYSE · not financial advice",
+  "tape": [
+    "BTC ~$49,400",
+    "ETH ~$1,580",
+    "SOL ~$61",
+    "LIQ 24H >$300M",
+    "BTC ETFS THU +$282M",
+    "FOMC MINUTES WED"
+  ],
+  "tapeColor": "teal",
+  "beats": [
+    {
+      "type": "hero",
+      "say": "Bitcoin tapped fifty thousand on Christmas Day, for the first time in two weeks, then slipped back.",
+      "cap": "Bitcoin tapped $50K on Christmas Day, then slipped back.",
+      "k": "BITCOIN · DEC 25–26",
+      "from": 50200,
+      "to": 49430,
+      "dec": 0,
+      "prefix": "$",
+      "color": "teal",
+      "sub": "Christmas high → now · CoinMarketCap, Binance"
+    },
+    {
+      "type": "bars",
+      "say": "Over three hundred million in positions were liquidated in a day, mostly shorts.",
+      "cap": "Over $300M liquidated in a day, mostly shorts.",
+      "k": "BTC LIQUIDATED · 24H",
+      "v": "~$163M",
+      "items": [
+        {"label": "SHORTS · ~$119M", "pct": 73, "color": "#14532D"},
+        {"label": "LONGS · ~$44M", "pct": 27, "color": "#B91C1C"}
+      ],
+      "note": "all crypto >$300M · CoinGlass via KuCoin, CryptoDaily · Dec 25"
+    },
+    {
+      "type": "headline",
+      "say": "The driver: a short squeeze, plus a six month extension of the U S China trade truce.",
+      "cap": "The driver: a short squeeze, plus a 6-month US–China trade truce extension.",
+      "k": "THE DRIVER",
+      "text": "Shorts squeezed as trade truce extended",
+      "sub": "US–China truce +6 months, agreed Dec 23",
+      "items": [
+        {"k": "SHORT SQUEEZE", "v": "BTC > $50K", "n": "Dec 25", "color": "green"},
+        {"k": "TRADE TRUCE", "v": "+6 MONTHS", "n": "Dec 23", "color": "amber"}
+      ]
+    },
+    {
+      "type": "cards",
+      "say": "Spot Bitcoin E T Fs took in two hundred eighty-two million on Christmas Eve. Ether funds added thirty-six million.",
+      "cap": "BTC ETFs took in $282M on Christmas Eve. ETH funds added $36M.",
+      "k": "ETF FLOWS · THU DEC 24",
+      "items": [
+        {"k": "BTC ETFS", "v": "+$281.7M", "n": "FBTC +$140.8M · IBIT +$135.7M", "color": "green"},
+        {"k": "ETH ETFS", "v": "+$36.4M", "n": "SoSoValue, Farside", "color": "green"}
+      ]
+    },
+    {
+      "type": "cards",
+      "say": "Ether trades near fifteen eighty. Solana near sixty-one.",
+      "cap": "ETH trades near $1,580. SOL near $61.",
+      "k": "MARKET · SAT DEC 26",
+      "items": [
+        {"k": "ETHEREUM", "v": "~$1,580", "n": "CoinMarketCap", "color": "teal"},
+        {"k": "SOLANA", "v": "~$61", "n": "OKX", "color": "teal"}
+      ]
+    },
+    {
+      "type": "list",
+      "say": "Next week: Fed minutes on Wednesday, jobless claims Thursday, and U S markets closed for New Year's Day.",
+      "cap": "Next week: Fed minutes Wed, jobless claims Thu, US closed New Year's Day.",
+      "k": "NEXT WEEK",
+      "items": [
+        {"k": "WED · DEC 30", "v": "FOMC MINUTES"},
+        {"k": "THU · DEC 31", "v": "JOBLESS CLAIMS"},
+        {"k": "FRI · JAN 1", "v": "US MARKETS CLOSED"}
+      ]
+    },
+    {
+      "type": "levels",
+      "say": "Levels to watch: the fifty thousand two hundred Christmas high above, forty-seven five below.",
+      "cap": "Levels to watch: the $50,200 Christmas high above, $47,500 below.",
+      "k": "LEVELS TO WATCH · BTC",
+      "rows": [
+        {"k": "XMAS HIGH", "v": "~$50,200", "color": "green"},
+        {"k": "SUPPORT", "v": "~$47,500", "color": "red"}
+      ]
+    }
+  ],
+  "title": "Bitcoin taps $50K on Christmas, shorts squeezed, ETFs +$282M | Weekend Brief",
+  "caption": "bitcoin tapped $50k on christmas day, then slipped back 🎄 btc ~$49.4k (coinmarketcap, binance), high ~$50.2k. eth ~$1,580, sol ~$61. over $300m liquidated in 24h, mostly shorts; btc shorts ~$119m vs longs ~$44m (coinglass). the driver: a short squeeze plus a six-month us–china trade truce extension. spot btc etfs took in $281.7m on christmas eve, eth etfs $36.4m (sosovalue, farside). next week: fomc minutes wed, jobless claims thu, us markets closed new year's day. levels to watch: ~$50.2k above, ~$47.5k below. how are you trading the holiday week? 👇 not financial advice.\n\n#bitcoin #crypto #cryptonews #weekendbrief #trading"
+}
