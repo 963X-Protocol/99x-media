@@ -1,0 +1,134 @@
+{
+  "id": "recap-2026-12-27",
+  "series": "WEEKLY RECAP",
+  "badge": "THIS WEEK",
+  "date": "DEC 27, 2026",
+  "src": "data as of Dec 26 · sources: CoinGlass, Farside, Cryptopolitan, FinanceFeeds, Kavi Market Brief, crypto.news, NordFX, NDFX · not financial advice",
+  "tape": [
+    "BTC ~$49,856 DEC 25",
+    "BTC HIGH ~$50,651",
+    "BTC ETFS +$7.6M WK",
+    "STRATEGY 855,000 BTC",
+    "FOMC MINUTES DEC 30",
+    "US MARKETS SHUT JAN 1"
+  ],
+  "tapeColor": "teal",
+  "follow": "FOLLOW FOR THE WEEKLY RECAP",
+  "followSay": "Follow for the weekly recap.",
+  "beats": [
+    {
+      "type": "hero",
+      "say": "Bitcoin bounced hard this week: from a low near forty-four and a half thousand to almost fifty thousand.",
+      "cap": "Bitcoin bounced hard this week: from a low near $44.5K to almost $50K.",
+      "k": "BITCOIN · DEC 25 CLOSE",
+      "to": 49856,
+      "from": 44472,
+      "prefix": "$",
+      "dec": 0,
+      "color": "green",
+      "sub": "CoinGlass · low $44,472 on Dec 21"
+    },
+    {
+      "type": "headline",
+      "say": "The big story: Bitcoin broke above fifty thousand on Christmas Day, then slipped back below it.",
+      "cap": "The big story: Bitcoin broke above $50K on Christmas Day, then slipped back below it.",
+      "k": "THE WEEK'S BIGGEST STORY",
+      "text": "Bitcoin tops $50K on Christmas Day",
+      "items": [
+        {
+          "k": "DEC 25 HIGH",
+          "v": "$50,651",
+          "n": "CoinGlass",
+          "color": "green"
+        },
+        {
+          "k": "ETH · DEC 25",
+          "v": "$1,588",
+          "n": "Coinbase close",
+          "color": "teal"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "say": "Spot Bitcoin E T Fs flipped green: two hundred eighty-two million in on Christmas Eve, plus seven point six million for the week.",
+      "cap": "Spot BTC ETFs flipped green: +$281.7M on Christmas Eve, +$7.6M for the week.",
+      "k": "SPOT ETF FLOWS · DEC 21–24",
+      "items": [
+        {
+          "k": "BTC ETFS · WEEK",
+          "v": "+$7.6M",
+          "n": "Mon–Tue: −$293.9M",
+          "color": "green"
+        },
+        {
+          "k": "BTC ETFS · DEC 24",
+          "v": "+$281.7M",
+          "n": "FBTC +$140.8M",
+          "color": "green"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "say": "Still, Bitcoin is down sixteen and a half percent for December, and the Fear and Greed index sat at fifteen.",
+      "cap": "Still, Bitcoin is down 16.5% for December, and the Fear & Greed index sat at 15.",
+      "k": "THE BIGGER PICTURE",
+      "items": [
+        {
+          "k": "BTC · DECEMBER",
+          "v": "−16.5%",
+          "n": "Cryptopolitan",
+          "color": "red"
+        },
+        {
+          "k": "FEAR & GREED · DEC 25",
+          "v": "15",
+          "n": "Extreme Fear",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "type": "headline",
+      "say": "Strategy bought fifteen hundred more Bitcoin for sixty-eight point three million. It now holds eight hundred fifty-five thousand.",
+      "cap": "Strategy bought 1,500 more BTC for $68.3M. It now holds 855,000 BTC.",
+      "k": "INSTITUTIONS · FILED DEC 21",
+      "text": "Strategy adds 1,500 BTC for $68.3M",
+      "items": [
+        {
+          "k": "PAID PER BTC",
+          "v": "$45,551",
+          "color": "teal"
+        },
+        {
+          "k": "TOTAL HOLDINGS",
+          "v": "855,000 BTC",
+          "color": "teal"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "say": "Next week: Fed minutes Wednesday, jobless claims and China P M Is Thursday, U S markets shut New Year's Day.",
+      "cap": "Next week: Fed minutes Wed, jobless claims & China PMIs Thu, US markets shut New Year's Day.",
+      "k": "NEXT WEEK",
+      "items": [
+        {
+          "k": "WED · DEC 30",
+          "v": "FOMC MINUTES"
+        },
+        {
+          "k": "THU · DEC 31",
+          "v": "CLAIMS · CHINA PMI"
+        },
+        {
+          "k": "FRI · JAN 1",
+          "v": "MARKETS SHUT"
+        }
+      ]
+    }
+  ],
+  "title": "Bitcoin tops $50K on Christmas as ETFs flip green | Weekly Recap",
+  "caption": "the week in crypto 🗓️ bitcoin bounced from a $44,472 low on dec 21 to a $49,856 close on christmas day, briefly topping $50,651 (coinglass). spot btc etfs took in $281.7m on christmas eve, turning the holiday week green at +$7.6m after $293.9m of outflows mon–tue (farside); eth etfs +$36.4m on dec 24 (financefeeds). still, btc is down 16.5% for december and fear & greed hit 15, extreme fear. strategy bought 1,500 btc for $68.3m at $45,551 each and now holds 855,000 btc. next week: fomc minutes wed dec 30, jobless claims + china pmis thu dec 31, us markets shut jan 1. not financial advice.\n\n#bitcoin #crypto #cryptonews #weeklyrecap #ethereum"
+}
