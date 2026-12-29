@@ -1,0 +1,144 @@
+{
+  "id": "brief-2026-12-29",
+  "series": "DAILY BRIEF",
+  "badge": "BREAKING",
+  "date": "DEC 29, 2026",
+  "src": "data as of Dec 28, ~22:45 UTC · sources: Yahoo Finance/Motley Fool, Bitcoin.com, CoinGlass via DailyCoin & Coin-Turk, Farside via Crypto Briefing & Cryptonews, UkrMedia · not financial advice",
+  "tape": [
+    "BTC ~$48,740 ▼1.0%",
+    "ETH ~$1,560 ▼1.1%",
+    "SOL ~$59.45 ▼0.5%",
+    "LIQ 24H $316M",
+    "FOMC MINUTES WED"
+  ],
+  "tapeColor": "red",
+  "beats": [
+    {
+      "type": "hero",
+      "say": "Breaking. U S strikes on Cuba knocked Bitcoin under forty-eight thousand. It's back near forty-eight seven.",
+      "cap": "BREAKING: US strikes on Cuba knocked Bitcoin under $48K. It's back near $48.7K.",
+      "k": "BITCOIN · DEC 28",
+      "from": 47700,
+      "to": 48740,
+      "dec": 0,
+      "prefix": "$",
+      "color": "white",
+      "sub": "Monday low $47.7K → now ▼1.0% · Yahoo, Bitcoin.com"
+    },
+    {
+      "type": "bars",
+      "say": "Three hundred sixteen million dollars got liquidated in a day. Over three quarters were longs.",
+      "cap": "$316M liquidated in a day. Over 3/4 were longs.",
+      "k": "LIQUIDATED · 24H",
+      "v": "$316M",
+      "items": [
+        {
+          "label": "LONGS · $243M",
+          "pct": 77,
+          "color": "#B91C1C"
+        },
+        {
+          "label": "SHORTS · $73M",
+          "pct": 23,
+          "color": "#14532D"
+        }
+      ],
+      "note": "CoinGlass via DailyCoin, Coin-Turk · Dec 28"
+    },
+    {
+      "type": "headline",
+      "say": "The driver: geopolitics. Strikes on Cuba, plus fresh U S China trade tension over the MATCH Act.",
+      "cap": "The driver: geopolitics. Cuba strikes, plus US–China tension over the MATCH Act.",
+      "k": "THE DRIVER",
+      "text": "US strikes on Cuba rattle risk assets",
+      "sub": "announced early Monday, Dec 28",
+      "items": [
+        {
+          "k": "CUBA STRIKES",
+          "v": "MON DEC 28",
+          "color": "red"
+        },
+        {
+          "k": "US–CHINA",
+          "v": "MATCH ACT",
+          "color": "amber"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "say": "Spot Bitcoin E T Fs took in two hundred eighty-two million on Christmas Eve, but are still down seven point four five billion this year.",
+      "cap": "BTC ETFs took in $282M on Christmas Eve, but are still down $7.45B in 2026.",
+      "k": "BTC ETF FLOWS · FARSIDE",
+      "items": [
+        {
+          "k": "THU DEC 24",
+          "v": "+$281.7M",
+          "color": "green"
+        },
+        {
+          "k": "2026 TO DEC 24",
+          "v": "−$7.45B",
+          "n": "on track for 1st outflow year",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "say": "Ether slipped one percent to fifteen sixty. Solana sits near fifty-nine fifty.",
+      "cap": "ETH slipped 1% to $1,560. SOL near $59.50.",
+      "k": "MARKET · DEC 28",
+      "items": [
+        {
+          "k": "ETHEREUM",
+          "v": "$1,560 ▼1.1%",
+          "n": "Yahoo Finance",
+          "color": "red"
+        },
+        {
+          "k": "SOLANA",
+          "v": "$59.45 ▼0.5%",
+          "n": "Yahoo Finance",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "say": "This week: Fed minutes on Wednesday. Thursday is the last trading day of the year.",
+      "cap": "This week: Fed minutes Wed. Thu is the last trading day of 2026.",
+      "k": "THIS WEEK",
+      "items": [
+        {
+          "k": "WED · DEC 30",
+          "v": "FOMC MINUTES"
+        },
+        {
+          "k": "THU · DEC 31",
+          "v": "LAST SESSION OF 2026"
+        }
+      ]
+    },
+    {
+      "type": "levels",
+      "say": "Levels to watch: fifty thousand above, forty-seven thousand below.",
+      "cap": "Levels to watch: $50K above, $47K below.",
+      "k": "LEVELS TO WATCH · BTC",
+      "rows": [
+        {
+          "k": "RESISTANCE",
+          "v": "$50,000",
+          "color": "green"
+        },
+        {
+          "k": "SUPPORT",
+          "v": "$47,000",
+          "color": "red"
+        }
+      ]
+    }
+  ],
+  "title": "Bitcoin dips under $48K after US strikes on Cuba, $316M liquidated | Daily Brief",
+  "caption": "us strikes on cuba knocked bitcoin under $48k 🚨 btc hit $47.7k monday (bitcoin.com), now ~$48,740, down 1.0% (yahoo finance). eth ~$1,560 (-1.1%), sol ~$59.45 (-0.5%). $316m liquidated in 24h, $243m of it longs (coinglass). the driver: geopolitics, cuba strikes plus us–china tension over the match act. spot btc etfs took in $281.7m on christmas eve but are down $7.45b for 2026 through dec 24, on track for their first year of net outflows (farside). this week: fomc minutes wed, last trading day of the year thu. levels to watch: $50k above, $47k below. not financial advice.\n\n#bitcoin #crypto #cryptonews #dailybrief #trading"
+}
