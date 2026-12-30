@@ -1,0 +1,148 @@
+{
+  "id": "brief-2026-12-31",
+  "series": "DAILY BRIEF",
+  "badge": "BREAKING",
+  "date": "DEC 31, 2026",
+  "src": "data as of Dec 30, ~21:17 UTC · sources: Motley Fool/CoinGecko, The Crypto Basic, Cointelegraph, WEEX/Farside, CryptoDaily · not financial advice",
+  "tape": [
+    "BTC ~$48,349 ▲0.7%",
+    "ETH ~$1,558 ▲1.4%",
+    "SOL ~$58.84 ▼0.7%",
+    "LIQ 24H $206M",
+    "JAN HIKE ODDS 85%",
+    "PCE 3.8% Y/Y"
+  ],
+  "tapeColor": "teal",
+  "beats": [
+    {
+      "type": "hero",
+      "say": "The Fed says more hikes are coming. Bitcoin shrugged, up point seven percent near forty-eight three-fifty.",
+      "cap": "The Fed says more hikes are coming. Bitcoin shrugged, up 0.7% near $48,350.",
+      "k": "BITCOIN · DEC 30",
+      "from": 48030,
+      "to": 48349,
+      "dec": 0,
+      "prefix": "$",
+      "color": "white",
+      "sub": "▲0.66% · CoinGecko via Motley Fool"
+    },
+    {
+      "type": "headline",
+      "say": "Fed minutes: nearly all officials see more hikes in twenty twenty-seven. Inflation sits at three point eight percent.",
+      "cap": "Fed minutes: nearly all officials see more hikes in 2027. Inflation sits at 3.8%.",
+      "k": "THE DRIVER",
+      "text": "Fed minutes signal more hikes in 2027",
+      "sub": "Cointelegraph · Dec 30",
+      "items": [
+        {
+          "k": "NOV PCE",
+          "v": "3.8% Y/Y",
+          "n": "progress stalled",
+          "color": "red"
+        },
+        {
+          "k": "JAN HIKE ODDS",
+          "v": "85%",
+          "n": "CME FedWatch",
+          "color": "amber"
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "say": "Two hundred six million liquidated in a day, fifty-four percent of it shorts.",
+      "cap": "$206M liquidated in a day, 54% of it shorts.",
+      "k": "LIQUIDATED · 24H",
+      "v": "$206M",
+      "items": [
+        {
+          "label": "SHORTS · 54.2%",
+          "pct": 54,
+          "color": "#14532D"
+        },
+        {
+          "label": "LONGS · 45.8%",
+          "pct": 46,
+          "color": "#B91C1C"
+        }
+      ],
+      "note": "The Crypto Basic · Dec 30"
+    },
+    {
+      "type": "cards",
+      "say": "Bitcoin E T Fs slipped back to outflows Tuesday, ending a four hundred forty-nine million dollar run.",
+      "cap": "Bitcoin ETFs slipped back to outflows Tuesday, ending a $449M run.",
+      "k": "BTC ETF FLOWS",
+      "items": [
+        {
+          "k": "TUE DEC 29",
+          "v": "−$12.7M",
+          "n": "Farside via WEEX",
+          "color": "red"
+        },
+        {
+          "k": "PRIOR 3 DAYS",
+          "v": "+$449.3M",
+          "n": "Dec 23, 24, 28",
+          "color": "green"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "say": "Ether up one and a half percent. Solana near fifty-eight eighty-four.",
+      "cap": "ETH up 1.5%. SOL near $58.84.",
+      "k": "MARKET · DEC 30",
+      "items": [
+        {
+          "k": "ETHEREUM",
+          "v": "$1,558 ▲1.45%",
+          "n": "CoinGecko via Motley Fool",
+          "color": "green"
+        },
+        {
+          "k": "SOLANA",
+          "v": "$58.84 ▼0.73%",
+          "n": "CoinGecko via Motley Fool",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "say": "Next up: December C P I January thirteenth, Fed decision January twenty-seventh.",
+      "cap": "Next up: December CPI Jan 13, Fed decision Jan 27.",
+      "k": "COMING UP",
+      "items": [
+        {
+          "k": "WED · JAN 13",
+          "v": "US DECEMBER CPI"
+        },
+        {
+          "k": "WED · JAN 27",
+          "v": "FOMC DECISION"
+        }
+      ]
+    },
+    {
+      "type": "levels",
+      "say": "Levels to watch: the year-end range, forty-nine three hundred and forty-seven seven hundred.",
+      "cap": "Levels to watch: the year-end range, $49,300 and $47,700.",
+      "k": "LEVELS TO WATCH · BTC",
+      "rows": [
+        {
+          "k": "RANGE HIGH",
+          "v": "$49,300",
+          "color": "green"
+        },
+        {
+          "k": "RANGE LOW",
+          "v": "$47,700",
+          "color": "red"
+        }
+      ]
+    }
+  ],
+  "title": "Fed signals more hikes, Bitcoin holds $48K, shorts squeezed for $206M | Daily Brief",
+  "caption": "fed minutes say nearly all officials see more rate hikes in 2027 🏦 bitcoin shrugged it off: ~$48,349, up 0.66% (coingecko via motley fool). eth ~$1,558 (+1.45%), sol ~$58.84 (-0.73%). $206m liquidated in 24h, 54.2% shorts (the crypto basic). nov pce inflation 3.8% y/y, cme fedwatch sees 85% odds of a january hike (cointelegraph). spot btc etfs back to outflows tuesday, -$12.7m, after a $449m 3-day run (farside). next up: december cpi jan 13, fomc jan 27. levels to watch: the year-end range, $49,300 above, $47,700 below (cryptodaily). not financial advice.\n\n#bitcoin #crypto #cryptonews #dailybrief #fed #trading"
+}
