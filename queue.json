@@ -817,6 +817,14 @@
       "bufferPostId": "6b32f81c87798c4a5e64fe22",
       "dueAt": "",
       "note": "Buffer upload_asset failed again (url and file: connector needs reconnect with more permissions); draft has caption/title but NO video attached, so it could not be scheduled. Fact check passed (14/14 claims re-checked; F&G dropped from tape because sources disagreed 15 vs 13). Intended dueAt 2026-12-29T08:30:00+07:00. 99x.exchange/en/news not fetched (permission prompt not answered)."
+    },
+    {
+      "id": "brief-2026-12-30",
+      "file": "videos/brief-2026-12-30.mp4",
+      "title": "Bitcoin slips under $48K again as fear hits 12, $209M liquidated | Daily Brief",
+      "caption": "bitcoin slipped under $48k again tuesday 📉 now ~$48,159, down 1.65% since midnight utc. eth ~$1,540 (-2.1%), sol ~$59.54 (-1.0%). $209m liquidated in 24h, 51.2% longs. fear & greed at 12, extreme fear, after monday's us strikes on cuba. spot btc etfs took in $147.8m monday, a 3rd straight day of inflows ($449m over 3 sessions), but are still down ~$7.4b for 2026. today: fomc minutes at 2pm et. us markets closed jan 1. levels to watch: $50k above, $47,650 below. sources: the crypto basic, crypto.news, crypto times, farside, cryptonomist, newsquawk. not financial advice.\n\n#bitcoin #crypto #cryptonews #dailybrief #trading",
+      "status": "draft",
+      "bufferUrl": ""
     }
   ]
 }

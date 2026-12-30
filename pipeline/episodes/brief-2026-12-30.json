@@ -1,0 +1,148 @@
+{
+  "id": "brief-2026-12-30",
+  "series": "DAILY BRIEF",
+  "badge": "BREAKING",
+  "date": "DEC 30, 2026",
+  "src": "data as of Dec 29, ~18:20 UTC · sources: The Crypto Basic, crypto.news, Crypto Times, Farside, Cryptonomist, Newsquawk · not financial advice",
+  "tape": [
+    "BTC ~$48,159 ▼1.7%",
+    "ETH ~$1,540 ▼2.1%",
+    "SOL ~$59.54 ▼1.0%",
+    "LIQ 24H $209M",
+    "FEAR & GREED 12",
+    "FOMC MINUTES WED"
+  ],
+  "tapeColor": "red",
+  "beats": [
+    {
+      "type": "hero",
+      "say": "Bitcoin slipped under forty-eight thousand again Tuesday. Now it's near forty-eight one-sixty.",
+      "cap": "Bitcoin slipped under $48K again Tuesday. Now it's near $48,160.",
+      "k": "BITCOIN · DEC 29",
+      "from": 49189,
+      "to": 48159,
+      "dec": 0,
+      "prefix": "$",
+      "color": "white",
+      "sub": "▼1.65% since 00:00 UTC · The Crypto Basic"
+    },
+    {
+      "type": "bars",
+      "say": "Two hundred nine million dollars liquidated in a day, split almost evenly between longs and shorts.",
+      "cap": "$209M liquidated in a day, split almost evenly between longs and shorts.",
+      "k": "LIQUIDATED · 24H",
+      "v": "$209M",
+      "items": [
+        {
+          "label": "LONGS · 51.2%",
+          "pct": 51,
+          "color": "#B91C1C"
+        },
+        {
+          "label": "SHORTS · 48.8%",
+          "pct": 49,
+          "color": "#14532D"
+        }
+      ],
+      "note": "The Crypto Basic · Dec 29"
+    },
+    {
+      "type": "headline",
+      "say": "Extreme fear: the index sits at twelve, after Monday's U S strikes on Cuba rattled risk assets.",
+      "cap": "Extreme fear: the index sits at 12, after Monday's US strikes on Cuba rattled risk assets.",
+      "k": "THE DRIVER",
+      "text": "Extreme fear after US strikes on Cuba",
+      "sub": "Crypto Times · Dec 29",
+      "items": [
+        {
+          "k": "FEAR & GREED",
+          "v": "12 / 100",
+          "n": "extreme fear",
+          "color": "red"
+        },
+        {
+          "k": "CUBA STRIKES",
+          "v": "MON DEC 28",
+          "n": "risk-off sell-off",
+          "color": "amber"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "say": "Spot Bitcoin E T Fs took in one forty-eight million Monday, a third straight inflow day. Still down seven point four billion this year.",
+      "cap": "Spot BTC ETFs took in $148M Monday, a 3rd straight inflow day. Still down $7.4B this year.",
+      "k": "BTC ETF FLOWS",
+      "items": [
+        {
+          "k": "MON DEC 28",
+          "v": "+$147.8M",
+          "n": "3rd straight inflow day · Farside",
+          "color": "green"
+        },
+        {
+          "k": "2026 SO FAR",
+          "v": "−$7.4B",
+          "n": "Cryptonomist · as of Dec 29",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "say": "Ether fell two percent to fifteen forty. Solana sits near fifty-nine fifty.",
+      "cap": "ETH fell 2% to $1,540. SOL near $59.50.",
+      "k": "MARKET · DEC 29",
+      "items": [
+        {
+          "k": "ETHEREUM",
+          "v": "$1,540 ▼2.1%",
+          "n": "The Crypto Basic",
+          "color": "red"
+        },
+        {
+          "k": "SOLANA",
+          "v": "$59.54 ▼1.0%",
+          "n": "crypto.news",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "say": "Today: Fed minutes at two P M Eastern. U S markets are shut on New Year's Day.",
+      "cap": "Today: Fed minutes at 2pm ET. US markets shut on New Year's Day.",
+      "k": "THIS WEEK",
+      "items": [
+        {
+          "k": "WED · DEC 30 · 2PM ET",
+          "v": "FOMC MINUTES"
+        },
+        {
+          "k": "FRI · JAN 1",
+          "v": "US MARKETS CLOSED"
+        }
+      ]
+    },
+    {
+      "type": "levels",
+      "say": "Levels to watch: fifty thousand above, forty-seven six-fifty below.",
+      "cap": "Levels to watch: $50K above, $47,650 below.",
+      "k": "LEVELS TO WATCH · BTC",
+      "rows": [
+        {
+          "k": "RESISTANCE",
+          "v": "$50,000",
+          "color": "green"
+        },
+        {
+          "k": "SUPPORT",
+          "v": "$47,650",
+          "color": "red"
+        }
+      ]
+    }
+  ],
+  "title": "Bitcoin slips under $48K again as fear hits 12, $209M liquidated | Daily Brief",
+  "caption": "bitcoin slipped under $48k again tuesday 📉 now ~$48,159, down 1.65% since midnight utc. eth ~$1,540 (-2.1%), sol ~$59.54 (-1.0%). $209m liquidated in 24h, 51.2% longs. fear & greed at 12, extreme fear, after monday's us strikes on cuba. spot btc etfs took in $147.8m monday, a 3rd straight day of inflows ($449m over 3 sessions), but are still down ~$7.4b for 2026. today: fomc minutes at 2pm et. us markets closed jan 1. levels to watch: $50k above, $47,650 below. sources: the crypto basic, crypto.news, crypto times, farside, cryptonomist, newsquawk. not financial advice.\n\n#bitcoin #crypto #cryptonews #dailybrief #trading"
+}
