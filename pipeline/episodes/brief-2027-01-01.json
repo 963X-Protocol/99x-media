@@ -1,0 +1,142 @@
+{
+  "id": "brief-2027-01-01",
+  "series": "DAILY BRIEF",
+  "badge": "BREAKING",
+  "date": "JAN 1, 2027",
+  "src": "data as of Dec 31, ~13:45 UTC · sources: Fortune, TradingNews, crypto.news/CoinGlass, Farside, SoSoValue, Glassnode · not financial advice",
+  "tape": [
+    "BTC ~$50,823 ▲4.5%",
+    "ETH ~$1,632 ▲3.6%",
+    "SOL ~$60.54 FLAT",
+    "BTC LIQ 24H $413M",
+    "BTC ETF +$53.2M",
+    "2026 ETF −$7.33B"
+  ],
+  "tapeColor": "teal",
+  "beats": [
+    {
+      "type": "hero",
+      "say": "A short squeeze on the last day of twenty twenty-six. Bitcoin up four and a half percent, near fifty thousand eight hundred.",
+      "cap": "A short squeeze on the last day of 2026. Bitcoin up 4.5%, near $50,800.",
+      "k": "BITCOIN · DEC 31",
+      "from": 48634,
+      "to": 50823,
+      "dec": 0,
+      "prefix": "$",
+      "color": "green",
+      "sub": "▲4.50% vs prior day · Fortune"
+    },
+    {
+      "type": "bars",
+      "say": "Four hundred thirteen million in bitcoin liquidated in a day. Eighty-three percent shorts.",
+      "cap": "$413M in bitcoin liquidated in a day. 83% shorts.",
+      "k": "BTC LIQUIDATED · 24H",
+      "v": "$413M",
+      "items": [
+        {
+          "label": "SHORTS · 83%",
+          "pct": 83,
+          "color": "#14532D"
+        },
+        {
+          "label": "LONGS · 17%",
+          "pct": 17,
+          "color": "#B91C1C"
+        }
+      ],
+      "note": "CoinGlass via crypto.news · Dec 31"
+    },
+    {
+      "type": "headline",
+      "say": "No confirmed trigger, but it lined up with a revised quantum-resistance proposal. Still only a proposal.",
+      "cap": "No confirmed trigger, but it lined up with a revised quantum-resistance proposal. Still only a proposal.",
+      "k": "THE DRIVER",
+      "text": "Forced short covering, not new buying",
+      "sub": "CryptoTicker · TradingNews · Dec 31",
+      "items": [
+        {
+          "k": "QUANTUM DRAFTS",
+          "v": "END OF JANUARY",
+          "n": "target · no activation date",
+          "color": "purple"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "say": "Bitcoin E T Fs took in fifty-three million Wednesday, but lost seven point three billion in twenty twenty-six.",
+      "cap": "Bitcoin ETFs took in $53M Wednesday, but lost $7.3B in 2026.",
+      "k": "BTC ETF FLOWS",
+      "items": [
+        {
+          "k": "WED DEC 30",
+          "v": "+$53.2M",
+          "n": "Farside · FBTC led",
+          "color": "green"
+        },
+        {
+          "k": "2026 NET",
+          "v": "−$7.33B",
+          "n": "SoSoValue · thru Dec 30",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "say": "Ether up three point six percent. Solana flat near sixty fifty.",
+      "cap": "ETH up 3.6%. SOL flat near $60.50.",
+      "k": "MARKET · DEC 31",
+      "items": [
+        {
+          "k": "ETHEREUM",
+          "v": "$1,632 ▲3.6%",
+          "n": "TradingNews",
+          "color": "green"
+        },
+        {
+          "k": "SOLANA",
+          "v": "$60.54 FLAT",
+          "n": "TradingNews",
+          "color": "white"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "say": "U S markets are closed today. E T F flows resume January fourth. Fed decision January twenty-seventh.",
+      "cap": "US markets are closed today. ETF flows resume Jan 4. Fed decision Jan 27.",
+      "k": "COMING UP",
+      "items": [
+        {
+          "k": "MON · JAN 4",
+          "v": "US ETFs REOPEN"
+        },
+        {
+          "k": "WED · JAN 27",
+          "v": "FOMC DECISION"
+        }
+      ]
+    },
+    {
+      "type": "levels",
+      "say": "Levels to watch: fifty-one thousand above, forty-seven five below.",
+      "cap": "Levels to watch: $51,000 above, $47,500 below.",
+      "k": "LEVELS TO WATCH · BTC",
+      "rows": [
+        {
+          "k": "RESISTANCE",
+          "v": "$51,000",
+          "color": "green"
+        },
+        {
+          "k": "20-DAY AVERAGE",
+          "v": "$47,489",
+          "color": "red"
+        }
+      ]
+    }
+  ],
+  "title": "Bitcoin squeezes shorts, back near $51K to close 2026 | Daily Brief",
+  "caption": "bitcoin's last day of 2026 opened with a short squeeze 📈 ~$50,823, up 4.5% vs the prior day (fortune, 8:45am et dec 31). $413m in btc positions liquidated in 24h, 83% shorts (coinglass via crypto.news). no confirmed trigger; timing matched a revised quantum-resistance proposal, still only a proposal. spot btc etfs +$53.2m on wednesday (farside), but -$7.33b net for 2026 (sosovalue). eth ~$1,632 (+3.6%), sol ~$60.54 flat (tradingnews). us markets closed today; etf flows return jan 4, fomc jan 27. levels to watch: $51,000 above (glassnode), 20-day average ~$47,489 below. not financial advice.\n\n#bitcoin #crypto #cryptonews #dailybrief #shortsqueeze #trading"
+}

@@ -850,6 +850,14 @@
       "bufferPostId": "6b3617cc6fcef7f14c6f7c1a",
       "dueAt": "",
       "note": "Buffer upload_asset failed again (url and file: connector needs reconnect with more permissions); draft has caption/title but NO video attached, so it could not be scheduled. Fact check passed (12/12 claims re-checked). Intended dueAt 2026-12-31T20:00:00+07:00; no other post scheduled at that time. 99x.exchange/en/news not fetched (permission prompt not answered)."
+    },
+    {
+      "id": "brief-2027-01-01",
+      "file": "videos/brief-2027-01-01.mp4",
+      "title": "Bitcoin squeezes shorts, back near $51K to close 2026 | Daily Brief",
+      "caption": "bitcoin's last day of 2026 opened with a short squeeze 📈 ~$50,823, up 4.5% vs the prior day (fortune, 8:45am et dec 31). $413m in btc positions liquidated in 24h, 83% shorts (coinglass via crypto.news). no confirmed trigger; timing matched a revised quantum-resistance proposal, still only a proposal. spot btc etfs +$53.2m on wednesday (farside), but -$7.33b net for 2026 (sosovalue). eth ~$1,632 (+3.6%), sol ~$60.54 flat (tradingnews). us markets closed today; etf flows return jan 4, fomc jan 27. levels to watch: $51,000 above (glassnode), 20-day average ~$47,489 below. not financial advice.\n\n#bitcoin #crypto #cryptonews #dailybrief #shortsqueeze #trading",
+      "status": "draft",
+      "bufferUrl": ""
     }
   ]
 }
