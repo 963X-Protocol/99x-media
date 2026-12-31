@@ -1,0 +1,90 @@
+{
+  "id": "insight-2026-12-31",
+  "series": "INSIGHT",
+  "badge": "DEAL FLOW",
+  "badgeColor": "purple",
+  "date": "DEC 31, 2026",
+  "src": "data as of Dec 31, ~09:00 UTC · sources: Korea Times, SBS, Bloomingbit, PANews, Riot Platforms, Investing.com · not financial advice",
+  "tape": [
+    "NAVER × DUNAMU BLOCKED",
+    "UPBIT ~70% SHARE",
+    "₩20T COMBINED VALUE",
+    "BITHUMB USDT JAN 6",
+    "RIOT $573M → FEB 28",
+    "ROCKDALE 191 MW"
+  ],
+  "tapeColor": "purple",
+  "follow": "FOLLOW FOR DAILY INSIGHT",
+  "followSay": "Follow for more insight.",
+  "followCap": "Follow for more insight.",
+  "beats": [
+    {
+      "type": "hero",
+      "say": "Korea just blocked a twenty trillion won merger of Naver and Upbit's owner.",
+      "cap": "Korea just blocked a ₩20T merger of Naver and Upbit's owner.",
+      "k": "NAVER FINANCIAL × DUNAMU · DEC 30",
+      "from": 0,
+      "to": 20,
+      "prefix": "₩",
+      "suffix": "T",
+      "color": "red",
+      "sub": "combined value · deal blocked"
+    },
+    {
+      "type": "headline",
+      "say": "The Fair Trade Commission says Upbit has about seventy percent of Korean crypto trading.",
+      "cap": "The Fair Trade Commission says Upbit has about 70% of Korean crypto trading.",
+      "k": "ANTITRUST · KOREA FTC",
+      "text": "FTC blocks Naver Financial–Dunamu share swap",
+      "items": [
+        { "k": "UPBIT SHARE", "v": "~70%", "color": "amber" },
+        { "k": "NAVER PAY SHARE", "v": "59%", "color": "white" }
+      ]
+    },
+    {
+      "type": "headline",
+      "say": "Its fear: one group issuing a won stablecoin, listing it on Upbit and paying with Naver Pay.",
+      "cap": "Its fear: one group issuing a won stablecoin, listing it on Upbit and paying with Naver Pay.",
+      "k": "THE REASON",
+      "text": "Regulator flags won-stablecoin dominance risk",
+      "items": [
+        { "k": "CONDITIONS", "v": "NOT ENOUGH", "color": "red" }
+      ]
+    },
+    {
+      "type": "headline",
+      "say": "Rival Bithumb says it opens a tether market on January sixth, with trading fees waived.",
+      "cap": "Rival Bithumb says it opens a USDT market on Jan 6, with trading fees waived.",
+      "k": "EXCHANGES · KOREA",
+      "text": "Bithumb launches USDT market, zero fees",
+      "items": [
+        { "k": "OPENS", "v": "JAN 6, 3PM KST", "color": "teal" },
+        { "k": "TOKENS", "v": "10 incl. BTC", "color": "white" }
+      ]
+    },
+    {
+      "type": "headline",
+      "say": "In the US, Riot Platforms pushed its five hundred seventy-three million dollar Morgan Stanley loan to February twenty-eighth.",
+      "cap": "In the US, Riot Platforms pushed its $573M Morgan Stanley loan to Feb 28.",
+      "k": "MINERS · DEC 30",
+      "text": "Riot extends $573M Rockdale financing",
+      "items": [
+        { "k": "NEW MATURITY", "v": "FEB 28, 2027", "color": "amber" },
+        { "k": "FUNDS", "v": "191 MW SITE", "color": "teal" }
+      ]
+    },
+    {
+      "type": "cards",
+      "say": "Why it matters: Korea's exchange giants stay apart, tether pairs spread, and miners lean on AI data center deals.",
+      "cap": "Why it matters: Korea's exchange giants stay apart, USDT pairs spread, and miners lean on AI data center deals.",
+      "k": "WHY IT MATTERS FOR TRADERS",
+      "items": [
+        { "k": "NAVER × UPBIT", "v": "BLOCKED", "color": "red" },
+        { "k": "USDT PAIRS", "v": "SPREADING", "color": "teal" },
+        { "k": "MINERS", "v": "AI LEASES", "color": "purple" }
+      ]
+    }
+  ],
+  "title": "Korea blocks Naver's ₩20T Upbit merger + Bithumb's zero-fee USDT market | Insight",
+  "caption": "deal flow 💼 korea's fair trade commission blocked naver financial's share-swap merger with dunamu, upbit's operator, on dec 30 (korea times, sbs). the combined value was put at ₩20 trillion; the ftc says upbit holds ~70% of korean crypto trading and flagged won-stablecoin dominance risk. rival bithumb opens a usdt market jan 6 with trading fees waived (bloomingbit, panews). in the us, riot platforms extended its $573m morgan stanley facility for its 191 mw rockdale data center to feb 28, 2027 (riot). who wins if upbit stays solo? 👇 not financial advice.\n\n#crypto #upbit #bithumb #bitcoin #cryptonews #trading"
+}

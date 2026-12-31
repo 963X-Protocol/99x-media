@@ -839,6 +839,14 @@
       "bufferPostId": "6b359ac55871fb99d592e1da",
       "dueAt": "",
       "note": "Buffer upload_asset failed again (url and file: connector needs reconnect with more permissions); draft has caption/title but NO video attached, so it could not be scheduled. Fact check passed (12/12 claims re-checked; levels relabelled 'year-end range' to match CryptoDaily; Fear & Greed dropped, single source). Intended dueAt 2026-12-31T08:30:00+07:00. 99x.exchange/en/news not fetched (permission prompt not answered)."
+    },
+    {
+      "id": "insight-2026-12-31",
+      "file": "videos/insight-2026-12-31.mp4",
+      "title": "Korea blocks Naver's ₩20T Upbit merger + Bithumb's zero-fee USDT market | Insight",
+      "caption": "deal flow 💼 korea's fair trade commission blocked naver financial's share-swap merger with dunamu, upbit's operator, on dec 30 (korea times, sbs). the combined value was put at ₩20 trillion; the ftc says upbit holds ~70% of korean crypto trading and flagged won-stablecoin dominance risk. rival bithumb opens a usdt market jan 6 with trading fees waived (bloomingbit, panews). in the us, riot platforms extended its $573m morgan stanley facility for its 191 mw rockdale data center to feb 28, 2027 (riot). who wins if upbit stays solo? 👇 not financial advice.\n\n#crypto #upbit #bithumb #bitcoin #cryptonews #trading",
+      "status": "draft",
+      "bufferUrl": ""
     }
   ]
 }
