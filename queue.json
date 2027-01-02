@@ -861,6 +861,14 @@
       "bufferPostId": "6b36ec6e5871fb99d5236785",
       "dueAt": "",
       "note": "Buffer upload_asset failed again (url and file: connector needs reconnect with more permissions); draft has caption/title but NO video attached, so it could not be scheduled. Fact check passed (17/17 claims re-checked; ETF 2026 outflow uses the lower $7.33B; liquidations use the lower $413M BTC figure). Intended dueAt 2027-01-01T08:30:00+07:00. 99x.exchange/en/news not fetched (permission prompt not answered)."
+    },
+    {
+      "id": "brief-2027-01-02",
+      "file": "videos/brief-2027-01-02.mp4",
+      "title": "Iran strikes knock bitcoin below $48K, $426M liquidated | Weekend Brief",
+      "caption": "iran strikes erased bitcoin's new year bounce 📉 btc slid ~4%, below $48,000 (the defiant, primexbt). the us and israel struck targets in iran on friday as us stocks closed (axios). $426m liquidated across crypto in 24h, $316m of longs in four hours (coinglass via chaincatcher/econotimes). eth below $1,600, sol under $60. no etf trading on new year's day; thursday -$32.3m, 2026 closed -$7.3b, the first losing year (sosovalue/farside). next week: jolts tue, jobs report fri jan 8, cpi jan 13. levels to watch: $50,000 above, $47,000 below. not financial advice. how are you positioned for the jobs report?\n\n#bitcoin #crypto #cryptonews #weekendbrief #liquidations #trading",
+      "status": "draft",
+      "bufferUrl": ""
     }
   ]
 }

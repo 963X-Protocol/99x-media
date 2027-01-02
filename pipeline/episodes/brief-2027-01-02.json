@@ -1,0 +1,143 @@
+{
+  "id": "brief-2027-01-02",
+  "series": "DAILY BRIEF",
+  "badge": "WEEKEND",
+  "date": "JAN 2, 2027",
+  "src": "data as of Jan 1–2 · sources: Axios, The Defiant, PrimeXBT, CoinGlass via ChainCatcher/EconoTimes, SoSoValue/Farside via KuCoin, TCB · not financial advice",
+  "tape": [
+    "BTC <$48K ▼~4%",
+    "ETH <$1,600",
+    "SOL <$60",
+    "LIQ 24H $426M",
+    "BTC ETF DEC 31 −$32M",
+    "2026 ETF −$7.3B"
+  ],
+  "tapeColor": "teal",
+  "beats": [
+    {
+      "type": "hero",
+      "say": "Strikes on Iran wiped out bitcoin's New Year bounce. Down about four percent, below forty-eight thousand.",
+      "cap": "Strikes on Iran wiped out bitcoin's New Year bounce. Down ~4%, below $48,000.",
+      "k": "BITCOIN · JAN 1–2",
+      "color": "red",
+      "sub": "▼~4% · The Defiant · PrimeXBT",
+      "text": "<$48K"
+    },
+    {
+      "type": "headline",
+      "say": "The U S and Israel struck targets in Iran on Friday, as U S stock markets closed.",
+      "cap": "The US and Israel struck targets in Iran on Friday, as US stock markets closed.",
+      "k": "THE DRIVER",
+      "text": "US and Israel strike Iran, crypto reacts first",
+      "sub": "Axios · Bloomingbit · Jan 1",
+      "items": [
+        {
+          "k": "WHEN",
+          "v": "FRI · JAN 1",
+          "n": "crypto traded, stocks shut",
+          "color": "amber"
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "say": "Four hundred twenty-six million liquidated in a day. Three hundred sixteen million in longs in just four hours.",
+      "cap": "$426M liquidated in a day. $316M in longs in just 4 hours.",
+      "k": "LIQUIDATED · 24H",
+      "v": "$426M",
+      "items": [
+        {
+          "label": "4H LONGS · $316M",
+          "pct": 94,
+          "color": "#B91C1C"
+        },
+        {
+          "label": "4H SHORTS · $21M",
+          "pct": 6,
+          "color": "#14532D"
+        }
+      ],
+      "note": "CoinGlass via ChainCatcher · EconoTimes"
+    },
+    {
+      "type": "cards",
+      "say": "Ether slipped below sixteen hundred. Solana fell under sixty.",
+      "cap": "ETH slipped below $1,600. SOL fell under $60.",
+      "k": "MARKET · JAN 1–2",
+      "items": [
+        {
+          "k": "ETHEREUM",
+          "v": "<$1,600",
+          "n": "The Defiant · GlobalEye",
+          "color": "red"
+        },
+        {
+          "k": "SOLANA",
+          "v": "<$60",
+          "n": "EconoTimes · TokenPost",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "say": "No E T F trading on New Year's Day. Thursday saw thirty-two million out, closing twenty twenty-six down seven point three billion.",
+      "cap": "No ETF trading on New Year's Day. Thursday: $32M out. 2026 closed −$7.3B.",
+      "k": "BTC ETF FLOWS",
+      "items": [
+        {
+          "k": "THU DEC 31",
+          "v": "−$32.3M",
+          "n": "FBTC led outflows",
+          "color": "red"
+        },
+        {
+          "k": "2026 NET",
+          "v": "−$7.3B",
+          "n": "first losing year",
+          "color": "red"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "say": "Next week: job openings Tuesday, the jobs report Friday, then C P I on January thirteenth.",
+      "cap": "Next week: job openings Tue, jobs report Fri, then CPI on Jan 13.",
+      "k": "COMING UP",
+      "items": [
+        {
+          "k": "TUE · JAN 5",
+          "v": "JOLTS"
+        },
+        {
+          "k": "FRI · JAN 8",
+          "v": "JOBS REPORT"
+        },
+        {
+          "k": "WED · JAN 13",
+          "v": "CPI"
+        }
+      ]
+    },
+    {
+      "type": "levels",
+      "say": "Levels to watch: fifty thousand above, forty-seven thousand below.",
+      "cap": "Levels to watch: $50,000 above, $47,000 below.",
+      "k": "LEVELS TO WATCH · BTC",
+      "rows": [
+        {
+          "k": "RESISTANCE",
+          "v": "$50,000",
+          "color": "green"
+        },
+        {
+          "k": "SUPPORT",
+          "v": "$47,000",
+          "color": "red"
+        }
+      ]
+    }
+  ],
+  "title": "Iran strikes knock bitcoin below $48K, $426M liquidated | Weekend Brief",
+  "caption": "iran strikes erased bitcoin's new year bounce 📉 btc slid ~4%, below $48,000 (the defiant, primexbt). the us and israel struck targets in iran on friday as us stocks closed (axios). $426m liquidated across crypto in 24h, $316m of longs in four hours (coinglass via chaincatcher/econotimes). eth below $1,600, sol under $60. no etf trading on new year's day; thursday -$32.3m, 2026 closed -$7.3b, the first losing year (sosovalue/farside). next week: jolts tue, jobs report fri jan 8, cpi jan 13. levels to watch: $50,000 above, $47,000 below. not financial advice. how are you positioned for the jobs report?\n\n#bitcoin #crypto #cryptonews #weekendbrief #liquidations #trading"
+}
